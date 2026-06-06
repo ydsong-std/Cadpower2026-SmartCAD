@@ -1,0 +1,19 @@
+; CpCalcTools.def : Declares the module parameters for the DLL.
+
+LIBRARY      "CpCalcTools"
+;DESCRIPTION  'CpCalcTools Windows Dynamic Link Library'
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+
+	TextCalc
+	AreaPy
+
+	CommaAddSub
+	M2ConvPy
+	PyConvM2
+	OperationAdd
+	OperationSub
+	OperationMul
+	OperationDiv

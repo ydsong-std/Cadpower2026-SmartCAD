@@ -1,0 +1,13 @@
+; Cp90Open.def : Declares the module parameters for the DLL.
+
+LIBRARY      "Cp90Open"
+;DESCRIPTION  'Cp90Open Windows Dynamic Link Library'
+
+EXPORTS
+    ; Explicit exports can go here
+	acrxEntryPoint
+	;_SetacrxPtp
+	acrxGetApiVersion
+	DoorWindowMove
+	DoorWindowDelete
+	

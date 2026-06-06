@@ -1,0 +1,11 @@
+
+LIBRARY      "Cp90Modify2"
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+	MultiJoint
+	MultiJointCenter
+	MultiJointLayer
+	ArcToJoint
+	ErasePurgeTools

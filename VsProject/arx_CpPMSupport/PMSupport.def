@@ -1,0 +1,15 @@
+
+LIBRARY      "CpPMSupport"
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+
+	RegisterForm
+	GetDefaultForm
+
+	SetFormBTRwDWGProps
+	SetDWGPropswFormBTR
+
+	GetDWGProps
+	SetDWGProps

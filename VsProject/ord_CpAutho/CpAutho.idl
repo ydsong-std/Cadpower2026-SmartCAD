@@ -1,0 +1,68 @@
+// CpAutho.idl : IDL source for CpAutho
+//
+
+// This file will be processed by the MIDL tool to
+// produce the type library (CpAutho.tlb) and marshalling code.
+
+#include "mtxattr.h"
+import "oaidl.idl";
+import "ocidl.idl";
+
+[
+	object,
+	uuid(a817e7a2-43fa-11d0-9e44-00aa00b6770a),
+	dual,
+	helpstring("IComponentRegistrar Interface"),
+	pointer_default(unique)
+]
+interface IComponentRegistrar : IDispatch
+{
+	[id(1)]	HRESULT Attach([in] BSTR bstrPath);
+	[id(2)]	HRESULT RegisterAll();
+	[id(3)]	HRESULT UnregisterAll();
+	[id(4)]	HRESULT GetComponents([out] SAFEARRAY(BSTR)* pbstrCLSIDs, [out] SAFEARRAY(BSTR)* pbstrDescriptions);
+	[id(5)]	HRESULT RegisterComponent([in] BSTR bstrCLSID);
+	[id(6)] HRESULT UnregisterComponent([in] BSTR bstrCLSID);
+};
+
+[
+	object,
+	uuid(D209207A-1253-4552-9FAB-3BF597CA9671),
+	dual,
+	nonextensible,
+	QUEUEABLE,
+	helpstring("IComAutho Interface"),
+	pointer_default(unique)
+]
+interface IComAutho : IDispatch{
+	[id(1), helpstring("method GenAuthoCode"), local] HRESULT GenAuthoCode([in] BSTR bstrSerial, [in] BSTR bstrAppcode, [out,retval] BSTR* pbstrRet);
+	[id(2), helpstring("method DecodeAcadSerial"), local] HRESULT DecodeAcadSerial([in] BSTR bstrAcadSerial, [out,retval] BSTR* pbstrRet);
+};
+[
+	uuid(4540DFBB-6DD1-4BAC-BD89-0ADEA5C68C29),
+	version(1.0),
+	helpstring("CpAutho 1.0 Type Library"),
+	custom(a817e7a1-43fa-11d0-9e44-00aa00b6770a,"{5EB19087-9E5D-4EF6-8069-55789AA8213C}")
+]
+library CpAuthoLib
+{
+	importlib("stdole2.tlb");
+
+	[
+		uuid(5EB19087-9E5D-4EF6-8069-55789AA8213C),
+		helpstring("ComponentRegistrar Class")
+	]
+	coclass CompReg
+	{
+		[default] interface IComponentRegistrar;
+	};
+	[
+		uuid(3E236152-AF2F-4547-9819-FC817E9FA15C),
+		custom(TLBATTR_TRANS_SUPPORTED,0),
+		helpstring("ComAutho Class")
+	]
+	coclass ComAutho
+	{
+		[default] interface IComAutho;
+	};
+};

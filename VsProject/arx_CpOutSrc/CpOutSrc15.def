@@ -1,0 +1,16 @@
+; CpOutSrc15.def : Declares the module parameters for the DLL.
+
+LIBRARY      "CpOutSrc"
+;DESCRIPTION  'CpOutSrc15 Windows Dynamic Link Library'
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+
+	AreaCut
+	CeilFrameDraw
+	GridElevDraw
+	GlassWallDraw2
+	RampDraw
+	SlabBeamDraw
+	SpiralStairDraw

@@ -1,0 +1,661 @@
+// made by lado
+
+#include "stdafx.h"
+#include "stdarx.h"
+//#include "acad15.h"
+//#include "acad15_i.c"
+#include "resource.h"
+#include "MenuFunc.h"
+//#include "CpVersion.h"	//-- by iknow... 2004.12.13 --//	refactoring...
+//#include "CpCoVariable.h"
+#include "CpCoMenuGroup.h"
+//#include "CpTokenizer.h"	//-- by iknow... 2006.5.15 --//
+
+
+bool GetMainMenuGroup(const TCHAR* pszExcept, TCHAR* pszMenuGroup, int &nCount);
+extern bool acedPostCommand(const TCHAR *cname);
+
+
+
+//-- by iknow... 2005.7.7 --//
+TCHAR g_szCpMenu1[32] = {0};
+TCHAR g_szCpMenu2[32] = {0};
+TCHAR g_szAcMenu[32] = {0};
+
+TCHAR *g_pszMenuArr[] = {g_szCpMenu1, g_szCpMenu2, g_szAcMenu, NULL};
+
+/////////////////////////////////////////////////////////////////////////////
+
+//-- by iknow... 2005.8.24 --//  확장 메뉴 올리기...
+void InitExtMenu(LPCTSTR lpszMenuGroupName, LPCTSTR lpszMenuFilePath)
+{
+	CString strCmd;
+	if(acedIsMenuGroupLoaded(lpszMenuGroupName))
+	{
+		strCmd.Format(_T("G%s.pop1=-"), lpszMenuGroupName);
+		acedMenuCmd(strCmd);
+	}
+	else
+	{
+		CString strPath(lpszMenuFilePath);
+		strPath.Replace(_T("\\"), _T("/"));
+		ads_command(RTSTR, _T("MENULOAD"), RTSTR, strPath, 0);
+	}
+
+	strCmd.Format(_T("P78=+%s.pop1"), lpszMenuGroupName);
+	acedMenuCmd(strCmd);
+}
+
+void ElecMenu()
+{
+	InitExtMenu(_T("HCHELEC"), acpxDataLocation() + _T("\\HchElec\\HCHELEC.MNU"));
+}
+
+void MechMenu()
+{
+	InitExtMenu(_T("HCHMECH"), acpxDataLocation() + _T("\\HchMech\\HCHMECH.MNU"));
+}
+
+
+//////////////////////////////////////////////////////////////////////////
+
+
+void SetMenuChgState(int nVal)	// 현재메뉴 표시항목 비활성화 표시...
+{
+	if (nVal==-1)	return;
+
+	for (int i=0;;i++) 
+	{
+		if (g_pszMenuArr[i]==NULL)	break;		// 메뉴 갯수 카운팅...
+		TCHAR szBuf[_MAX_PATH] = {0};
+		_stprintf(szBuf, _T("G%s.ID_CP_MenuChg%d="), g_szCpMenu1, i+1);
+		if (nVal==i)
+			_tcscat(szBuf, _T("~"));
+		ads_menucmd(szBuf);
+	}
+}
+
+void SetCurrentMenu(int nVal)
+{
+	CpCoVariable varMenuFile(_T("StartUp\\MenuFile"));
+
+	for (int i=0;;i++) 
+	{
+		if (g_pszMenuArr[i]==NULL)	break;
+		if (i==nVal)
+			varMenuFile = g_pszMenuArr[nVal];
+	}	
+}
+
+int GetCurrentMenu()
+{
+	CpCoVariable varMenuFile(_T("StartUp\\MenuFile"));
+	if (varMenuFile.Type())
+	{
+		for (int i=0;;i++) 
+		{
+			if (g_pszMenuArr[i]==NULL)	break;
+			if (_tcsicmp(g_pszMenuArr[i], (const TCHAR*)varMenuFile)==0)
+				return i;
+		}
+	}
+	return -1;
+}
+
+//////////////////////////////////////////////////////////////////////////
+
+void LoadMenuFunc(int nVal)
+{
+	CString strCmd;
+	int i;
+	for (i=0;;i++) 
+	{
+		if (g_pszMenuArr[i]==NULL)	break;
+		for (int j=1; j<=14; j++) 
+		{
+			strCmd.Format(_T("G%s.pop%d=-"), g_pszMenuArr[i], j); // script에 space가 있으면 안된다... 
+			ads_menucmd(strCmd);
+		}
+	}
+
+	for (i=1; i<=14; i++)
+	{						
+		strCmd.Format(_T("P%d=+%s.pop%d"), i, g_pszMenuArr[nVal], i);
+		ads_menucmd(strCmd);
+	}
+
+	// 작업공간 전환시 항목 중복 방지... =+ -> +
+	for (i=0;;i++) 
+	{
+		if (g_pszMenuArr[i]==NULL)	break;
+		strCmd.Format(_T("G%s.pop16=-"), g_pszMenuArr[i]);
+		ads_menucmd(strCmd);
+	}
+	strCmd.Format(_T("P24=+%s.pop16"), g_szCpMenu1);
+	ads_menucmd(strCmd);
+
+	// 현재메뉴 표시항목 비활성화 표시...
+	SetMenuChgState(nVal);
+}
+
+//-- by iknow... 2006.7.4 --// AC2007  작업 공간 전환시 메뉴 모두 나왔을때 사용함수..
+void UnLoadMenuFunc(int nVal)
+{
+	CString strCmd;
+	int i;
+	for (i=0;;i++) 
+	{
+		if (g_pszMenuArr[i]==NULL)	break;
+		if (i==nVal)	continue;			// 현재 메뉴이면 내리지 않음...	
+		for (int j=1; j<=14; j++) 
+		{
+			strCmd.Format(_T("G%s.pop%d=-"), g_pszMenuArr[i], j); // script에 space가 있으면 안된다... 
+			ads_menucmd(strCmd);
+		}
+	}
+
+	// 작업공간 전환시 항목 중복 방지... =+ -> +
+	for (i=0;;i++) 
+	{
+		if (g_pszMenuArr[i]==NULL)	break;
+		strCmd.Format(_T("G%s.pop16=-"), g_pszMenuArr[i]);
+		ads_menucmd(strCmd);
+	}
+
+	strCmd.Format(_T("P24=+%s.pop16"), g_szCpMenu1);
+	ads_menucmd(strCmd);
+}
+
+
+// 캐드파워 메뉴1 표시...
+void CpLoadMenu1()	
+{
+	SetCurrentMenu(0);
+	LoadMenuFunc(0);	
+	
+	if (CPX::v2010<=AcInfoVersion()) // AC2010 부터 HELP 메뉴가 기본 로딩되는 현상 방지..
+	{		
+		CString strCmd;
+		strCmd.Format(_T("G%s.pop12=-"), g_szAcMenu);
+		ads_menucmd(strCmd);
+	}
+	else if (CPX::v2007<=AcInfoVersion() && AcInfoVersion()<=CPX::v2009) // AC2007 부터 HELP 메뉴가 기본 로딩되는 현상 방지..
+	{		
+		CString strCmd;
+		strCmd.Format(_T("G%s.pop11=-"), g_szAcMenu);
+		ads_menucmd(strCmd);
+	}
+}
+
+// 캐드파워 메뉴2 표시...
+void CpLoadMenu2()	
+{	
+	SetCurrentMenu(1);
+	LoadMenuFunc(1);	
+
+	if (CPX::v2010<=AcInfoVersion()) // AC2010 부터 HELP 메뉴가 기본 로딩되는 현상 방지..
+	{		
+		CString strCmd;
+		strCmd.Format(_T("G%s.pop12=-"), g_szAcMenu);
+		ads_menucmd(strCmd);
+	}
+	else if (CPX::v2007<=AcInfoVersion() && AcInfoVersion()<=CPX::v2009) // AC2007 부터 HELP 메뉴가 기본 로딩되는 현상 방지..
+	{		
+		CString strCmd;
+		strCmd.Format(_T("G%s.pop11=-"), g_szAcMenu);
+		ads_menucmd(strCmd);
+	}
+}
+
+
+// 오토캐드 메뉴 표시...
+void CpLoadMenu3()	
+{	
+	SetCurrentMenu(2);
+	LoadMenuFunc(2);
+}
+
+
+bool IsLoadProuctMenu()
+{
+	for (int i=0;;i++) 
+	{
+		if (g_pszMenuArr[i]==NULL)	break;
+		if (!acedIsMenuGroupLoaded(g_pszMenuArr[i]))	return false;
+	}
+	return true;
+}
+
+//////////////////////////////////////////////////////////////////////////
+
+
+void MNUupdate()
+{
+	CString msg;	//-- by iknow... 2005.8.24 --// 명칭수정..
+	msg.Format(_T("%s 기본메뉴를 초기화하여 적재 하시겠습니까?\
+			   \n\n메뉴 및 도구막대 중 사용자가 임의로 수정한 내용은 모두 손실됩니다!     "), acpxProductName());
+	if (AfxMessageBox(msg, MB_ICONQUESTION | MB_YESNO)!=IDYES)	return;
+
+	// 없앨까?
+	CpCoVariable varMnu(_T("StartUp\\MenuFile"));		// 1. 기본 MNU 변경. 
+	varMnu = g_szCpMenu1;
+
+	ReloadProductMenuSet();
+}
+
+void ReloadProductMenuSet()
+{
+	// 2002에서 생성된 MNC... 등의 파일은 2006 에서 로딩시 에러를 유발.
+	// 마이너 상위버전에서 생성된 파일이 하위버전에서 문제를 발생시키는 경우 있음...
+	// mnu 의 위치를 acpxDataLocation() -> acpxDataLocation(3) 이동..
+
+	CString strCpPath = acpxDataLocation(3) + _T("\\");
+	CString strAcPath;
+	VarGetString(_T("MENUNAME"), strAcPath);
+	int nPos = strAcPath.ReverseFind(_T('\\'));
+	if (nPos>0)
+		strAcPath = strAcPath.Left(nPos+1);		
+
+	// 입력에서 생략되므로 \ 를 / 로 수정한다.  
+	CString strAcPathCm = strAcPath;
+	strAcPathCm.Replace(_T('\\'), _T('/'));
+	CString strCpPathCm = strCpPath;
+	strCpPathCm.Replace(_T('\\'), _T('/'));	
+
+	
+	if (CPX::v2010<=AcInfoVersion()) // 이전버전과는 달리 MENU 명령으로 전체 초기화 안됌..
+	{		
+		if (acedIsMenuGroupLoaded(g_szCpMenu1))
+			ads_command(RTSTR, _T("CuiUnload"), RTSTR, g_szCpMenu1, 0);
+		if (acedIsMenuGroupLoaded(g_szCpMenu2))
+			ads_command(RTSTR, _T("CuiUnload"), RTSTR, g_szCpMenu2, 0);
+
+		// 재로딩 전 이전 파일 삭제...
+		::DeleteFile(strCpPath + g_szCpMenu1 + _T(".MNR"));
+		::DeleteFile(strCpPath + g_szCpMenu2 + _T(".MNR"));
+#ifdef _HCHCAD	//-- by iknow... 2005.11.18 --//	HCH 추가 메뉴 초기화 위해..
+		::DeleteFile(acpxDataLocation() + _T("\\HchElec\\HCHELEC.CUIX"));
+		::DeleteFile(acpxDataLocation() + _T("\\HchElec\\HCHELEC.MNR"));
+		::DeleteFile(acpxDataLocation() + _T("\\HchMech\\HCHMECH.CUIX"));
+		::DeleteFile(acpxDataLocation() + _T("\\HchMech\\HCHMECH.MNR"));
+#endif
+		// ac 및 cp 메뉴 로딩... ac는 경로 미지정.
+		//AfxMessageBox(strCpPathCm);
+		ads_command(RTSTR, _T("CuiLoad"), RTSTR, g_szAcMenu, 0); // Menu -> CuiLoad 로 수정..(acad2007문제발생)			
+		ads_command(RTSTR, _T("CuiLoad"), RTSTR, strCpPathCm + g_szCpMenu1 + _T(".CUIX"), 0);
+		ads_command(RTSTR, _T("CuiLoad"), RTSTR, strCpPathCm + g_szCpMenu2 + _T(".CUIX"), 0);
+
+		// 생성된 메뉴 파일을 오토캐드 설치 경로로 복사시킴..... 
+		// 16.2 에서 나중에 오토캐드만 실핸된 경우...메뉴 사라지는 현상 방지..
+		::CopyFile(strCpPath + g_szCpMenu1 + _T(".CUIX"), strAcPath + g_szCpMenu1 + _T(".CUIX"), FALSE);
+		::CopyFile(strCpPath + g_szCpMenu1 + _T(".MNR"), strAcPath + g_szCpMenu1 + _T(".MNR"), FALSE);
+		::CopyFile(strCpPath + g_szCpMenu1 + _T(".DLL"), strAcPath + g_szCpMenu1 + _T(".DLL"), FALSE);
+		::CopyFile(strCpPath + g_szCpMenu2 + _T(".CUIX"), strAcPath + g_szCpMenu2 + _T(".CUIX"), FALSE);
+		::CopyFile(strCpPath + g_szCpMenu2 + _T(".MNR"), strAcPath + g_szCpMenu2 + _T(".MNR"), FALSE);
+		::CopyFile(strCpPath + g_szCpMenu2 + _T(".DLL"), strAcPath + g_szCpMenu2 + _T(".DLL"), FALSE);
+	}
+	else if (CPX::v2006<=AcInfoVersion() && AcInfoVersion() <= CPX::v2009) // 이전버전과는 달리 MENU 명령으로 전체 초기화 안됌..
+	{		
+		if (acedIsMenuGroupLoaded(g_szCpMenu1))
+			ads_command(RTSTR, _T("CuiUnload"), RTSTR, g_szCpMenu1, 0);
+		if (acedIsMenuGroupLoaded(g_szCpMenu2))
+			ads_command(RTSTR, _T("CuiUnload"), RTSTR, g_szCpMenu2, 0);
+
+		// 재로딩 전 이전 파일 삭제...
+		::DeleteFile(strCpPath + g_szCpMenu1 + _T(".MNR"));
+		::DeleteFile(strCpPath + g_szCpMenu2 + _T(".MNR"));
+#ifdef _HCHCAD	//-- by iknow... 2005.11.18 --//	HCH 추가 메뉴 초기화 위해..
+		::DeleteFile(acpxDataLocation() + _T("\\HchElec\\HCHELEC.CUI"));
+		::DeleteFile(acpxDataLocation() + _T("\\HchElec\\HCHELEC.MNR"));
+		::DeleteFile(acpxDataLocation() + _T("\\HchMech\\HCHMECH.CUI"));
+		::DeleteFile(acpxDataLocation() + _T("\\HchMech\\HCHMECH.MNR"));
+#endif
+		// ac 및 cp 메뉴 로딩... ac는 경로 미지정.
+		ads_command(RTSTR, _T("CuiLoad"), RTSTR, g_szAcMenu, 0); // Menu -> CuiLoad 로 수정..(acad2007문제발생)			
+		ads_command(RTSTR, _T("CuiLoad"), RTSTR, strCpPathCm + g_szCpMenu1 + _T(".CUI"), 0);
+		ads_command(RTSTR, _T("CuiLoad"), RTSTR, strCpPathCm + g_szCpMenu2 + _T(".MNU"), 0);
+
+		// 생성된 메뉴 파일을 오토캐드 설치 경로로 복사시킴..... 
+		// 16.2 에서 나중에 오토캐드만 실핸된 경우...메뉴 사라지는 현상 방지..
+		::CopyFile(strCpPath + g_szCpMenu1 + _T(".CUI"), strAcPath + g_szCpMenu1 + _T(".CUI"), FALSE);
+		::CopyFile(strCpPath + g_szCpMenu1 + _T(".MNR"), strAcPath + g_szCpMenu1 + _T(".MNR"), FALSE);
+		::CopyFile(strCpPath + g_szCpMenu1 + _T(".DLL"), strAcPath + g_szCpMenu1 + _T(".DLL"), FALSE);
+		::CopyFile(strCpPath + g_szCpMenu2 + _T(".CUI"), strAcPath + g_szCpMenu2 + _T(".CUI"), FALSE);
+		::CopyFile(strCpPath + g_szCpMenu2 + _T(".MNR"), strAcPath + g_szCpMenu2 + _T(".MNR"), FALSE);
+		::CopyFile(strCpPath + g_szCpMenu2 + _T(".DLL"), strAcPath + g_szCpMenu2 + _T(".DLL"), FALSE);
+	}
+	else	// 2005 이하버전 의 경우.. MENU 명령으로 초기화
+	{
+		// 컴파일된 메뉴 항목을 제거해야 수정시 업데이트가 되며, 사전 오류방지..
+		::DeleteFile(strAcPath + g_szAcMenu + _T(".MNC"));	// ac메뉴 복사된 경우 처리해중.
+		::DeleteFile(strAcPath + g_szAcMenu + _T(".MNR"));
+		::DeleteFile(strAcPath + g_szAcMenu + _T(".MNS"));
+		::DeleteFile(strCpPath + g_szCpMenu1 + _T(".MNC"));  // cp메뉴1
+		::DeleteFile(strCpPath + g_szCpMenu1 + _T(".MNR"));
+		::DeleteFile(strCpPath + g_szCpMenu1 + _T(".MNS"));
+		::DeleteFile(strCpPath + g_szCpMenu2 + _T(".MNC"));  // cp메뉴2
+		::DeleteFile(strCpPath + g_szCpMenu2 + _T(".MNR"));
+		::DeleteFile(strCpPath + g_szCpMenu2 + _T(".MNS"));
+
+		// ac 및 cp 메뉴 로딩... ac는 경로 미지정.
+		ads_command(RTSTR, _T("Menu"), RTSTR, CString(g_szAcMenu) + _T(".MNU"), 0);			
+		ads_command(RTSTR, _T("MenuLoad"), RTSTR, strCpPathCm + g_szCpMenu1 + _T(".MNU"), 0);
+		ads_command(RTSTR, _T("MenuLoad"), RTSTR, strCpPathCm + g_szCpMenu2 + _T(".MNU"), 0);
+	}
+
+	int nMenuNum = GetCurrentMenu();
+	if (2==nMenuNum)
+		CpLoadMenu3();
+	else if (1==nMenuNum)
+		CpLoadMenu2();
+	else
+		CpLoadMenu1();		// 없거나 다른 모든 경우.. 캐드파워 1째 메뉴..
+}
+
+
+bool GetMainMenuGroup(const TCHAR* pszExcept, TCHAR* pszMenuGroup, int &nCount)  
+{
+	LPCTSTR pRegKey = NULL;
+#if (defined(_ACR19) || defined(_ACR23))
+	pRegKey = acdbHostApplicationServices()->getMachineRegistryProductRootKey();
+#else
+	pRegKey = acrxProductKey();
+#endif
+
+	TCHAR regpath[128];  
+	_stprintf(regpath, _T("%s\\Profiles"), pRegKey);  
+	HKEY rProfile = NULL;
+	TCHAR pszProfile[32] = {0};	// 2007.1 x64 Migration  
+	DWORD dwCount = 32l * sizeof(TCHAR);	//-- by iknow... 2006.6.13 --// unicode 지원	* sizeof(TCHAR)
+	if (::RegOpenKeyEx(HKEY_CURRENT_USER, regpath, 0, KEY_READ, &rProfile) == ERROR_SUCCESS) 
+	{
+		::RegQueryValueEx(rProfile, _T(""), 0, NULL, (BYTE*)pszProfile, &dwCount);  
+		::RegCloseKey(rProfile);
+	} 
+	else
+		return false;
+
+	_stprintf(regpath, _T("%s\\Profiles\\%s\\General Configuration"), pRegKey, pszProfile);  
+	HKEY rMenu = NULL;
+	TCHAR pszMenu[_MAX_PATH] = {0};	// 2007.1 x64 Migration  
+	dwCount = _MAX_PATH * sizeof(TCHAR);	//-- by iknow... 2006.6.13 --// unicode 지원	* sizeof(TCHAR)	
+	if (::RegOpenKeyEx(HKEY_CURRENT_USER, regpath, 0, KEY_READ, &rMenu) == ERROR_SUCCESS) 
+	{
+		::RegQueryValueEx(rMenu, _T("MenuFile"), 0, NULL, (BYTE*)pszMenu, &dwCount);  
+		::RegCloseKey(rMenu);
+	} 
+	else
+		return false;
+
+	bool bRet = false;
+	if (_tcslen(pszMenu)>0)
+	{  
+		_tcscat(pszMenu, _T(".mnu"));  
+		FILE *fp = _tfopen(pszMenu, _T("r"));  
+		if (fp == NULL) return false;
+		
+		//-- by iknow... 2006.6.13 --// mnu 파일은 아스키 유지됨...
+		char buf[256] = {0};	
+		int nPopCnt = 0;
+		while (!feof(fp)) 
+		{
+			fgets(buf, 256, fp);
+			if (strstr(buf, "***MENUGROUP=")==buf) 
+			{  
+				char temp[32] = {0};  
+				strcpy(temp, buf+13);  
+				strtok(temp, " \t\n\r");	// spaces are not allowed in MenuGroup name.       
+				if (stricmp(CT2A(pszExcept), temp)==0) 
+					break;
+				_tcscpy(pszMenuGroup, CA2T(temp));  
+				bRet = true;
+			}
+
+			if (bRet && strstr(buf, "***POP")==buf) 
+			{  
+				//if (strstr(buf, "***POP17")==buf) break; // for R14...
+				if (strstr(buf, "***POP500")==buf) break; //  for R15...  
+
+				char temp[32] = {0};  
+				strcpy(temp, buf+6);  
+				strtok(temp, " \t\n\r");  
+				nPopCnt = atoi(temp);
+			}
+		}
+		if (bRet && nPopCnt>0) nCount = nPopCnt;
+		fclose(fp);
+	}
+	return bRet;
+}
+
+
+/*
+bool GetMainMenuGroup(const char* pszExcept, char* pszMenuGroup, int &nCount)
+{
+	LPDISPATCH pDispatch = acedGetAcadWinApp()->GetIDispatch(TRUE);
+	
+	HRESULT hr = S_OK;
+	IAcadApplication *pAcadApp = NULL;
+	hr = pDispatch->QueryInterface(IID_IAcadApplication, (LPVOID*)&pAcadApp);
+	if (FAILED(hr)) return false;
+
+	IAcadMenuGroups *pMenuGrps = NULL;
+	hr = pAcadApp->get_MenuGroups(&pMenuGrps);
+	pAcadApp->Release();
+	if (FAILED(hr)) return false;
+
+	long lCount = 0l;
+	hr = pMenuGrps->get_Count(&lCount);
+	if (FAILED(hr)) { pMenuGrps->Release(); return false; }
+
+	VARIANT vI;
+	vI.vt = VT_I4;
+	IAcadMenuGroup* pMenuGroup = NULL;
+	long lMax = 0l;
+	BSTR bstrName = NULL;
+	CString except(pszExcept);
+	BSTR bstrExcept = except.AllocSysString();
+
+	for (vI.lVal=0l; vI.lVal<lCount; vI.lVal++) {
+		hr = pMenuGrps->Item(vI, &pMenuGroup);
+		if (FAILED(hr)) continue;
+
+		BSTR bstrTemp;
+		hr = pMenuGroup->get_Name(&bstrTemp);
+		if (SUCCEEDED(hr)) {			
+			if (_wcsicmp((LPCWSTR)bstrExcept, (LPCWSTR)bstrTemp) == 0) continue;
+
+			IAcadPopupMenus *pMenus;
+			hr = pMenuGroup->get_Menus(&pMenus);
+			if (SUCCEEDED(hr)) {
+				long lTemp = 0l;
+				hr = pMenus->get_Count(&lTemp);
+				if (SUCCEEDED(hr) && lTemp > lMax) {
+					lMax = lTemp;
+					if (bstrName) ::SysFreeString(bstrName);
+					bstrName = ::SysAllocString(bstrTemp);
+				}
+			}
+
+			::SysFreeString(bstrTemp);
+		}
+
+		pMenuGroup->Release();
+		pMenuGroup = NULL;
+	}
+
+	::SysFreeString(bstrExcept);
+
+	if (bstrName) {
+		CString buf((LPCWSTR)bstrName);
+		_tcscpy(pszMenuGroup, buf);  
+		nCount = (int)lMax;
+		return true;
+	}
+
+	return false;
+}
+*//*
+bool getMenuGroup(CString strName, IAcadMenuGroup **pVal)
+{
+	IAcadApplication *acadApp = NULL;
+	LPDISPATCH pDisp = NULL;
+
+	pDisp = acedGetAcadWinApp()->GetIDispatch(TRUE);
+	if (pDisp == NULL) return false;
+	
+	HRESULT hr = S_OK;
+	hr = pDisp->QueryInterface(IID_IAcadApplication, (LPVOID*)&acadApp);
+	if (FAILED(hr)) return false;
+
+	LPDISPATCH  pTempDisp = NULL;
+	IAcadMenuGroups *mnuGrps = NULL;
+
+	//get the menu groups
+	hr = acadApp->get_MenuGroups(&mnuGrps);
+	acadApp->Release();
+	if (FAILED(hr)) return false;
+
+	long cnt = 0;
+	hr = mnuGrps->get_Count(&cnt);
+	if (FAILED(hr)) { mnuGrps->Release(); return false; }
+
+	//get AutoCAD menu group. say it is index 0.
+	IAcadMenuGroup *mnuGrp = NULL;
+	VARIANT  vtName;
+	vtName.vt = VT_I4;
+	if (strName.IsEmpty()) {
+		vtName.lVal = 0;
+		hr = mnuGrps->Item(vtName, &mnuGrp); // 맨 첫 메뉴 그룹을 선택한다.
+		if (FAILED(hr)) mnuGrp = NULL;
+	} else {
+		for (long i=0; i<cnt; i++) {
+			vtName.lVal = i;
+			hr = mnuGrps->Item(vtName, &mnuGrp);
+			if (FAILED(hr)) { mnuGrp = NULL; break; }
+
+			BSTR grpName;
+			hr = mnuGrp->get_Name(&grpName);
+			if (FAILED(hr)) { mnuGrp->Release(); mnuGrp = NULL; break; }
+			CString cgrpName(grpName);
+			SysFreeString(grpName);
+
+			if (cgrpName.CompareNoCase(strName)==0) break;
+			else { mnuGrp->Release(); mnuGrp = NULL; }
+		}
+	}
+
+	mnuGrps->Release();
+	if (!mnuGrp) return false;
+
+	*pVal = mnuGrp;
+	return true;
+}
+
+void createMenuMgr(CString strMenuGroup)
+{
+	IAcadMenuGroup *mnuGrp = NULL;
+	if (!getMenuGroup(strMenuGroup, &mnuGrp)) return;
+
+	//now get all the popup menus 
+	IAcadPopupMenus  *mnus = NULL;
+	HRESULT hr = S_OK;
+	hr = mnuGrp->get_Menus(&mnus);
+	mnuGrp->Release();
+	if (FAILED(hr)) return;
+
+	long cnt = 0l;
+	hr = mnus->get_Count(&cnt);
+	if (FAILED(hr)) return;
+
+	IAcadPopupMenu *pMenu = NULL;
+	hr = mnus->Add(L"Menu 전환", &pMenu);
+	mnus->Release();
+	if (FAILED(hr)) return;
+
+	VARIANT  vtIndex;
+	vtIndex.vt = VT_I4;
+	vtIndex.lVal = cnt;
+	hr = pMenu->InsertInMenuBar(vtIndex);
+	if (FAILED(hr)) {
+		pMenu->Release();
+		return;
+	}
+
+	TCHAR szMenuGroup1[64], szMenuGroup2[64]; 
+	::LoadString(_hdllInstance, IDS_MENUGROUP1, szMenuGroup1, 64);
+	::LoadString(_hdllInstance, IDS_MENUGROUP2, szMenuGroup2, 64);
+
+	CString strMenu1, strMenu2;
+	strMenu1.Format(_T("%s Menu"), szMenuGroup1);
+	strMenu2.Format(_T("%s Menu"), szMenuGroup2);
+	BSTR bstrMenu1 = strMenu1.AllocSysString();
+	BSTR bstrMenu2 = strMenu2.AllocSysString();
+
+	VARIANT_BOOL vbool = (VARIANT_BOOL)0xFFFF;
+	IAcadPopupMenuItem *pItem = NULL;
+	vtIndex.lVal = 0l;
+	hr = pMenu->AddMenuItem(vtIndex, bstrMenu1, L"CpLoadMenu1 ", &pItem);
+	if (acedIsMenuGroupLoaded(szMenuGroup1))
+		pItem->put_Check(vbool);
+	vtIndex.lVal = 1l;
+	hr = pMenu->AddMenuItem(vtIndex, bstrMenu2, L"CpLoadMenu2 ", &pItem);
+	if (acedIsMenuGroupLoaded(szMenuGroup2))
+		pItem->put_Check(vbool);
+
+	::SysFreeString(bstrMenu1);
+	::SysFreeString(bstrMenu2);
+
+	pMenu->Release();
+}
+
+void cleanupMenuMgr(CString strMenuGroup)
+{
+	IAcadMenuGroup *mnuGrp = NULL;
+	if (!getMenuGroup(strMenuGroup, &mnuGrp)) return;
+
+	//now get all the popup menus 
+	IAcadPopupMenus *mnus = NULL;
+	HRESULT hr = S_OK;
+	hr = mnuGrp->get_Menus(&mnus);
+	mnuGrp->Release();
+	if (FAILED(hr)) return;
+
+	long cnt = 0l;
+	hr = mnus->get_Count(&cnt);
+	if (FAILED(hr)) return;
+
+	VARIANT vtIndex;
+	vtIndex.vt = VT_I4;
+	IAcadPopupMenu *mnu = NULL;
+	for (long i=0l; i<cnt; i++) {
+		vtIndex.lVal = i;
+		hr = mnus->Item(vtIndex, &mnu);
+		if (FAILED(hr)) { vtIndex.lVal = 0; break; }
+
+		BSTR tempName;
+		hr = mnu->get_NameNoMnemonic(&tempName);
+		mnu->Release();
+		if (FAILED(hr)) { vtIndex.lVal = 0; break; }
+		CString mnuName(tempName);
+		SysFreeString(tempName);
+		
+		if(mnuName.CompareNoCase(_T("Menu 전환"))==0) { 
+			mnu->RemoveFromMenuBar(); // 이걸로 하면 내려가긴 하는데 다시 안올라온다.
+			break;
+		}
+	}
+
+//	if (vtIndex.lVal)
+//		hr = mnus->RemoveMenuFromMenuBar(vtIndex); // 이걸로 하면 내려가질 않는다.
+
+//	VARIANT vtIndex;
+//	VariantInit(&vtIndex);
+//	V_VT(&vtIndex) = VT_BSTR;
+//	V_BSTR(&vtIndex) = L"Menu 전환";
+//	hr = mnus->RemoveMenuFromMenuBar(vtIndex);
+	mnus->Release();
+	if (FAILED(hr)) return;
+}
+*/
+//#undef	MENUGROUP_2

@@ -1,0 +1,7 @@
+
+LIBRARY      "CpKeyMac"
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE	
+

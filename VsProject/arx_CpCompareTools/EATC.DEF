@@ -1,0 +1,8 @@
+
+LIBRARY      "CpCompareTools"
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+
+	Compare

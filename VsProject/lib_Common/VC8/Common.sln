@@ -1,0 +1,27 @@
+Microsoft Visual Studio Solution File, Format Version 8.00
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Common", "Common.vcproj", "{1754CFBE-D0D3-45E2-8924-1D7F0E76BADA}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfiguration) = preSolution
+		Release_R15 = Release_R15
+		Release_R15_MT = Release_R15_MT
+		Release_R16 = Release_R16
+		Release_R16_MT = Release_R16_MT
+	EndGlobalSection
+	GlobalSection(ProjectConfiguration) = postSolution
+		{1754CFBE-D0D3-45E2-8924-1D7F0E76BADA}.Release_R15.ActiveCfg = Release_R15|Win32
+		{1754CFBE-D0D3-45E2-8924-1D7F0E76BADA}.Release_R15.Build.0 = Release_R15|Win32
+		{1754CFBE-D0D3-45E2-8924-1D7F0E76BADA}.Release_R15_MT.ActiveCfg = Release_R15_MT|Win32
+		{1754CFBE-D0D3-45E2-8924-1D7F0E76BADA}.Release_R15_MT.Build.0 = Release_R15_MT|Win32
+		{1754CFBE-D0D3-45E2-8924-1D7F0E76BADA}.Release_R16.ActiveCfg = Release_R16|Win32
+		{1754CFBE-D0D3-45E2-8924-1D7F0E76BADA}.Release_R16.Build.0 = Release_R16|Win32
+		{1754CFBE-D0D3-45E2-8924-1D7F0E76BADA}.Release_R16_MT.ActiveCfg = Release_R16_MT|Win32
+		{1754CFBE-D0D3-45E2-8924-1D7F0E76BADA}.Release_R16_MT.Build.0 = Release_R16_MT|Win32
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal

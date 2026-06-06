@@ -1,0 +1,267 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어(대한민국) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 18, 1\r\n"
+    "#pragma code_page(949)\r\n"
+    "#endif //_WIN32\r\n"
+    "#include ""res\\CpUserInfo.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""l.kor\\afxres.rc""          // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 11,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041204b0"
+        BEGIN
+            VALUE "Comments", "by Lado"
+            VALUE "CompanyName", "주식회사 엔씨피"
+            VALUE "FileDescription", "CpUserInfo DLL"
+            VALUE "FileVersion", "1, 0, 0, 1"
+            VALUE "InternalName", "CpUserInfo"
+            VALUE "LegalCopyright", "Copyright (C) 2002"
+            VALUE "OriginalFilename", "CpUserInfo.DLL"
+            VALUE "ProductName", "Cadpower 2026"
+            VALUE "ProductVersion", "11, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x412, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_USERINFO_DLG DIALOGEX 0, 0, 290, 257
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION " 고객 카드 발급 신청서 작성"
+FONT 9, "굴림", 400, 0, 0x0
+BEGIN
+    PUSHBUTTON      "시스템 사양 입력",IDC_USER_HARDWARE_INFO,166,30,114,14
+    EDITTEXT        IDC_COMPANY,80,30,77,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_USER_ADDRESS,80,48,200,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_USER,80,66,77,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_USER_PHONE,80,83,77,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_USER_FAX,80,100,77,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_DEALER,80,120,77,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_DEALER_PHONE,80,137,77,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "고객 카드 발급 신청서 인쇄",IDC_PRINT,19,236,114,14
+    DEFPUSHBUTTON   "확인",IDOK,160,236,50,14
+    PUSHBUTTON      "취소",IDCANCEL,218,236,50,14
+    EDITTEXT        IDC_CADPOWER_SN,80,156,77,14,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_APPLICATION_CODE1,80,173,77,14,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_APPLICATION_CODE2,80,190,77,14,ES_AUTOHSCROLL | WS_DISABLED
+    RTEXT           "*  회사명",IDC_STATIC,8,30,65,14,SS_CENTERIMAGE
+    RTEXT           "*  사용자",IDC_STATIC,8,66,65,14,SS_CENTERIMAGE
+    RTEXT           "*  전화 번호",IDC_STATIC,8,83,65,14,SS_CENTERIMAGE
+    RTEXT           "공급자",IDC_STATIC,8,120,65,14,SS_CENTERIMAGE
+    RTEXT           "전화 번호",IDC_STATIC,8,137,65,14,SS_CENTERIMAGE
+    RTEXT           "응용프로그램 코드 1",IDC_STATIC,8,173,65,14,SS_CENTERIMAGE
+    RTEXT           "일련 번호",IDC_STATIC,8,156,65,14,SS_CENTERIMAGE
+    RTEXT           "*  주소",IDC_STATIC,8,48,65,14,SS_CENTERIMAGE
+    CTEXT           "TEL: 02-584-6480    FAX: 02-587-1803, E-Mail: info@cadpoint.co.kr ",IDC_STATIC,7,213,277,14,SS_CENTERIMAGE,WS_EX_STATICEDGE
+    CONTROL         148,IDC_STATIC,"Static",SS_BITMAP | SS_REALSIZEIMAGE | SS_SUNKEN,166,66,114,151
+    RTEXT           "응용프로그램 코드 2",IDC_STATIC,8,190,65,14,SS_CENTERIMAGE
+    CTEXT           "'*' 표시 항목은 반드시 기입하여 주시기 바랍니다.",IDC_STATIC,7,7,277,14,SS_CENTERIMAGE,WS_EX_STATICEDGE
+    RTEXT           "*  팩스 번호",IDC_STATIC,8,100,65,14,SS_CENTERIMAGE
+END
+
+IDD_SYSTEMINFO_DLG DIALOGEX 0, 0, 255, 257
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "사용자 시스템 사양(A/S용 추가 정보 입력란)"
+FONT 9, "굴림", 400, 0, 0x0
+BEGIN
+    EDITTEXT        IDC_BRAND,174,9,73,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_OS,174,26,73,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_CPU,174,44,73,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_GRAPHIC_CARD,174,63,73,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_RAM,174,81,73,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_PLOTTER,174,98,73,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_PRINTER,174,116,73,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_HANGUL,174,135,73,12,ES_AUTOHSCROLL
+    CONTROL         "사용",IDC_IT_USE,"Button",BS_AUTORADIOBUTTON | WS_GROUP,143,167,29,10
+    CONTROL         "미사용",IDC_IT_UNUSE,"Button",BS_AUTORADIOBUTTON,189,167,35,10
+    CONTROL         "서버 사용",IDC_NET_SERVER,"Button",BS_AUTORADIOBUTTON | WS_GROUP,143,186,43,10
+    CONTROL         "서버 미사용",IDC_IT_NOSERVER,"Button",BS_AUTORADIOBUTTON,189,186,50,10
+    EDITTEXT        IDC_EMAIL,41,216,207,12,ES_AUTOHSCROLL
+    DEFPUSHBUTTON   "확인",IDOK,146,236,50,14
+    PUSHBUTTON      "취소",IDCANCEL,198,236,50,14
+    LTEXT           "CPU ",IDC_STATIC,154,47,17,8
+    LTEXT           "RAM ",IDC_STATIC,154,84,18,8
+    LTEXT           "플로터 ",IDC_STATIC,150,100,22,8
+    LTEXT           "한글 ",IDC_STATIC,156,137,16,8
+    LTEXT           "프린터 ",IDC_STATIC,150,119,22,8
+    LTEXT           "그래픽 카드 ",IDC_STATIC,134,65,37,8
+    GROUPBOX        "Internet",IDC_STATIC,131,151,117,55
+    LTEXT           "e-mail ",IDC_STATIC,13,218,23,8
+    LTEXT           "사용 OS ",IDC_STATIC,143,29,28,8
+    LTEXT           "컴퓨터 브랜드  ",IDC_STATIC,127,12,44,8
+    CONTROL         146,IDC_STATIC,"Static",SS_BITMAP | SS_CENTERIMAGE,7,9,111,197,WS_EX_STATICEDGE
+END
+
+IDD_CPABOUT_DIALOG DIALOGEX 0, 0, 283, 248
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "제품 정보"
+FONT 9, "굴림", 400, 0, 0x0
+BEGIN
+    PUSHBUTTON      "확 인",IDOK,116,224,50,17
+    CONTROL         "",IDC_BMP_TOP,"Static",SS_BITMAP | SS_REALSIZEIMAGE,2,5,13,14
+    EDITTEXT        IDC_ABOUT_EDIT,3,157,276,57,ES_MULTILINE | ES_AUTOVSCROLL | ES_AUTOHSCROLL | ES_READONLY | NOT WS_BORDER,WS_EX_STATICEDGE
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO
+BEGIN
+    IDD_USERINFO_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 283
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 250
+    END
+
+    IDD_SYSTEMINFO_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 248
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 250
+    END
+
+    IDD_CPABOUT_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 276
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 241
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_COMPUTER            BITMAP                  "res\\cadpower.bmp"
+IDB_WZ2COMMENT          BITMAP                  "res\\wz2comme.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE
+BEGIN
+    IDS_CARD_TITLE          "CADPOWER 2005 고객 카드 발급 신청서"
+    IDS_CARD_TITLE_LT       "CP LT 2005 고객 카드 발급 신청서"
+    IDS_CARD_ADDRESS        "(주)코스펙 서울특별시 강남구 역삼동 763-22 메이플라워 멤버스빌 2층 135-924"
+    IDS_CARD_PHONE          "TEL : 02-584-6480    FAX : 02-587-1803"
+    IDS_CARD_NAME           "NCP co., ltd."
+    IDS_CARD_HTTP           "http://www.cadpoint.co.kr"
+END
+
+#endif    // 한국어(대한민국) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE 18, 1
+#pragma code_page(949)
+#endif //_WIN32
+#include "res\CpUserInfo.rc2"  // non-Microsoft Visual C++ edited resources
+#include "l.kor\afxres.rc"          // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

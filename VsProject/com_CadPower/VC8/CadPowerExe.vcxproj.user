@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release_App1|x64'">
+    <LocalDebuggerWorkingDirectory>C:\Users\gslee\AppData\Roaming\NCP\CP 2015</LocalDebuggerWorkingDirectory>
+    <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
+    <LocalDebuggerCommand>C:\Program Files\NCP\CP 2015\cp2015.exe</LocalDebuggerCommand>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release_R22|x64'">
+    <LocalDebuggerWorkingDirectory>C:\Users\ydsong\AppData\Roaming\NCP\CadPower 2023 CADian</LocalDebuggerWorkingDirectory>
+    <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
+    <LocalDebuggerCommand>C:\Program Files\NCP Global\CadPower 2023 CADian\CadPower 2023 C.exe</LocalDebuggerCommand>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release_R22_MT|x64'">
+    <LocalDebuggerWorkingDirectory>C:\Users\gslee\AppData\Roaming\NCP\CP 2015</LocalDebuggerWorkingDirectory>
+    <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
+    <LocalDebuggerCommand>C:\Program Files\NCP\CP 2015\cp2015.exe</LocalDebuggerCommand>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release_R22|Win32'">
+    <LocalDebuggerCommand>C:\Program Files\NCP\CP 2018\CP.exe</LocalDebuggerCommand>
+    <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
+  </PropertyGroup>
+</Project>

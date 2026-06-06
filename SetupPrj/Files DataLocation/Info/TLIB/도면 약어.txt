@@ -1,0 +1,90 @@
+A.C	Air conditioning	
+A.D	Air Duct Shaft		
+AL.	Aluminum		알루미늄
+ALT. 	Alternate		대안
+APP.	Approximate		근사치
+ARCH. 	Architectural		건축
+BD.	Board			판
+BLDG.	Building		빌딩
+B.M	Bench Mark		수준원칙
+BOT/	Bottom of		~의 하부 부터
+CH.	Chimney			굴뚝
+C.H	Ceiling Height		천정고
+COL.	Column			기둥
+CONC.	Concrete		콘크리트
+CONT.	Continuous		계속되는, 연속적인
+D.	Deep Depth		깊이
+D.C	Dust Chute		쓰레기 투입구
+DET. 	Detail			상세
+DIA.	Diameter		지름
+DIM.	Dimension		치수
+DN.	Down			내림, 내려감
+D.O	Door Opening		창호 개구부
+DWG.	Drawing			그림, 도면
+EA.	Each			~개
+E.C	Exposed Construction	노출 구조
+EJ.	Expansion Joint		신축 줄눈
+EL.	Earth Level		표고
+ELE.	Elevation		입면
+ELEC.	Electrical		전기
+ELEV. 	Elevator		엘리베이터
+EP.	Emulsion Paint		
+EPS.	Electrical pipe Shaft	전기 설비 덕트
+EQ.	Equal			동등한, 균등한
+EXT.	Exterior		외부
+F.B	Flat Bar		평철판
+FCU.	Fan Coil Unit
+FD.	Floor Drain		바닥 배수구
+FIN.	Finish			마감
+FL.	Floor Level
+GALV.	Galvanized		아연 도금
+GL.	Ground Level		지표선
+GYP.	Gypsum			석고
+H.	High, Height		높이
+HDW.	Hardware
+HOR.	Horizontal		수평의
+IN	In			입구
+INT.	Interior		근사치
+L.	Landscape		조경
+MAX.	Maximum			최대값
+MECH.	Mehanical		설비
+MFR.	Manufacturer		제조 업자
+MH.	Man Hole		맨홀
+MIN	Minimum			최소값
+NO.	Number			번호
+NTS.	Not To Scale		
+O.P	Oil Paint		유성 페이트
+OPNG.	Opening			개구부
+OUT	Out			출구
+P.C	Precast Concrete
+P.E	Polyethylene		폴리 에틸렌
+PL.	Plate
+PLAS.	Plaster
+PLY.	Plywood			합판
+PS.	Pipe shaft(Space)
+PVC.	Polyvinyl Chloride
+R(r)	Radius			반지름
+R.	Riser			계단의 수직판
+RC.	Reinforced Concrete	철근콘크리트
+ST.	Steel			철재
+S.T	Smoke Tower		배기구
+STF.				쇠흙손 마감
+STOR.	Storage			창고
+STRUC.	Structural		구조
+STS.	Stainless Steel		스테인레스 스틸
+T/	Top of			~의 상단
+T:	Thick/Thickness		두께
+T.	Tread			계단의 디딤판
+TEL.	Telephone		전화
+TYP.	Typical			전형적인
+UP	Up			오름
+VAR.	Variable		변화치
+VER.	Vertical		수직의
+W.	Wide/ Width		폭
+W/	With			~와, ~위
+WD.	Wood			목재
+WM.	Wire Mesh
+W/O	Without
+W/p.	Work Point		시공 기준점
+WT.	Weight			중량
+	

@@ -1,0 +1,223 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{026a577d-be47-4aa9-bbac-aa357695f814}</UniqueIdentifier>
+      <Extensions>cpp;c;cxx;rc;def;r;odl;idl;hpj;bat</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{d028bcd3-41f7-4c21-83bd-8519659b80f0}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{198ed68c-3ac2-4297-8754-ed8feca4ed71}</UniqueIdentifier>
+      <Extensions>ico;cur;bmp;dlg;rc2;rct;bin;cnt;rtf;gif;jpg;jpeg;jpe</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\arxmfctmpl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CadFunc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ComboBoxExt.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ComboEdit.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CpWindow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\explodePolylineForWall.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\isEntLayer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\StdAfx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib_Version\swLock.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\WINDOW.CPP">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\WindowCFG.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\WindowConfigDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\WindowLayerDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\WindowPlanDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\WindowTypeDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\WMOD.CPP">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\wmodClass.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\CpWindow.def">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\RES\CpWindow.rc2">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\KIND_DET.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\KIND_SIM.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\trim_type1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\trim_type2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\trim_type3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\trim_type4.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\WIN_SIM1.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\win_sim10.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\WIN_SIM2.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\WIN_SIM3.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\WIN_SIM4.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\WIN_SIM5.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\WIN_SIM6.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\WIN_SIM7.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\WIN_SIM8.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\WIN_SIM9.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\window_detail1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\window_detail10.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\window_detail2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\window_detail3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\window_detail4.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\window_detail5.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\window_detail6.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\window_detail7.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\window_detail8.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\window_detail9.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\window_layer.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\window_setting.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\window_sill1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\window_sill2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="..\CpWindow.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\CadFunc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ComboBoxExt.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ComboEdit.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\explodePolylineForWall.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\isEntLayer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\RESOURCE.H">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\StdAfx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\lib_Version\swLock.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Window.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\WindowCFG.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\WindowConfigDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\WindowLayerDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\WindowPlanDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\WindowTypeDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\WMOD.H">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\wmodClass.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

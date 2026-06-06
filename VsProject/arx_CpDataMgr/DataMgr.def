@@ -1,0 +1,11 @@
+
+LIBRARY      "CpDataMgr"
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+
+	DataMgr
+
+	copySymbolTableRecord
+	dealDimStyleStuff

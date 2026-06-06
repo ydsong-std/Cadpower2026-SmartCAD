@@ -1,0 +1,7 @@
+﻿  StdAfx.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+  CpData.cpp
+..\CpData.def(4): warning LNK4017: 대상 플랫폼에는 DESCRIPTION 문이 지원되지 않습니다. 무시됩니다.
+     x64_Release\CpData.lib 라이브러리 및 x64_Release\CpData.exp 개체를 생성하고 있습니다.
+  CpData.vcxproj -> F:\DEV\Source\CADPOWER\CP2018_SRC_FULL\VsProject\etc_CpData\VC8\x64_Release\CpData.dll
+          1개 파일이 복사되었습니다.

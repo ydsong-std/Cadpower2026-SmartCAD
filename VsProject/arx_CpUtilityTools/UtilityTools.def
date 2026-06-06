@@ -1,0 +1,24 @@
+
+LIBRARY      "CpUtilityTools"
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+
+
+	AperturePickbox
+	SnapUCSMode
+	Zoom1
+	Zoom2
+	Zoom3
+	Zoom4
+	Zoom5
+	ZoomX
+	ListBlockName
+	ListEntityName
+	ListLinetypeName
+	ListTextStyle
+	ListColorNumber
+	LimitsUpdate
+	ListLayerName
+	

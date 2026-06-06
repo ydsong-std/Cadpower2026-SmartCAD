@@ -1,0 +1,87 @@
+
+(defun c:Snap_Ucs_Mode ( / sn_id)
+   (cadpl)
+   (print ">> Snap & Ucs Angle Mode")
+   ;(lisp_init)
+   (setvar "cmdecho" 0)
+   (setq cu_oor (getvar "orthomode"))  ;/* Current orthomode  */
+   (setvar "orthomode" 0)
+   (setq sn_id (load_dialog "sn.dcl"))
+   (if (not (new_dialog "sn" sn_id))
+      (exit))
+   (sld_image "sn1" "cadp3(sn01)")
+   (sld_image "sn2" "cadp3(sn02)")
+   (sld_image "sn3" "cadp3(sn03)")
+   (if suam (set_tile "sn4" "1")(set_tile "sn5" "1"))
+
+   (action_tile "sn1" "(setq mo $key)")
+   (action_tile "sn2" "(setq mo $key)")
+   (action_tile "sn3" "(setq mo $key)")
+   (action_tile "sn4" "(setq suam T)")
+   (action_tile "sn5" "(setq suam nil)")
+   (action_tile "cancel" "(done_dialog -1)")
+   (action_tile "help"   "(help_sld \"cadph(sn)\")")
+   (setq retcod (start_dialog))
+
+   (if (/= retcod -1)
+     (cond ((= mo "sn1") (sn_act1 suam))
+           ((= mo "sn2") (sn_act2 suam))
+           ((= mo "sn3") (sn_act3 suam))
+     )
+   )
+   (unload_dialog sn_id)
+   (setvar "orthomode" cu_oor)
+   ;(lisp_reco)
+   (princ)
+)
+
+(defun sn_act1 (suam / a1 a2 ang)
+    (setq a1 (getpoint "\n각도 첫번째 점: "))
+    (setq a2 (getpoint a1 "\n각도 두번째 점: ")) (setq ang (rtd (angle a1 a2)))
+    (if suam (progn
+          (command "snap" "r" a1 a2) (command "units" "" "" "" "" ang "")
+       )
+       (command "snap" "r" a1 a2)
+    )
+)
+
+(defun sn_act2 (suam / sent sen sp ep ang)
+   (setq sent (entsel "\n선 선택: "))
+   (if sent
+      (progn
+         (setq sent (entget (car sent)))
+         (setq sen (cdr (assoc 0 sent)))
+         (if (= sen "LINE")
+            (progn
+               (setq sp (cdr (assoc 10 sent)))
+               (setq ep (cdr (assoc 11 sent)))
+               (setq ang (rtd (angle sp ep)))
+               (if suam
+                  (progn
+                     (command "units" "" "" "" "" ang "")
+                     (command "snap" "r" sp ep)
+                  )
+                  (command "snap" "r" sp ep)
+               )
+            )
+            (princ "\n<*ERROR*> Selected entity is not LINE.")
+         )
+      )
+   )
+)
+
+(defun sn_act3 (suam)
+   (setq c1 (list 0 0) c2 (list 10 0))
+   (if suam
+      (progn
+         (command "units" "" "" "" "" 0 "")
+         (setvar "snapang" 0)
+         (command "snap" "off")
+      )
+      (progn
+         (setvar "snapang" 0)
+         (command "snap" "off")
+      )
+   )
+)
+(princ)

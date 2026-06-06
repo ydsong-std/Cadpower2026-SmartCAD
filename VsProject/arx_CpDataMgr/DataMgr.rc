@@ -1,0 +1,191 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Korean resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#include ""res\\DataMgr.rc2"" // non-Microsoft Visual C++ edited resources\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,15
+ PRODUCTVERSION 10,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "Comments", "by Lado"
+            VALUE "CompanyName", "ÁÖ½ÄÈ¸»ç ¿£¾¾ÇÇ"
+            VALUE "FileDescription", "DataMgr ObjectARX application"
+            VALUE "FileVersion", "1, 0, 0, 15"
+            VALUE "InternalName", "DataMgr"
+            VALUE "LegalCopyright", "Copyright 2003"
+            VALUE "OriginalFilename", "CpDataMgr.irx"
+            VALUE "ProductName", "Cadpower 2026"
+            VALUE "ProductVersion", "10, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_DIALOG_DATAMGR DIALOGEX 0, 0, 327, 293
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "CP Data Manager"
+FONT 9, "±¼¸²", 0, 0, 0x1
+BEGIN
+    PUSHBUTTON      "OK",IDOK,73,272,80,14,NOT WS_VISIBLE | NOT WS_TABSTOP
+    DEFPUSHBUTTON   "Exit",IDCANCEL,73,272,182,14
+    CONTROL         "Path1",IDC_BUTTON_PATH1,"Button",BS_OWNERDRAW | WS_TABSTOP,8,6,122,13,WS_EX_CLIENTEDGE
+    PUSHBUTTON      "...",IDC_BUTTON_BROWSER1,130,6,10,13
+    PUSHBUTTON      "C",IDC_BUTTON_CURRENT1,141,6,10,13
+    CONTROL         "Path2",IDC_BUTTON_PATH2,"Button",BS_OWNERDRAW | WS_TABSTOP,175,6,122,13,WS_EX_CLIENTEDGE
+    PUSHBUTTON      "...",IDC_BUTTON_BROWSER2,297,6,10,13
+    PUSHBUTTON      "C",IDC_BUTTON_CURRENT2,308,6,10,13
+    LTEXT           "",IDC_STATIC,151,27,19,95,SS_SUNKEN | NOT WS_GROUP
+    LTEXT           "",IDC_STATIC,157,127,19,95,SS_SUNKEN | NOT WS_GROUP
+    CONTROL         "Tree1",IDC_TREE_DATA1,"SysTreeView32",TVS_HASBUTTONS | TVS_HASLINES | TVS_DISABLEDRAGDROP | TVS_CHECKBOXES | WS_BORDER | WS_TABSTOP,8,27,144,195
+    CONTROL         "Tree2",IDC_TREE_DATA2,"SysTreeView32",TVS_HASBUTTONS | TVS_HASLINES | TVS_DISABLEDRAGDROP | TVS_CHECKBOXES | WS_BORDER | WS_TABSTOP,175,27,144,195
+    PUSHBUTTON      ">",IDC_BUTTON_1TO2,152,29,17,74
+    PUSHBUTTON      " ",IDC_BUTTON_DEL1,152,104,17,17,BS_BITMAP
+    PUSHBUTTON      "<",IDC_BUTTON_2TO1,158,147,17,74
+    PUSHBUTTON      " ",IDC_BUTTON_DEL2,158,129,17,17,BS_BITMAP
+    CONTROL         "",IDC_STATIC,"Static",SS_ETCHEDFRAME,8,226,145,38
+    CONTROL         "",IDC_STATIC,"Static",SS_ETCHEDFRAME,175,226,145,38
+    LTEXT           "Static",IDC_STATIC_DETAIL1,44,233,101,24
+    ICON            "",IDC_STATIC_ICON1,17,234,20,20
+    ICON            "",IDC_STATIC_ICON2,184,234,20,20
+    LTEXT           "Static",IDC_STATIC_DETAIL2,211,233,101,24
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_DIALOG_DATAMGR, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 320
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 286
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_STATEICON           BITMAP                  "res\\stateicon1.bmp"
+IDB_RECYCLE             BITMAP                  "res\\recycle.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDI_LAYOUT              ICON                    "res\\layout.ico"
+IDI_XREF                ICON                    "res\\ico221.ico"
+IDI_LAYER               ICON                    "res\\ico220.ico"
+IDI_BLOCK               ICON                    "res\\ico219.ico"
+IDI_LINETYPE            ICON                    "res\\ico212.ico"
+IDI_TEXTSTYLE           ICON                    "res\\ico206.ico"
+IDI_DIMSTYLE            ICON                    "res\\ico211.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDS_PROJNAME            "DataMgr"
+END
+
+#endif    // Korean resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#include "res\DataMgr.rc2" // non-Microsoft Visual C++ edited resources
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

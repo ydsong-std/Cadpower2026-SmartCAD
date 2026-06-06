@@ -1,0 +1,8 @@
+;DESCRIPTION 'ARX Modal Dialog Application'
+LIBRARY     CpWall
+
+EXPORTS     
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+
+	WallDraw2

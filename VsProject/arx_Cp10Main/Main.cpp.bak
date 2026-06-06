@@ -1,0 +1,263 @@
+// Main.cpp : Initialization functions
+#include "StdAfx.h"
+#include "StdArx.h"
+#include "resource.h"
+#include <afxdllx.h>
+
+#include "CpUiTabConfig.h"
+#include "MenuFunc.h"
+
+
+#include "rEditorReactor.h"
+EditorReactor* gpEditorReactor = NULL;
+
+
+
+HINSTANCE _hdllInstance =NULL ;
+//Cp10EditorReactor *g_pEditorReactor = NULL;
+
+
+// This command registers an ARX command.
+void AddCommand(const TCHAR* cmdGroup, const TCHAR* cmdInt, const TCHAR* cmdLoc,  
+				const int cmdFlags, const AcRxFunctionPtr cmdProc, const int idLocal = -1);
+
+
+// NOTE: DO NOT edit the following lines.
+//{{AFX_ARX_MSG
+void InitApplication();
+void UnloadApplication();
+void OnkInitDialogMsg(CAdUiTabExtensionManager* pXtabManager);
+void OnkLoadDwgMsg();
+//}}AFX_ARX_MSG
+
+// NOTE: DO NOT edit the following lines.
+//{{AFX_ARX_ADDIN_FUNCS
+//}}AFX_ARX_ADDIN_FUNCS
+
+void initProfile();
+
+CCpUiTabConfig g_tabConfig(NULL, _hdllInstance);
+
+bool GetMyName(TCHAR* strName);  
+
+extern void* g_pAppID;
+extern "C" Adesk::Boolean remAllContextMenu();
+
+extern void icedPostCommand(const TCHAR *szCommand);  
+extern "C" int ads_queueexpr(TCHAR*); 
+
+//typedef BOOL (* AcedFilterWinMsgFn)(MSG*);
+bool MsgHookFunc(MSG* pMsg);
+
+////////////////////////////////////////////////////////////////////////////
+//
+// Define the sole extension module object.
+AC_IMPLEMENT_EXTENSION_MODULE(MainDLL);
+
+// Now you can use the CAcModuleRecourceOverride class in
+// your application to switch to the correct resource instance.
+// Please see the ObjectARX Documentation for more details
+
+/////////////////////////////////////////////////////////////////////////////
+// DLL Entry Point
+extern "C"
+BOOL WINAPI DllMain(HINSTANCE hInstance, DWORD dwReason, LPVOID /*lpReserved*/)
+{
+	if (dwReason == DLL_PROCESS_ATTACH)
+	{
+        _hdllInstance = hInstance;
+		// Extension DLL one time initialization
+		MainDLL.AttachInstance(hInstance);
+		//-- by iknow... 2006.6.22 --//
+		//InitAcUiDLL();
+	} else if (dwReason == DLL_PROCESS_DETACH) {
+		// Terminate the library before destructors are called
+		MainDLL.DetachInstance();
+
+	}
+	return TRUE;    // ok
+}
+
+bool GetMyName(TCHAR* strName)  
+{
+	TCHAR strFileName[_MAX_PATH];  
+	if (::GetModuleFileName((HMODULE)_hdllInstance, strFileName, _MAX_PATH) < 1 )
+		return false;
+	// DLL에서 INSTANCE Handle과 MODULE Handle은 동일하다.
+
+	TCHAR Drive[_MAX_DRIVE];  
+	TCHAR Path[_MAX_PATH];  
+	TCHAR Filename[_MAX_FNAME];  
+	TCHAR Ext[_MAX_EXT];  
+	_tsplitpath(strFileName, Drive, Path, Filename, Ext);  
+
+	_tcscpy(strName, Filename);  
+	//	strcat(strName, Ext); // 확장자 제외..
+	return true;
+}
+
+/////////////////////////////////////////////////////////////////////////////
+// ObjectARX EntryPoint
+extern "C" AcRx::AppRetCode 
+acrxEntryPoint(AcRx::AppMsgCode msg, void* pkt)
+{
+	switch (msg) {
+	case AcRx::kLoadDwgMsg:
+		OnkLoadDwgMsg();
+		break;
+	case AcRx::kInitDialogMsg:
+		OnkInitDialogMsg((CAdUiTabExtensionManager*) pkt);
+		break;
+	case AcRx::kInitAppMsg:
+		// Comment out the following line if your
+		// application should be locked into memory
+		acrxDynamicLinker->unlockApplication(pkt);
+		acrxDynamicLinker->registerAppMDIAware(pkt);
+		g_pAppID = pkt; // 패킷 저장해 두기.. - added by iknow
+		InitApplication();	
+		break;
+	case AcRx::kUnloadAppMsg:
+		UnloadApplication();
+		break;
+	}
+
+	return AcRx::kRetOK;
+}
+
+// Init this application. Register your
+// commands, reactors...
+void InitApplication()
+{
+	// NOTE: DO NOT edit the following lines.
+	//{{AFX_ARX_INIT
+	AddCommand(_T("CP10_MAIN_COMMANDS"), _T("CPDDSTART"), _T("DDSTART"), ACRX_CMD_MODAL, DDSTART);
+	AddCommand(_T("CP10_MAIN_COMMANDS"), _T("CpStartingUp"), _T("StartingUp"), ACRX_CMD_MODAL, StartingUp);
+	//}}AFX_ARX_INIT
+
+	AddCommand(_T("CP10_MAIN_COMMANDS"), _T("CpSendMail"), _T("CpSendMail"), ACRX_CMD_MODAL, CpSendMail);
+
+	AddCommand(_T("CP10_MAIN_COMMANDS"), _T("CpMNUupdate"), _T("MNUupdate"), ACRX_CMD_MODAL, MNUupdate);
+
+	// ac2007 작업공간 변경지원을 위해 추가.
+	AddCommand(_T("CP10_MAIN_COMMANDS"), _T("CpReloadProductMenuSet"), _T("ReloadProductMenuSet"), ACRX_CMD_MODAL, ReloadProductMenuSet);
+
+	AddCommand(_T("CP10_MAIN_COMMANDS"), _T("CpLoadMenu1"), _T("CpLoadMenu1"), ACRX_CMD_MODAL, CpLoadMenu1);
+//	AddCommand(_T("CP10_MAIN_COMMANDS"), _T("CpLoadMenu2"), _T("CpLoadMenu2"), ACRX_CMD_MODAL, CpLoadMenu2);
+	AddCommand(_T("CP10_MAIN_COMMANDS"), _T("CpLoadMenu3"), _T("CpLoadMenu3"), ACRX_CMD_MODAL, CpLoadMenu3);
+
+	//-- by iknow... 2005.8.24 --//	_HCHCAD 전용
+#ifdef _HCHCAD
+	AddCommand(_T("CP10_MAIN_COMMANDS"), _T("ElecMenu"), _T("ElecMenu"), ACRX_CMD_MODAL, ElecMenu);  
+	AddCommand(_T("CP10_MAIN_COMMANDS"), _T("MechMenu"), _T("MechMenu"), ACRX_CMD_MODAL, MechMenu);  
+#endif
+
+	// TODO: add your initialization functions
+
+//-- by iknow... 2006.6.20 --// autocad lt 2007 지원
+	bool bIsLt = (CPX::eACLT==AcInfoMgroup());
+	_tcscpy(g_szCpMenu1, bIsLt?CPLT_MENU_FILE1:CP_MENU_FILE1);
+//	_tcscpy(g_szCpMenu2, bIsLt?CPLT_MENU_FILE2:CP_MENU_FILE2);
+	_tcscpy(g_szAcMenu, AcInfoMgroupStr());
+//
+
+//-- by iknow... 2006.7.3 --// AutoCAD 2007 부터는 메뉴 리소스 DLL을 직접 올려야 하는듯...
+	// 작업공간 전환시 마다 소실됨...
+	::LoadLibrary(acpxDataLocation(3) + _T("\\") + g_szCpMenu1 + _T(".DLL"));
+
+
+//-- by iknow... 2006.6.22 --//  cp2007 부터 로딩 방식을 변경하여. 다음과 같이 수정..
+	TCHAR buf[_MAX_FNAME];
+	GetMyName(buf);
+	_tcscat(buf, _T(".irx"));
+	acedRegisterExtendedTab(buf, _T("OptionsDialog"));
+
+	gpEditorReactor = new EditorReactor(true);
+
+	initProfile();
+}
+
+// Unload this application. Unregister all objects
+// registered in InitApplication.
+void UnloadApplication()
+{
+//	delete g_pEditorReactor;
+
+	// NOTE: DO NOT edit the following lines.
+	//{{AFX_ARX_EXIT
+	acedRegCmds->removeGroup(_T("CP10_MAIN_COMMANDS"));  
+	//}}AFX_ARX_EXIT
+
+	// TODO: clean up your application
+
+	if(gpEditorReactor)
+		delete gpEditorReactor;
+
+	remAllContextMenu();
+}
+
+// This functions registers an ARX command.
+// It can be used to read the localized command name
+// from a string table stored in the resources.
+void AddCommand(const TCHAR* cmdGroup, const TCHAR* cmdInt, const TCHAR* cmdLoc, 
+				const int cmdFlags, const AcRxFunctionPtr cmdProc, const int idLocal)
+{
+	TCHAR cmdLocRes[65]; 
+
+	// If idLocal is not -1, it's treated as an ID for
+	// a string stored in the resources.
+	if (idLocal != -1) {
+
+		// Load strings from the string table and register the command.
+		::LoadString(_hdllInstance, idLocal, cmdLocRes, 64);
+		acedRegCmds->addCommand(cmdGroup, cmdInt, cmdLocRes, cmdFlags, cmdProc);
+
+	} else
+		// idLocal is -1, so the 'hard coded'
+		// localized function name is used.
+		acedRegCmds->addCommand(cmdGroup, cmdInt, cmdLoc, cmdFlags, cmdProc);
+}
+
+// Entry point message handler function
+void OnkInitDialogMsg(CAdUiTabExtensionManager* pXtabManager)
+{
+	// TODO: Implement this message handler
+	CAcModuleResourceOverride resOverride;
+
+	//-- by iknow... 2005.8.24 --// 제품명 코드 수정
+	pXtabManager->AddTab(_hdllInstance, IDD_TAB_CONFIG1, acpxProductName(), &g_tabConfig);
+
+
+//	g_tabConfig.StretchControlXY(IDC_);
+}
+
+// Entry point message handler function
+void OnkLoadDwgMsg()
+{
+	// TODO: Implement this message handler
+	//StartUp();
+	//icedPostCommand("\x1B\x1B");
+	//icedPostCommand("StartUp ");
+	//ads_queueexpr("StartUp");
+	//acDocManager->sendStringToExecute(acDocManager->curDocument(), "StartUp", true, true, true);
+	//acedRegisterFilterWinMsg(MsgHookFunc); // DDStart 구동을 위해...
+
+//-- by iknow... 2006.5.16 --//
+	if (CPX::eACLT==AcInfoMgroup() && CPX::r15<AcInfoRelease())
+		acedRegisterFilterWinMsg(MsgHookFunc);
+	else
+		ads_queueexpr(_T("(command \"CpStartingUp\")")); // 이건 된다... 
+}
+
+bool MsgHookFunc(MSG* pMsg)
+{
+#ifdef _ACR15
+	if (acedGetAcadWinApp()->IsIdleMessage(pMsg)||pMsg->message==WM_MOUSEMOVE || pMsg->message==WM_KEYDOWN)
+#else
+	if (acedGetAcadWinApp()->IsIdleMessage(pMsg))
+#endif //_ACR15
+	{
+		acedRemoveFilterWinMsg(MsgHookFunc);
+		acDocManager->sendStringToExecute(acDocManager->curDocument(), _T("CpStartingUp\n")); 
+	}
+	return false;
+}

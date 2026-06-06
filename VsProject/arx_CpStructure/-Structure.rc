@@ -1,0 +1,209 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Korean resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#include ""res\\Structure.rc2"" // non-Microsoft Visual C++ edited resources\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 10,0,0,15
+ PRODUCTVERSION 10,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "Comments", "by Lado"
+            VALUE "CompanyName", "Cospec Information co."
+            VALUE "FileDescription", "Structure ObjectARX application"
+            VALUE "FileVersion", "10, 0, 0, 15"
+            VALUE "InternalName", "Structure"
+            VALUE "LegalCopyright", "Copyright 2002"
+            VALUE "OriginalFilename", "CpStructure.arx"
+            VALUE "ProductName", "CADPOWER"
+            VALUE "ProductVersion", "10, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_DIALOG_STRUCTLIST DIALOGEX 0, 0, 399, 245
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "구조 일람표 작성"
+FONT 9, "굴림", 0, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,329,206,62,14
+    PUSHBUTTON      "취소",IDCANCEL,329,223,62,14
+    PUSHBUTTON      "추가",IDC_BUTTON_ADD,353,41,31,19
+    PUSHBUTTON      "삭제",IDC_BUTTON_DEL,353,61,31,19
+    PUSHBUTTON      "그리기",IDC_BUTTON_DRAW,352,140,33,35,0,WS_EX_DLGMODALFRAME
+    EDITTEXT        IDC_EDIT_ROW,353,95,20,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_COLUMN,353,113,20,14,ES_AUTOHSCROLL
+    LTEXT           "칸",IDC_STATIC,376,95,9,14,SS_CENTERIMAGE
+    LTEXT           "줄",IDC_STATIC,376,113,9,14,SS_CENTERIMAGE
+    COMBOBOX        IDC_COMBO_TEXTSTYLE,51,216,63,74,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CTEXT           "문자 유형",IDC_STATIC,15,217,30,11,SS_CENTERIMAGE
+    COMBOBOX        IDC_COMBO_DIMSTYLE,156,216,63,82,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CTEXT           "치수 유형",IDC_STATIC,121,217,30,11,SS_CENTERIMAGE
+    CTEXT           "도면층",IDC_STATIC,222,217,30,11,SS_CENTERIMAGE
+    COMBOBOX        IDC_COMBO_LAYER,253,216,63,97,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_STATIC_THUMB,"Static",SS_BITMAP | SS_CENTERIMAGE,14,30,91,153,WS_EX_CLIENTEDGE
+    CONTROL         "Tab1",IDC_TAB_STRUCTPART,"SysTabControl32",TCS_FIXEDWIDTH | WS_DISABLED,5,2,388,198
+    GROUPBOX        " 설정 ",IDC_STATIC,8,204,315,32
+    CONTROL         "List2",IDC_LIST_STRUCTDATA,"SysListView32",LVS_REPORT | LVS_SINGLESEL | LVS_EDITLABELS | WS_TABSTOP,13,25,332,164,WS_EX_CLIENTEDGE
+END
+
+IDD_DIALOG_STAIRSYM DIALOG  0, 0, 114, 93
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "계단 구조도 작성"
+FONT 9, "굴림"
+BEGIN
+    DEFPUSHBUTTON   "그리기",IDOK,7,72,50,14
+    PUSHBUTTON      "취소",IDCANCEL,57,72,50,14
+    EDITTEXT        IDC_EDIT_NAME,49,11,58,14,ES_AUTOHSCROLL
+    CTEXT           "부호명",IDC_STATIC,7,11,39,14,SS_CENTERIMAGE
+    CTEXT           "문자 크기",IDC_STATIC,7,30,39,14,SS_CENTERIMAGE
+    CTEXT           "유형",IDC_STATIC,7,48,39,14,SS_CENTERIMAGE
+    EDITTEXT        IDC_EDIT_FONTSIZE,49,30,58,14,ES_AUTOHSCROLL
+    COMBOBOX        IDC_COMBO_TYPE,49,48,58,84,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_DIALOG_STRUCTLIST, DIALOG
+    BEGIN
+        LEFTMARGIN, 5
+        RIGHTMARGIN, 393
+        TOPMARGIN, 2
+        BOTTOMMARGIN, 238
+    END
+
+    IDD_DIALOG_STAIRSYM, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 107
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 86
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog Info
+//
+
+IDD_DIALOG_STAIRSYM DLGINIT
+BEGIN
+    IDC_COMBO_TYPE, 0x403, 5, 0
+0xf8bf, 0xfcc7, "\000" 
+    IDC_COMBO_TYPE, 0x403, 7, 0
+0xb8c5, 0xf8bf, 0xfcc7, "\000" 
+    IDC_COMBO_TYPE, 0x403, 9, 0
+0xf7c1, 0xe7bb, 0xa2b0, 0xfcc7, "\000" 
+    IDC_COMBO_TYPE, 0x403, 7, 0
+0xb6b8, 0xa7b8, 0xf0b8, "\000" 
+    IDC_COMBO_TYPE, 0x403, 7, 0
+0xb0c0, 0xa2b0, 0xfcc7, "\000" 
+    0
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDS_PROJNAME            "Structure"
+END
+
+#endif    // Korean resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#include "res\Structure.rc2" // non-Microsoft Visual C++ edited resources
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

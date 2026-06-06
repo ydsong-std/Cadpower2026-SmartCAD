@@ -1,0 +1,223 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#include ""res\\MdiTab.rc2"" // non-Microsoft Visual C++ edited resources\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 10,1,0,15
+ PRODUCTVERSION 10,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "FileDescription", "MdiTab ObjectARX application"
+            VALUE "FileVersion", "10, 1, 0, 15"
+            VALUE "InternalName", "MdiTab"
+            VALUE "LegalCopyright", "Copyright 2002"
+            VALUE "OriginalFilename", "CpUtMdiTab.irx"
+            VALUE "ProductName", "Cadpower 2026"
+            VALUE "ProductVersion", "10, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_CLOSE_OPTION_DLG DIALOG  0, 0, 115, 133
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "열린 도면 모두 닫기 옵션"
+FONT 9, "굴림"
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,7,112,50,14
+    PUSHBUTTON      "취소",IDCANCEL,58,112,50,14
+    CONTROL         "사용자 확인 후 닫기",IDC_RADIO_OPT_SAVE1,"Button",BS_AUTORADIOBUTTON | WS_GROUP,9,29,96,14
+    CONTROL         "모두 저장 후 닫기",IDC_RADIO_OPT_SAVE2,"Button",BS_AUTORADIOBUTTON,9,48,96,14
+    CONTROL         "모두 저장하지 않고 닫기",IDC_RADIO_OPT_SAVE3,"Button",BS_AUTORADIOBUTTON,9,68,96,14
+    CONTROL         "도면 닫기 후 SmartCAD 종료",IDC_CHECK_OPT_QUIT_ACAD,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,9,90,96,15
+    CONTROL         "현재 도면 제외",IDC_CHECK_OPT_EXCEPT_CURDWG,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,9,7,96,15
+END
+
+IDD_AUTOQUIT_DLG DIALOGEX 0, 0, 175, 198
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "SmartCAD 자동 종료"
+FONT 9, "굴림", 400, 0, 0x81
+BEGIN
+    DEFPUSHBUTTON   "적용",IDOK,35,177,50,14
+    PUSHBUTTON      "취소",IDCANCEL,88,177,50,14
+    ICON            IDI_QUIT,IDC_STATIC,7,7,20,20
+    LTEXT           "SmartCAD 자동 종료를 설정하는 기능입니다. 아래에 설정된 시간동안 아무런 작업이 없을경우 자동 종료됩니다.\r\n\r\n종료될때에는 파일이 있는 폴더에 ""파일명_저장시간.dwg"" 형태로 저장한후 종료합니다.",IDC_STATIC,27,7,141,56
+    CONTROL         "자동종료 기능 사용하기",IDC_USE_AUTOQUIT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,15,82,118,12
+    LTEXT           "시간(분):",IDC_STATIC,26,103,31,11
+    EDITTEXT        IDC_QTIME,57,99,30,14,ES_AUTOHSCROLL | ES_NUMBER
+    CONTROL         "",IDC_TIME_SPIN,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_ARROWKEYS,87,99,10,14
+    GROUPBOX        "옵션",IDC_STATIC,7,67,161,96
+    CONTROL         "이번 한번만 사용",IDC_ONE_USE,"Button",BS_AUTORADIOBUTTON,25,124,83,14
+    CONTROL         "SmartCAD가 새로 시작할때마다 사용",IDC_CONT_USE,"Button",BS_AUTORADIOBUTTON,25,141,129,14
+END
+
+IDD_QUIT_ABOUT_DLG DIALOGEX 0, 0, 177, 98
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "AutoCAD 자동 종료 설정 안내"
+FONT 9, "굴림", 400, 0, 0x81
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,63,77,50,14
+    ICON            IDI_QUIT,IDC_STATIC,7,7,18,21
+    LTEXT           "SmartCAD 자동 종료 기능이 시작되었습니다. 설정을 바꾸시려면 ""AutoCAD 자동종료 설정""  명령을 이용하여 바꾸시기 바랍니다.",IDC_STATIC,29,7,141,34
+    LTEXT           "종료 시간:",IDC_STATIC,21,49,34,13
+    LTEXT           "30분",IDC_TIME_INFO,58,49,30,13
+END
+
+IDD_DIALOG1 DIALOGEX 0, 0, 186, 20
+STYLE DS_SETFONT | WS_CHILD
+FONT 9, "굴림", 400, 0, 0x0
+BEGIN
+END
+
+IDD_MDITAB_DLG DIALOGEX 0, 0, 186, 20
+STYLE DS_SETFONT | WS_CHILD
+FONT 9, "굴림", 400, 0, 0x0
+BEGIN
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_CLOSE_OPTION_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 108
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 126
+    END
+
+    IDD_AUTOQUIT_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 164
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 191
+    END
+
+    IDD_QUIT_ABOUT_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 170
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 91
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDI_QUIT                ICON                    "res\\quit.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDS_PROJNAME            "MdiTab"
+    IDM_POPUP3_M1           "aaa"
+    IDM_POPUP3_M2           "aaa"
+    IDM_POPUP3_M3           "aaa"
+    IDM_POPUP3_M4           "&Close"
+    IDM_POPUP3_M5           "aaa"
+END
+
+#endif    // 한국어 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#include "res\MdiTab.rc2" // non-Microsoft Visual C++ edited resources
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

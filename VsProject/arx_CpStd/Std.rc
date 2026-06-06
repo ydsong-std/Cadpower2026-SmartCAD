@@ -1,0 +1,219 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#include ""res\\Std.rc2"" // non-Microsoft Visual C++ edited resources\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "Std ObjectARX application"
+            VALUE "FileVersion", "1, 0, 0, 1"
+            VALUE "InternalName", "Std"
+            VALUE "LegalCopyright", "Copyright 2004"
+            VALUE "OriginalFilename", "CpStd.irx"
+            VALUE "ProductName", "Std Application"
+            VALUE "ProductVersion", "1, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_STD DIALOGEX 0, 0, 378, 254
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Dialog"
+FONT 9, "굴림", 400, 0, 0x0
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,122,233,50,14
+    LTEXT           "Static",IDC_PREVIEW,277,16,94,86,0,WS_EX_CLIENTEDGE
+    EDITTEXT        IDC_3_ANGLE,299,108,26,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "0",IDC_3_0,326,108,11,14
+    PUSHBUTTON      "30",IDC_3_30,337,108,11,14
+    PUSHBUTTON      "45",IDC_3_45,348,108,11,14
+    PUSHBUTTON      "90",IDC_3_90,359,108,11,14
+    CONTROL         "왼쪽",IDC_4_LEFT,"Button",BS_AUTORADIOBUTTON | WS_GROUP,
+                    284,141,29,10
+    CONTROL         "가운데",IDC_4_CENTER,"Button",BS_AUTORADIOBUTTON,284,
+                    155,35,10
+    CONTROL         "오른쪽",IDC_4_RIGHT,"Button",BS_AUTORADIOBUTTON,284,169,
+                    35,10
+    CONTROL         "상",IDC_4_TOP,"Button",BS_AUTORADIOBUTTON | WS_GROUP,
+                    332,141,22,10
+    CONTROL         "중",IDC_4_MIDDLE,"Button",BS_AUTORADIOBUTTON,332,155,22,
+                    10
+    CONTROL         "하",IDC_4_BOTTM,"Button",BS_AUTORADIOBUTTON,332,169,22,
+                    10
+    COMBOBOX        IDC_5_LAYER,301,197,69,88,CBS_DROPDOWN | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_5_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,282,
+                    213,34,14
+    CONTROL         "Tree1",IDC_1_TREE,"SysTreeView32",WS_BORDER | 
+                    WS_TABSTOP,7,7,98,221
+    CONTROL         "List1",IDC_1_LIST,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | LVS_SHOWSELALWAYS | WS_BORDER | 
+                    WS_TABSTOP,106,7,170,221
+    PUSHBUTTON      "취소",IDCANCEL,179,233,50,14
+    GROUPBOX        "x축 삽입위치",IDC_STATIC,278,127,45,57
+    LTEXT           "Static",IDC_5_COLORNAME,319,216,48,8
+    GROUPBOX        "레이어 및 색상 설정",IDC_STATIC,278,187,93,43
+    LTEXT           "객체 : ",IDC_STATIC,280,200,20,8
+    GROUPBOX        "Y축 삽입위치",IDC_STATIC,325,127,45,57
+    GROUPBOX        "회전",IDC_STATIC,278,101,48,24
+    LTEXT           "각도 : ",IDC_STATIC,279,112,19,8
+    LTEXT           "Static",IDC_STD_1_STATUS,293,4,78,8
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_STD, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 371
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 247
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_AXIS_XY             BITMAP                  "res\\axis_xy.bmp"
+IDB_ENTITY_SELECT       BITMAP                  "res\\EntSel.bmp"
+IDB_ENTITY_SELECT_ALL   BITMAP                  "res\\entselAll.bmp"
+IDB_ENTITY_UNSELECT     BITMAP                  "res\\EntUnSel.bmp"
+IDB_ENTITY_UNSELECT_ALL BITMAP                  "res\\entunSelAll.bmp"
+IDB_IMAGES              BITMAP                  "res\\smallico.bmp"
+IDB_STATEICONS          BITMAP                  "res\\stateicon0.bmp"
+IDB_TREEIMAGE           BITMAP                  "res\\treeimage.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDI_ICON1               ICON                    "res\\icon1.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_STD MENU 
+BEGIN
+    POPUP "_POP0_"
+    BEGIN
+        MENUITEM "삽입(&I)",                    IDM_DSP_INS
+        MENUITEM "삭제(&D)",                    IDM_DSP_DEL
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDS_PROJNAME            "Std"
+END
+
+#endif    // 한국어 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#include "res\Std.rc2" // non-Microsoft Visual C++ edited resources
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

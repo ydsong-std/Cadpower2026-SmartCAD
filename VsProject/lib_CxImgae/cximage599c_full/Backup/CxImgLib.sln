@@ -1,0 +1,65 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 9.00
+# Visual Studio 2005
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CxImage", "cximage\cximage.vcproj", "{49168C43-E7A3-4023-A871-237096B4E56B}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "j2k", "j2k\j2k.vcproj", "{96077B05-F581-42F0-9B0C-EED8C0E49136}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "jasper", "jasper\jasper.vcproj", "{A36E5D1E-B49A-4684-9DF3-8B073DCF25D8}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "jbig", "jbig\jbig.vcproj", "{E431F996-EA4B-4FA6-8EEC-3120BF211591}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "jpeg", "jpeg\Jpeg.vcproj", "{B04ADD32-C1E1-45AB-98CE-ED537112AF74}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "png", "png\png.vcproj", "{A3A4EF86-56F5-4C17-8FF8-87C32F229F3C}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tiff", "tiff\Tiff.vcproj", "{03C5D601-6881-4B24-8938-F8DBF2F227EC}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "zlib", "zlib\zlib.vcproj", "{3951B8CD-790C-4EE9-AA82-49AA023F9EA1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Release|Win32 = Release|Win32
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{49168C43-E7A3-4023-A871-237096B4E56B}.Release|Win32.ActiveCfg = Release|Win32
+		{49168C43-E7A3-4023-A871-237096B4E56B}.Release|Win32.Build.0 = Release|Win32
+		{49168C43-E7A3-4023-A871-237096B4E56B}.Release|x64.ActiveCfg = Release|x64
+		{49168C43-E7A3-4023-A871-237096B4E56B}.Release|x64.Build.0 = Release|x64
+		{96077B05-F581-42F0-9B0C-EED8C0E49136}.Release|Win32.ActiveCfg = Release|Win32
+		{96077B05-F581-42F0-9B0C-EED8C0E49136}.Release|Win32.Build.0 = Release|Win32
+		{96077B05-F581-42F0-9B0C-EED8C0E49136}.Release|x64.ActiveCfg = Release|x64
+		{96077B05-F581-42F0-9B0C-EED8C0E49136}.Release|x64.Build.0 = Release|x64
+		{A36E5D1E-B49A-4684-9DF3-8B073DCF25D8}.Release|Win32.ActiveCfg = Release|Win32
+		{A36E5D1E-B49A-4684-9DF3-8B073DCF25D8}.Release|Win32.Build.0 = Release|Win32
+		{A36E5D1E-B49A-4684-9DF3-8B073DCF25D8}.Release|x64.ActiveCfg = Release|x64
+		{A36E5D1E-B49A-4684-9DF3-8B073DCF25D8}.Release|x64.Build.0 = Release|x64
+		{E431F996-EA4B-4FA6-8EEC-3120BF211591}.Release|Win32.ActiveCfg = Release|Win32
+		{E431F996-EA4B-4FA6-8EEC-3120BF211591}.Release|Win32.Build.0 = Release|Win32
+		{E431F996-EA4B-4FA6-8EEC-3120BF211591}.Release|x64.ActiveCfg = Release|x64
+		{E431F996-EA4B-4FA6-8EEC-3120BF211591}.Release|x64.Build.0 = Release|x64
+		{B04ADD32-C1E1-45AB-98CE-ED537112AF74}.Release|Win32.ActiveCfg = Release|Win32
+		{B04ADD32-C1E1-45AB-98CE-ED537112AF74}.Release|Win32.Build.0 = Release|Win32
+		{B04ADD32-C1E1-45AB-98CE-ED537112AF74}.Release|x64.ActiveCfg = Release|x64
+		{B04ADD32-C1E1-45AB-98CE-ED537112AF74}.Release|x64.Build.0 = Release|x64
+		{A3A4EF86-56F5-4C17-8FF8-87C32F229F3C}.Release|Win32.ActiveCfg = Release|Win32
+		{A3A4EF86-56F5-4C17-8FF8-87C32F229F3C}.Release|Win32.Build.0 = Release|Win32
+		{A3A4EF86-56F5-4C17-8FF8-87C32F229F3C}.Release|x64.ActiveCfg = Release|x64
+		{A3A4EF86-56F5-4C17-8FF8-87C32F229F3C}.Release|x64.Build.0 = Release|x64
+		{03C5D601-6881-4B24-8938-F8DBF2F227EC}.Release|Win32.ActiveCfg = Release|Win32
+		{03C5D601-6881-4B24-8938-F8DBF2F227EC}.Release|Win32.Build.0 = Release|Win32
+		{03C5D601-6881-4B24-8938-F8DBF2F227EC}.Release|x64.ActiveCfg = Release|x64
+		{03C5D601-6881-4B24-8938-F8DBF2F227EC}.Release|x64.Build.0 = Release|x64
+		{3951B8CD-790C-4EE9-AA82-49AA023F9EA1}.Release|Win32.ActiveCfg = Release|Win32
+		{3951B8CD-790C-4EE9-AA82-49AA023F9EA1}.Release|Win32.Build.0 = Release|Win32
+		{3951B8CD-790C-4EE9-AA82-49AA023F9EA1}.Release|x64.ActiveCfg = Release|x64
+		{3951B8CD-790C-4EE9-AA82-49AA023F9EA1}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		VCBuildHookUseVC7Paths = True
+	EndGlobalSection
+EndGlobal

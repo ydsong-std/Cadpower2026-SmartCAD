@@ -1,0 +1,15 @@
+;DESCRIPTION 'ARX Modal Dialog Application'
+LIBRARY     CpWindow2
+; (C) Copyright 1998 by Autodesk, Inc.
+
+EXPORTS
+		acrxEntryPoint		PRIVATE
+		acrxGetApiVersion	PRIVATE
+
+	WindowSlidingElevDraw
+	WindowProjectElevDraw
+	WindowSlidingFixElevDraw
+	WindowFixSlidingElevDraw
+	WindowCurtainWallElevDraw
+	WindowSectionDraw
+	WindowElevDraw

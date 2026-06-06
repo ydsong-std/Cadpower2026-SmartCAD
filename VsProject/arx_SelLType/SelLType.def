@@ -1,0 +1,11 @@
+; SelLType.def : Declares the module parameters for the DLL.
+
+LIBRARY      "SelLType"
+;DESCRIPTION  'SelLType Windows Dynamic Link Library'
+
+EXPORTS
+    ; Explicit exports can go here
+    acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+	CallSelLTypeDlg
+	CallLayerDlg

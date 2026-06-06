@@ -1,0 +1,116 @@
+﻿  fax3sm_winnt.c
+  tif_aux.c
+  tif_close.c
+  tif_codec.c
+  tif_compress.c
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_compress.c(200): warning C4267: '함수': 'size_t'에서 'tsize_t'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_compress.c(206): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+  tif_dir.c
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_dir.c(103): warning C4244: 'return': '__int64'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  tif_dirinfo.c
+  tif_dirread.c
+  tif_dirwrite.c
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_dirwrite.c(872): warning C4334: '<<': 32비트 시프트의 결과가 암시적으로 64비트로 변환됩니다. 64비트 시프트를 사용하시겠습니까?
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_dirwrite.c(973): warning C4311: '형식 캐스트': 'uint32 *'에서 'toff_t'(으)로 포인터가 잘립니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_dirwrite.c(1064): warning C4311: '형식 캐스트': 'uint32 *'에서 'toff_t'(으)로 포인터가 잘립니다.
+  tif_dumpmode.c
+  tif_error.c
+  tif_fax3.c
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_fax3.c(250): warning C4244: '-=': '__int64'에서 'tsize_t'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_fax3.c(253): warning C4244: '-=': '__int64'에서 'tsize_t'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_fax3.c(304): warning C4244: '-=': '__int64'에서 'tsize_t'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_fax3.c(307): warning C4244: '-=': '__int64'에서 'tsize_t'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_fax3.c(386): warning C4311: '형식 캐스트': 'u_char *'에서 'u_long'(으)로 포인터가 잘립니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_fax3.c(421): warning C4311: '형식 캐스트': 'u_char *'에서 'u_long'(으)로 포인터가 잘립니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_fax3.c(797): warning C4311: '형식 캐스트': 'u_char *'에서 'u_long'(으)로 포인터가 잘립니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_fax3.c(856): warning C4311: '형식 캐스트': 'u_char *'에서 'u_long'(으)로 포인터가 잘립니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_fax3.c(931): warning C4311: '형식 캐스트': 'tidata_t'에서 'u_long'(으)로 포인터가 잘립니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_fax3.c(1390): warning C4244: '-=': '__int64'에서 'tsize_t'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_fax3.c(1393): warning C4244: '-=': '__int64'에서 'tsize_t'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_fax3.c(1490): warning C4311: '형식 캐스트': 'u_char *'에서 'u_long'(으)로 포인터가 잘립니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_fax3.c(1500): warning C4244: '-=': '__int64'에서 'tsize_t'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_fax3.c(1503): warning C4244: '-=': '__int64'에서 'tsize_t'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  tif_flush.c
+  tif_getimage.c
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_getimage.c(66): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(1772): note: 'sprintf' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_getimage.c(80): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(1772): note: 'sprintf' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_getimage.c(91): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(1772): note: 'sprintf' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_getimage.c(107): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(1772): note: 'sprintf' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_getimage.c(114): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(1772): note: 'sprintf' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_getimage.c(122): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(1772): note: 'sprintf' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_getimage.c(127): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(1772): note: 'sprintf' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_getimage.c(135): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(1772): note: 'sprintf' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_getimage.c(143): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(1772): note: 'sprintf' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_getimage.c(148): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(1772): note: 'sprintf' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_getimage.c(154): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(1772): note: 'sprintf' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_getimage.c(217): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(1772): note: 'sprintf' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_getimage.c(247): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(1772): note: 'sprintf' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_getimage.c(279): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(1772): note: 'sprintf' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_getimage.c(290): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(1772): note: 'sprintf' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_getimage.c(312): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(1772): note: 'sprintf' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_getimage.c(321): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(1772): note: 'sprintf' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_getimage.c(326): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(1772): note: 'sprintf' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_getimage.c(334): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(1772): note: 'sprintf' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_getimage.c(344): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(1772): note: 'sprintf' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_getimage.c(349): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(1772): note: 'sprintf' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_getimage.c(358): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(1772): note: 'sprintf' 선언을 참조하십시오.
+  tif_jpeg.c
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_jpeg.c(415): warning C4267: '-=': 'size_t'에서 'uint32'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  tif_luv.c
+  tif_lzw.c
+  tif_next.c
+  tif_ojpeg.c
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_ojpeg.c(1338): warning C4244: '=': '__int64'에서 'uint32'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  tif_open.c
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_open.c(145): warning C4267: '함수': 'size_t'에서 'tsize_t'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_open.c(152): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+  코드를 생성하고 있습니다...
+  컴파일하고 있습니다...
+  tif_packbits.c
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_packbits.c(45): warning C4312: '형식 캐스트': 'tsize_t'에서 더 큰 'tidata_t'(으)로의 변환입니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_packbits.c(47): warning C4312: '형식 캐스트': 'tsize_t'에서 더 큰 'tidata_t'(으)로의 변환입니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_packbits.c(91): warning C4244: '=': '__int64'에서 'long'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_packbits.c(92): warning C4244: '+=': '__int64'에서 'tsize_t'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_packbits.c(100): warning C4244: '+=': '__int64'에서 'tsize_t'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_packbits.c(176): warning C4244: '+=': '__int64'에서 'tsize_t'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_packbits.c(191): warning C4311: '형식 캐스트': 'tidata_t'에서 'tsize_t'(으)로 포인터가 잘립니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\tiff\tif_packbits.c(201): warning C4311: '형식 캐스트': 'tidata_t'에서 'tsize_t'(으)로 포인터가 잘립니다.
+  tif_pixarlog.c
+  tif_predict.c
+  tif_print.c
+  tif_read.c
+  tif_strip.c
+  tif_swab.c
+  tif_thunder.c
+  tif_tile.c
+  tif_version.c
+  tif_warning.c
+  tif_write.c
+  tif_zip.c
+  코드를 생성하고 있습니다...
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Professional\Common7\IDE\VC\VCTargets\Microsoft.CppBuild.targets(1375,5): warning MSB8012: TargetPath(C:\CADDEV\WORK_SOURCE\CP2019_SRC_LT_WORK\VsProject\lib_CxImgae\cximage599c_full\x64\Release\Tiff.lib)이(가) Library의 OutputFile 속성 값(C:\CADDEV\WORK_SOURCE\CP2019_SRC_LT_WORK\VsProject\lib_CxImgae\cximage599c_full\Tiff\x64_Release\Tiff.lib)과 일치하지 않습니다. 이로 인해 프로젝트가 잘못 빌드될 수 있습니다. 이를 수정하려면 $(OutDir), $(TargetName) 및 $(TargetExt) 속성 값이 %(Lib.OutputFile)에 지정된 값과 일치해야 합니다.
+  Tiff.vcxproj -> C:\CADDEV\WORK_SOURCE\CP2019_SRC_LT_WORK\VsProject\lib_CxImgae\cximage599c_full\x64\Release\Tiff.lib

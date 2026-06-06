@@ -1,0 +1,8 @@
+
+LIBRARY      "Cp90WalD"
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+
+	WallDraw

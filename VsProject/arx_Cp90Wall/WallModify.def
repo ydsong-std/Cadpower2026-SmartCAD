@@ -1,0 +1,16 @@
+
+LIBRARY      "Cp90Wall"
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+
+	WallModifyMain
+	WallCrossTrim
+	WallTeeTrim
+	WallCornerTrim
+	WallCapModify
+	WallOpenTrim
+	CallWallOpenDlg
+	Wot4Export
+	WallOpenTrimEx

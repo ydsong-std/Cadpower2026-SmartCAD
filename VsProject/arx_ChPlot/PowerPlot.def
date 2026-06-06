@@ -1,0 +1,7 @@
+
+LIBRARY      "acpxPowerPlot"
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+

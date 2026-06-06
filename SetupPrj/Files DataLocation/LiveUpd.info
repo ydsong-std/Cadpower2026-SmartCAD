@@ -1,0 +1,7 @@
+[SERVER]
+URL="cospec.co.kr"
+CheckASP="cos_check_customer.asp"
+UpdateASP="cos_update_customer.asp"
+[CONFIG]
+Activation=true
+Freqency=7

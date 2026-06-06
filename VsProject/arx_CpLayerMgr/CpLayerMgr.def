@@ -1,0 +1,25 @@
+; CpLayerMgr.def : Declares the module parameters for the DLL.
+
+LIBRARY      "CpLayerMgr"
+;DESCRIPTION  'CpLayerMgr Windows Dynamic Link Library'
+
+EXPORTS
+    acrxEntryPoint
+    ;_SetacrxPtp
+    acrxGetApiVersion
+
+	;LayerMgr
+	;LayerCur
+	;LayerOff
+	;LayerExceptOff
+	;LayerOn
+	;LayerFreeze
+	;LayerExceptFreeze
+	;LayerThaw
+	;LayerLock
+	;LayerUnLock
+	;LayerRegen
+	;LayerOffset
+	;LayerChange
+	;CurLayerChangeOffset
+	;AllByLayer

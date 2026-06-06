@@ -1,0 +1,299 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#include ""res\\WallDraw.rc2"" // non-Microsoft Visual C++ edited resources\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 9,0,0,15
+ PRODUCTVERSION 10,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "Comments", "by Lado"
+            VALUE "CompanyName", "주식회사 엔씨피"
+            VALUE "FileDescription", "WallDraw ObjectARX application"
+            VALUE "FileVersion", "9, 0, 0, 15"
+            VALUE "InternalName", "WallDraw"
+            VALUE "LegalCopyright", "Copyright 2002 NCP co."
+            VALUE "OriginalFilename", "Cp90WalD.irx"
+            VALUE "ProductName", "Cadpower 2026"
+            VALUE "ProductVersion", "10, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_WALL_TYPE2          BITMAP                  "res\\wall_type2.bmp"
+IDB_WALL_TYPE1          BITMAP                  "res\\wall_type1.bmp"
+IDB_WALL_SET_TYPE2      BITMAP                  "res\\wall_set2.bmp"
+IDB_WALL_SET_TYPE1      BITMAP                  "res\\wall_set1.bmp"
+IDB_WALL_METHOD4        BITMAP                  "res\\wall_method4.bmp"
+IDB_WALL_METHOD3        BITMAP                  "res\\wall_method3.bmp"
+IDB_WALL_METHOD2        BITMAP                  "res\\wall_method2.bmp"
+IDB_WALL_METHOD1        BITMAP                  "res\\wall_method1.bmp"
+IDB_WALL_LAYER          BITMAP                  "res\\wall_layer.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_WALL_SETTING_DLG DIALOGEX 0, 0, 267, 260
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_TOOLWINDOW
+CAPTION "벽체 그리기 환경 설정"
+FONT 9, "굴림", 400, 0, 0x0
+BEGIN
+    DEFPUSHBUTTON   "확  인",IDOK,91,239,41,14
+    PUSHBUTTON      "취  소",IDCANCEL,136,239,41,14
+    CONTROL         "List1",IDC_WALL_CONFIG_LIST,"SysListView32",LVS_REPORT | 
+                    LVS_SHOWSELALWAYS | LVS_EDITLABELS | WS_BORDER | 
+                    WS_TABSTOP,110,6,151,127,WS_EX_CLIENTEDGE | 
+                    WS_EX_STATICEDGE
+    PUSHBUTTON      "",IDC_WALL_IMAGE3,7,7,100,93,BS_BITMAP
+    GROUPBOX        "벽 두께",IDC_STATIC,7,104,100,30
+    PUSHBUTTON      "추  가",IDC_WALL_CONFIG_ADD,11,114,44,14
+    PUSHBUTTON      "삭  제",IDC_WALL_CONFIG_DEL,59,114,44,14
+    GROUPBOX        "그리기 방법",IDC_STATIC,7,138,253,94
+    CTEXT           "포인트 지정",IDC_STATIC,15,149,56,14,SS_CENTERIMAGE,
+                    WS_EX_STATICEDGE
+    CTEXT           "중심선 선택",IDC_STATIC,75,149,56,14,SS_CENTERIMAGE,
+                    WS_EX_STATICEDGE
+    CTEXT           "두점 지정",IDC_STATIC,135,149,56,14,SS_CENTERIMAGE,
+                    WS_EX_STATICEDGE
+    CTEXT           "기둥 벽체",IDC_STATIC,195,149,56,14,SS_CENTERIMAGE,
+                    WS_EX_STATICEDGE
+    CONTROL         "",IDC_WALL_CONFIG_METHOD1,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE | WS_GROUP,15,168,56,59
+    CONTROL         "",IDC_WALL_CONFIG_METHOD2,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,75,168,56,59
+    CONTROL         "",IDC_WALL_CONFIG_METHOD3,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,135,168,56,59
+    CONTROL         "",IDC_WALL_CONFIG_METHOD4,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,195,168,56,59
+END
+
+IDD_WALL_LAYER_DLG DIALOGEX 0, 0, 293, 100
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_TOOLWINDOW
+CAPTION "레이어 및 색상 설정"
+FONT 9, "굴림", 400, 0, 0x0
+BEGIN
+    DEFPUSHBUTTON   "확 인",IDOK,236,79,50,14
+    PUSHBUTTON      "",IDC_WALL_IMAGE2,7,7,93,86,BS_BITMAP
+    GROUPBOX        "레이어/색상",IDC_STATIC,104,7,181,66
+    LTEXT           "벽선(A):",IDC_STATIC,109,18,39,14,SS_CENTERIMAGE,
+                    WS_EX_CLIENTEDGE
+    COMBOBOX        IDC_WALL_COL_LAYER,150,18,52,52,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_WALL_COL_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    205,18,32,14
+    LTEXT           "BYLAYER",IDC_WALL_COL_COLOR_TEXT,241,18,39,14,
+                    SS_CENTERIMAGE
+    LTEXT           "마감선(B):",IDC_STATIC,109,36,39,14,SS_CENTERIMAGE,
+                    WS_EX_CLIENTEDGE
+    COMBOBOX        IDC_WALL_FIN_LAYER,150,36,52,52,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_WALL_FIN_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    205,36,32,14
+    LTEXT           "BYLAYER",IDC_WALL_FIN_COLOR_TEXT,241,36,39,14,
+                    SS_CENTERIMAGE
+    LTEXT           "공간벽(C):",IDC_STATIC,109,54,39,14,SS_CENTERIMAGE,
+                    WS_EX_CLIENTEDGE
+    COMBOBOX        IDC_WALL_WAL_LAYER,150,54,52,52,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_WALL_WAL_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    205,54,32,14
+    LTEXT           "BYLAYER",IDC_WALL_WAL_COLOR_TEXT,241,54,39,14,
+                    SS_CENTERIMAGE
+END
+
+IDD_WALL_DLG DIALOGEX 0, 0, 307, 95
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_TOOLWINDOW
+CAPTION "벽체 그리기"
+FONT 9, "굴림", 400, 0, 0x0
+BEGIN
+    DEFPUSHBUTTON   "확  인",IDOK,243,56,57,15
+    PUSHBUTTON      "취  소",IDCANCEL,243,73,57,15
+    PUSHBUTTON      "이미지",IDC_WALL_IMAGE1,7,7,60,65,BS_BITMAP
+    PUSHBUTTON      "S",IDC_WALL_SETTING,7,71,15,17
+    PUSHBUTTON      "L",IDC_WALL_LAYER,22,71,15,17
+    PUSHBUTTON      "U",IDC_WALL_UNDO,37,71,15,17,WS_DISABLED
+    PUSHBUTTON      "H",IDC_WALL_HELP,52,71,15,17,WS_DISABLED
+    LTEXT           "벽체 유형:",IDC_STATIC,70,9,32,12,SS_CENTERIMAGE
+    LTEXT           "마감선 두께:",IDC_STATIC,70,26,38,12,SS_CENTERIMAGE
+    LTEXT           "위",IDC_STATIC,113,26,8,12,SS_CENTERIMAGE
+    LTEXT           "아래",IDC_STATIC,163,26,14,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_WALL_TOP_FINISH,122,26,32,65,CBS_DROPDOWN | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_WALL_BOT_FINISH,178,26,32,65,CBS_DROPDOWN | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    LTEXT           "중심선 위치:",IDC_STATIC,70,44,38,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_WALL_CENLOC,113,44,54,89,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    LTEXT           "위+,아래-",IDC_STATIC,170,44,30,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_WALL_CENLOC_VALUE,203,44,32,49,CBS_DROPDOWN | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "그리기 방법:",IDC_STATIC,70,63,38,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_WALL_DRAW_METHOD,113,62,55,73,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    GROUPBOX        "옵션",IDC_STATIC,243,7,57,43
+    CONTROL         "자동 절단",IDC_WALL_AUTOBREAK,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,248,19,43,10
+    CONTROL         "메시지 확인",IDC_WALL_MESSAGE_ONOFF,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,248,33,50,10
+    COMBOBOX        IDC_WALL_LIST,102,7,136,83,CBS_DROPDOWNLIST | 
+                    CBS_OWNERDRAWVARIABLE | CBS_HASSTRINGS | WS_VSCROLL | 
+                    WS_TABSTOP
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_WALL_SETTING_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 260
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 253
+    END
+
+    IDD_WALL_LAYER_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 286
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 93
+    END
+
+    IDD_WALL_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 300
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 88
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog Info
+//
+
+IDD_WALL_DLG DLGINIT
+BEGIN
+    IDC_WALL_CENLOC, 0x403, 10, 0
+0xaeba, 0xbcc3, 0xc120, 0xbddf, 0x00c9, 
+    IDC_WALL_CENLOC, 0x403, 8, 0
+0xa7c0, 0xba20, 0xc3ae, 0x00bc, 
+    IDC_WALL_CENLOC, 0x403, 10, 0
+0xc6be, 0xa1b7, 0xba20, 0xc3ae, 0x00bc, 
+    IDC_WALL_CENLOC, 0x403, 10, 0
+0xa7c0, 0xa1c4, 0xc120, 0xc1f6, 0x00a4, 
+    0
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDS_PROJNAME            "WallDraw"
+END
+
+#endif    // 한국어 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#include "res\WallDraw.rc2" // non-Microsoft Visual C++ edited resources
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

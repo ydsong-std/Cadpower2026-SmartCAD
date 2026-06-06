@@ -1,0 +1,44 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 9.00
+# Visual Studio 2005
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CadPowerExe", "CadPowerExe.vcproj", "{00EEFE97-70F3-450F-8CD9-3AB3F17C8B1D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Release_Cp|Win32 = Release_Cp|Win32
+		Release_Cp|x64 = Release_Cp|x64
+		Release_CpLT|Win32 = Release_CpLT|Win32
+		Release_CpLT|x64 = Release_CpLT|x64
+		Release_D|Win32 = Release_D|Win32
+		Release_D|x64 = Release_D|x64
+		Release_x64_Cp|Win32 = Release_x64_Cp|Win32
+		Release_x64_Cp|x64 = Release_x64_Cp|x64
+		Release_x64_D|Win32 = Release_x64_D|Win32
+		Release_x64_D|x64 = Release_x64_D|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{00EEFE97-70F3-450F-8CD9-3AB3F17C8B1D}.Release_Cp|Win32.ActiveCfg = Release_Cp|Win32
+		{00EEFE97-70F3-450F-8CD9-3AB3F17C8B1D}.Release_Cp|Win32.Build.0 = Release_Cp|Win32
+		{00EEFE97-70F3-450F-8CD9-3AB3F17C8B1D}.Release_Cp|x64.ActiveCfg = Release_Cp|x64
+		{00EEFE97-70F3-450F-8CD9-3AB3F17C8B1D}.Release_Cp|x64.Build.0 = Release_Cp|x64
+		{00EEFE97-70F3-450F-8CD9-3AB3F17C8B1D}.Release_CpLT|Win32.ActiveCfg = Release_CpLT|Win32
+		{00EEFE97-70F3-450F-8CD9-3AB3F17C8B1D}.Release_CpLT|Win32.Build.0 = Release_CpLT|Win32
+		{00EEFE97-70F3-450F-8CD9-3AB3F17C8B1D}.Release_CpLT|x64.ActiveCfg = Release_CpLT|x64
+		{00EEFE97-70F3-450F-8CD9-3AB3F17C8B1D}.Release_CpLT|x64.Build.0 = Release_CpLT|x64
+		{00EEFE97-70F3-450F-8CD9-3AB3F17C8B1D}.Release_D|Win32.ActiveCfg = Release_D|Win32
+		{00EEFE97-70F3-450F-8CD9-3AB3F17C8B1D}.Release_D|Win32.Build.0 = Release_D|Win32
+		{00EEFE97-70F3-450F-8CD9-3AB3F17C8B1D}.Release_D|x64.ActiveCfg = Release_D|x64
+		{00EEFE97-70F3-450F-8CD9-3AB3F17C8B1D}.Release_D|x64.Build.0 = Release_D|x64
+		{00EEFE97-70F3-450F-8CD9-3AB3F17C8B1D}.Release_x64_Cp|Win32.ActiveCfg = Release_x64_Cp|Win32
+		{00EEFE97-70F3-450F-8CD9-3AB3F17C8B1D}.Release_x64_Cp|Win32.Build.0 = Release_x64_Cp|Win32
+		{00EEFE97-70F3-450F-8CD9-3AB3F17C8B1D}.Release_x64_Cp|x64.ActiveCfg = Release_x64_Cp|x64
+		{00EEFE97-70F3-450F-8CD9-3AB3F17C8B1D}.Release_x64_Cp|x64.Build.0 = Release_x64_Cp|x64
+		{00EEFE97-70F3-450F-8CD9-3AB3F17C8B1D}.Release_x64_D|Win32.ActiveCfg = Release_x64_D|Win32
+		{00EEFE97-70F3-450F-8CD9-3AB3F17C8B1D}.Release_x64_D|Win32.Build.0 = Release_x64_D|Win32
+		{00EEFE97-70F3-450F-8CD9-3AB3F17C8B1D}.Release_x64_D|x64.ActiveCfg = Release_x64_D|x64
+		{00EEFE97-70F3-450F-8CD9-3AB3F17C8B1D}.Release_x64_D|x64.Build.0 = Release_x64_D|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,9 @@
+
+LIBRARY      "CpLtImage"
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+
+	AttachImage
+	DetachImage

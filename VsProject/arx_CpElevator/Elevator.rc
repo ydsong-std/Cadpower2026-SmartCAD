@@ -1,0 +1,180 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#include ""res\\Elevator.rc2"" // non-Microsoft Visual C++ edited resources\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 9,5,0,15
+ PRODUCTVERSION 10,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "Comments", "by Lado"
+            VALUE "CompanyName", "주식회사 엔씨피"
+            VALUE "FileDescription", "Elevator ObjectARX application"
+            VALUE "FileVersion", "9, 5, 0, 15"
+            VALUE "InternalName", "Elevator"
+            VALUE "LegalCopyright", "Copyright 2002"
+            VALUE "OriginalFilename", "CpElevator.irx"
+            VALUE "ProductName", "Cadpower 2026"
+            VALUE "ProductVersion", "10, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ELD_DLG DIALOGEX 0, 0, 227, 221
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "엘리베이터 그리기"
+FONT 9, "굴림", 0, 0, 0x0
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,106,200,50,14
+    PUSHBUTTON      "취소",IDCANCEL,170,200,50,14
+    CONTROL         133,IDC_PREVIEW,"Static",SS_BITMAP | SS_CENTERIMAGE | SS_SUNKEN,7,7,69,88
+    CONTROL         "간단히 그리기",IDC_DRAW_SIMPLE,"Button",BS_AUTORADIOBUTTON | WS_GROUP,87,14,56,10
+    GROUPBOX        "설정",IDC_STATIC,80,3,140,92
+    CONTROL         "자세히 그리기",IDC_DRAW_DETAIL,"Button",BS_AUTORADIOBUTTON,156,14,56,10
+    CONTROL         "직접 그리기",IDC_DRAW_DIRECT,"Button",BS_AUTORADIOBUTTON | WS_GROUP,87,29,50,10
+    CONTROL         "블럭 삽입",IDC_DRAW_INSERT,"Button",BS_AUTORADIOBUTTON,156,29,43,10
+    CONTROL         "일반형",IDC_TYPE_NORMAL,"Button",BS_AUTORADIOBUTTON | WS_GROUP,87,44,35,10
+    CONTROL         "운구형",IDC_TYPE_TRUNK,"Button",BS_AUTORADIOBUTTON,156,44,35,10
+    CONTROL         "일반형 틀",IDC_ANCHOR_NORMAL,"Button",BS_AUTORADIOBUTTON | WS_GROUP,87,59,43,10
+    CONTROL         "고급형 틀",IDC_ANCHOR_GOLD,"Button",BS_AUTORADIOBUTTON,156,59,43,10
+    CONTROL         "List1",IDC_LIST,"SysListView32",LVS_REPORT | LVS_SINGLESEL | LVS_SHOWSELALWAYS | LVS_SORTASCENDING | LVS_AUTOARRANGE | LVS_EDITLABELS | WS_BORDER | WS_TABSTOP,7,102,191,92
+    PUSHBUTTON      "추가",IDC_ADD,201,102,19,29,BS_BITMAP
+    PUSHBUTTON      "삭제",IDC_DELETE,201,137,19,29,BS_BITMAP
+    CONTROL         "",IDC_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,145,77,27,13
+    CTEXT           "COLOR",IDC_COLOR_DISPLAY,176,80,37,8
+    COMBOBOX        IDC_COMBO,87,77,48,98,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_TRUNK_SS            BITMAP                  "res\\trunk_ss.bmp"
+IDB_TRUNK_SD            BITMAP                  "res\\trunk_sd.bmp"
+IDB_TRUNK_NS            BITMAP                  "res\\trunk_ns.bmp"
+IDB_TRUNK_ND            BITMAP                  "res\\trunk_nd.bmp"
+IDB_STANDARD_SS         BITMAP                  "res\\std_ss.bmp"
+IDB_STANDARD_SD         BITMAP                  "res\\std_sd.bmp"
+IDB_STANDARD_NS         BITMAP                  "res\\std_ns.bmp"
+IDB_STANDARD_ND         BITMAP                  "res\\std_nd.bmp"
+IDB_INSERT              BITMAP                  "Res\\insert.bmp"
+IDB_DELETE              BITMAP                  "res\\delete.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_ELD_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 220
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 214
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDS_PROJNAME            "Elevator"
+END
+
+#endif    // 한국어 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#include "res\Elevator.rc2" // non-Microsoft Visual C++ edited resources
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

@@ -1,0 +1,10 @@
+; CpDoor.def : Declares the module parameters for the DLL.
+
+LIBRARY      "CpDoor"
+;DESCRIPTION  'CpDoor Windows Dynamic Link Library'
+
+EXPORTS
+    acrxEntryPoint
+    ;_SetacrxPtp
+    acrxGetApiVersion
+	DoorPlanDraw

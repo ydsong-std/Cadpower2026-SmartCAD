@@ -1,0 +1,31 @@
+
+- 라이브 업데이트 
+
+asp 경로 : www.cospec.co.kr/cos_check_customer.asp  
+           (사용자 상시 체크 - 최근버전이 있는지 확인시 간단한 정보 추출)
+           www.cospec.co.kr/cos_update_customer.asp
+           (업데이트시 사용자 체크 - 업데이트 권한이 있는지 확인시 자세한 정보 추출)
+
+파일 경로 : www.cospec.co.kr/cadpower/CadPower/R11
+            www.cospec.co.kr/cadpower/CadPowerLT/R3
+            2004버전 위치- 
+		www.cospec.co.kr/cadpower/CadPower/R10, www.cospec.co.kr/cadpower/CadPowerLT/R2
+
+
+하위 폴더 : asp 로 리턴 받은 업데이트 경로에 따라 서비스 차별 지원
+            Other (등록되지 않은 경우 업데이트 경로)
+            Reg   (등록된 경우 경로)
+            Trial (트라이얼 버전 경로)
+
+사용 파일 : LastUpdate.txt - 현재 버전을 숫자로 (12.456)
+            List.txt - 다운 받을 파일명 및 총용량 기입
+            ####.zip - 다운로드 파일            	  
+
+bonusFunc : 라이브 업데이트를 비활성화 해놓은 사용자라도....
+            서버에 파일 적재시 임의의 기능 수행할수 있도록함.
+
+
+
+
+
+

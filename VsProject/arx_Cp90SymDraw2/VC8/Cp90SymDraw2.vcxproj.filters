@@ -1,0 +1,340 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{e64887d2-e7da-4433-bd3c-c2964676e3b7}</UniqueIdentifier>
+      <Extensions>cpp;c;cxx;rc;def;r;odl;idl;hpj;bat</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{45760c90-0d0d-47a2-ab5b-ef8f1f727d6f}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{6cf583cf-e146-4c2e-9a85-cb4b247f0459}</UniqueIdentifier>
+      <Extensions>ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\CommonClass.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Cp90SymDraw2.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ElevationSymbolDraw.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ElevationSymbolDrawCFG.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ElevationSymbolDrawDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\LineSymbolDraw.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\LineSymbolDrawCFG.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\LineSymbolDrawDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\rxdebug.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SectionSymbolDraw.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SectionSymbolDrawCFG.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SectionSymbolDrawDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\StdAfx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\StructureMarkDraw.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\StructureMarkDrawCFG.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\StructureMarkDrawDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\titlesymboldraw.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\titlesymboldrawcfg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\titlesymboldrawdlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\Cp90SymDraw2.def">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\res\Cp90SymDraw2.rc2">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\esd_symb1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\esd_symb2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\esd_symb3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\esd_symb4.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\lsd_symb1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\lsd_symb2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\lsd_symb3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\lsd_symb4.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\lsd_symb5.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sed_symb1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sed_symb2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sed_symb3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sed_symb4.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sed_symb5.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sed_symb6.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sed_symb7.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sed_symb8.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_b1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_b2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_b3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_b4.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_b5.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_b6.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_c1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_c2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_c3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_c4.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_c5.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_c6.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_f1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_f2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_f3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_f4.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_f5.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_f6.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_g1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_g2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_g3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_g4.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_g5.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_g6.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_s1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_s2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_s3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_s4.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_s5.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_s6.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_sub1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_sub2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_sub3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_sub4.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_sub5bmp.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_sub6.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_w1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_w2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_w3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_w4.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_w5.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\sms_w6.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\tit_symb1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\tit_symb2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\tit_symb3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="..\Cp90SymDraw2.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\CommonClass.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ElevationSymbolDraw.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ElevationSymbolDrawCFG.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ElevationSymbolDrawDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Header.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\LineSymbolDraw.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\LineSymbolDrawCFG.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\LineSymbolDrawDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\rxdebug.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SectionSymbolDraw.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SectionSymbolDrawCFG.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SectionSymbolDrawDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\StdAfx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\StdArx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\StructureMarkDraw.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\StructureMarkDrawCFG.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\StructureMarkDrawDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\titlesymboldraw.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\titlesymboldrawcfg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\titlesymboldrawdlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

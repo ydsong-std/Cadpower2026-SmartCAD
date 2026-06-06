@@ -1,0 +1,35 @@
+; Default.def : Declares the module parameters for the DLL.
+
+LIBRARY      "CpTextTools"
+;DESCRIPTION  'Default Windows Dynamic Link Library'
+
+EXPORTS
+			acrxEntryPoint
+            ;_SetacrxPtp
+            acrxGetApiVersion
+    ; Explicit exports can go here
+	CharChange
+	NumAlphaDraw
+	TextSizeModify
+	TextAllSame
+	TextScaleChange
+	TextChange
+	BoxTextDraw
+	TextBoxDraw
+
+	ChangeStyle
+	ChangeText
+	ChangeHeight
+	TextStrMod
+	SmallNumberText
+	SelectTextStyle
+	TextCutMerge
+	TextJustifyModify
+	TextRotate
+;	TextSizeModify2
+	TextStyleModify
+	TextSelectDraw
+	TextWidthFactor
+	LineTextDraw
+	WindowSymbolText
+	TextExplode

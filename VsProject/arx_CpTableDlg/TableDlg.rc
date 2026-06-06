@@ -1,0 +1,301 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Korean resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#pragma code_page(1252)\r\n"
+    "#endif\r\n"
+    "#include ""res\\Default.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""afxres.rc""         // Standard components\r\n"
+    "#endif\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_TABLE_DLG DIALOG DISCARDABLE  0, 0, 385, 102
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "표 만들기"
+FONT 9, "굴림"
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,269,81,50,14
+    PUSHBUTTON      "취소",IDCANCEL,328,81,50,14
+    CONTROL         "간격이 다른 표 ",IDC_DRAW_BASE_R1,"Button",
+                    BS_AUTORADIOBUTTON | WS_GROUP,11,13,61,10
+    CONTROL         "간격이 같은 표 ",IDC_DRAW_BASE_R2,"Button",
+                    BS_AUTORADIOBUTTON,159,13,56,10
+    EDITTEXT        IDC_ROW_ARRAY_E,22,28,109,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_COLUMN_ARRAY_E,22,45,109,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_ROW_COUNT_E,159,28,24,12,ES_RIGHT | ES_AUTOHSCROLL
+    EDITTEXT        IDC_COLUMN_COUNT_E,159,45,24,12,ES_RIGHT | 
+                    ES_AUTOHSCROLL
+    CONTROL         "갯수",IDC_COUNT_CHECK,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,159,63,29,10
+    EDITTEXT        IDC_ROW_WIDTH_E,189,28,24,12,ES_RIGHT | ES_AUTOHSCROLL
+    EDITTEXT        IDC_COLUMN_HEIGHT_E,189,45,24,12,ES_RIGHT | 
+                    ES_AUTOHSCROLL
+    CONTROL         "간격",IDC_SPACE_CHECK,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,189,63,27,10
+    CONTROL         "내부선 두께",IDC_INNER_LINE_WIDTH_CHECK,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,228,13,50,10
+    EDITTEXT        IDC_INNER_LINE_WIDTH_EDIT,278,12,16,12,ES_RIGHT | 
+                    ES_AUTOHSCROLL
+    CONTROL         "테두리선 두께",IDC_OUTER_LINE_WIDTH_CHECK,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,300,13,56,10
+    EDITTEXT        IDC_OUTER_LINE_WIDTH_EDIT,356,12,16,12,ES_RIGHT | 
+                    ES_AUTOHSCROLL
+    CONTROL         "X, Y 거리값 입력",IDC_INSERT_METHOD_RADIO1,"Button",
+                    BS_AUTORADIOBUTTON | WS_GROUP,228,29,65,10
+    EDITTEXT        IDC_INSERT_X_EDIT,307,28,23,12,ES_RIGHT | ES_AUTOHSCROLL
+    EDITTEXT        IDC_INSERT_Y_EDIT,349,28,23,12,ES_RIGHT | ES_AUTOHSCROLL
+    CONTROL         "대각선 두 점 지정",IDC_INSERT_METHOD_RADIO2,"Button",
+                    BS_AUTORADIOBUTTON,228,46,67,10
+    COMBOBOX        IDC_DRAW_ALIGN_COMBO,299,56,34,55,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_DRAW_ALIGN_COMBO_2,338,56,34,55,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    GROUPBOX        "",IDC_STATIC,7,3,212,75
+    LTEXT           "행 ",IDC_STATIC,11,48,10,8
+    LTEXT           "열 ",IDC_STATIC,11,30,10,8
+    EDITTEXT        IDC_COLUMN_ARRAY_SUM,134,45,19,12,ES_AUTOHSCROLL | 
+                    ES_READONLY | NOT WS_TABSTOP
+    EDITTEXT        IDC_ROW_ARRAY_SUM,134,28,19,12,ES_AUTOHSCROLL | 
+                    ES_READONLY | NOT WS_TABSTOP
+    LTEXT           "그려지는 위치 ",IDC_STATIC,249,59,44,8
+    LTEXT           "X",IDC_STATIC,298,30,8,8
+    LTEXT           "Y",IDC_STATIC,338,30,8,8
+    GROUPBOX        "",IDC_STATIC,223,3,155,75
+END
+
+IDD_DIALOG_EXCELTABLE DIALOGEX 0, 0, 203, 271
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Excel로 표 그리기"
+FONT 9, "굴림"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,39,250,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,110,250,50,14
+    LTEXT           " 대상 Excel 파일",IDC_STATIC,11,9,182,14,SS_CENTERIMAGE,
+                    WS_EX_STATICEDGE
+    PUSHBUTTON      "찾아보기",IDC_BUTTON_EXCELBROWSE,147,9,46,14,0,
+                    WS_EX_STATICEDGE
+    EDITTEXT        IDC_EDIT_EXCELSOURCE,11,21,182,14,ES_AUTOHSCROLL | 
+                    WS_DISABLED
+    CTEXT           "Sheet 선택",IDC_STATIC,15,42,39,14,SS_CENTERIMAGE
+    COMBOBOX        IDC_COMBO_EXCELSHEET,64,42,74,225,CBS_DROPDOWN | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "범위 선택",IDC_CHECK_RANGE,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,15,62,44,14
+    EDITTEXT        IDC_EDIT_RANGEFROM,64,62,31,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_RANGETO,107,62,31,14,ES_AUTOHSCROLL
+    CONTROL         "표제 구분",IDC_CHECK_TITLE,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,15,82,44,14
+    EDITTEXT        IDC_EDIT_TITLEROW,84,82,42,14,ES_AUTOHSCROLL
+    CONTROL         "Excel 열기",IDC_BUTTON_EXCELOPEN,"Button",BS_OWNERDRAW | 
+                    WS_TABSTOP,147,42,46,55
+    COMBOBOX        IDC_COMBO_TEXTSTYLE,39,120,74,93,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDIT_TEXTHEIGHT,142,120,29,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_HMARGIN,54,140,42,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_VMARGIN,142,140,42,14,ES_AUTOHSCROLL
+    COMBOBOX        IDC_COMBO_LAYER,76,184,87,234,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Button1",IDC_BUTTON_LINECOLOR,"Button",BS_OWNERDRAW | 
+                    WS_TABSTOP,76,203,87,14
+    CONTROL         "Button2",IDC_BUTTON_TEXTCOLOR,"Button",BS_OWNERDRAW | 
+                    WS_TABSTOP,76,222,87,14
+    GROUPBOX        " 도면층/색상 설정 ",IDC_STATIC,11,170,182,74
+    CTEXT           "도면층",IDC_STATIC,35,184,32,14,SS_CENTERIMAGE
+    CTEXT           "선 색상",IDC_STATIC,35,203,32,14,SS_CENTERIMAGE
+    GROUPBOX        " 문자 설정 ",IDC_STATIC,11,107,182,57
+    CTEXT           "유형",IDC_STATIC,17,120,19,14,SS_CENTERIMAGE
+    CTEXT           "문자 색상",IDC_STATIC,35,222,32,14,SS_CENTERIMAGE
+    CTEXT           "크기",IDC_STATIC,120,120,19,14,SS_CENTERIMAGE
+    CTEXT           "수평 여백",IDC_STATIC,17,140,34,14,SS_CENTERIMAGE
+    CTEXT           "수직 여백",IDC_STATIC,105,140,34,14,SS_CENTERIMAGE
+    CTEXT           "상위",IDC_STATIC,61,82,21,14,SS_CENTERIMAGE
+    CTEXT           "줄",IDC_STATIC,127,82,14,14,SS_CENTERIMAGE
+    CTEXT           "~",IDC_STATIC,97,62,8,14,SS_CENTERIMAGE
+    CTEXT           "배",IDC_STATIC,172,120,14,14,SS_CENTERIMAGE
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO DISCARDABLE 
+BEGIN
+    IDD_TABLE_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 378
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 95
+    END
+
+    IDD_DIALOG_EXCELTABLE, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 196
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 264
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog Info
+//
+
+IDD_TABLE_DLG DLGINIT
+BEGIN
+    IDC_DRAW_ALIGN_COMBO, 0x403, 5, 0
+0xdebf, 0xcac2, "\000" 
+    IDC_DRAW_ALIGN_COMBO, 0x403, 5, 0
+0xdfc1, 0xa3b0, "\000" 
+    IDC_DRAW_ALIGN_COMBO, 0x403, 7, 0
+0xc0bf, 0xa5b8, 0xcac2, "\000" 
+    IDC_DRAW_ALIGN_COMBO_2, 0x403, 3, 0
+0xa7c0, "\000" 
+    IDC_DRAW_ALIGN_COMBO_2, 0x403, 5, 0
+0xdfc1, 0xa3b0, "\000" 
+    IDC_DRAW_ALIGN_COMBO_2, 0x403, 5, 0
+0xc6be, 0xa1b7, "\000" 
+    0
+END
+
+
+#ifndef _MAC
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 10,0,0,15
+ PRODUCTVERSION 10,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "Comments", "by Lado\0"
+            VALUE "CompanyName", "NCP co.\0"
+            VALUE "FileDescription", "TableDlg ARX\0"
+            VALUE "FileVersion", "10, 0, 0, 15\0"
+            VALUE "InternalName", "TableDlg\0"
+            VALUE "LegalCopyright", "Copyright (C) 1998\0"
+            VALUE "LegalTrademarks", "\0"
+            VALUE "OriginalFilename", "TableDlg.irx\0"
+            VALUE "PrivateBuild", "\0"
+            VALUE "ProductName", "CP\0"
+            VALUE "ProductVersion", "10, 0, 0, 1\0"
+            VALUE "SpecialBuild", "\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+#endif    // !_MAC
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDI_EXCEL               ICON    DISCARDABLE     "res\\excel.ico"
+#endif    // Korean resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE 9, 1
+#pragma code_page(1252)
+#endif
+#include "res\Default.rc2"  // non-Microsoft Visual C++ edited resources
+#include "afxres.rc"         // Standard components
+#endif
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

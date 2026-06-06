@@ -1,0 +1,109 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{0f0183d0-7871-4799-8ac1-4e2e4b9a2ceb}</UniqueIdentifier>
+      <Extensions>cpp;c;cxx;rc;def;r;odl;idl;hpj;bat</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{e73414cb-96d6-45bd-8c26-ac21ff6ada9d}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{5ec41a47-3cb8-4624-a224-575d134bb8a7}</UniqueIdentifier>
+      <Extensions>ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\CpResource.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\StdAfx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="..\CpResource.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\StdAfx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\res\AboutCp1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\AboutCp2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\AboutCp3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\AboutCp4.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\AboutCpApp.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\AboutCpAppHelp.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\AppIcon.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\AppIcon1.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\AppIcon2.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\AppIcon3.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\AppIcon4.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\AppIconApp.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\AppIconAppHelp.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\AppIconLT.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\autosave.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\CpLogo.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\DDSL1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\DDSL2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\DDSL3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\DDSL4.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\DDSLApp.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\DDSLAppHelp.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\explorer.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+  </ItemGroup>
+</Project>

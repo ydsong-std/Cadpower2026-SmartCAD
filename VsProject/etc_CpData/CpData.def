@@ -1,0 +1,7 @@
+; CPData.def : Declares the module parameters for the DLL.
+
+LIBRARY      "CPData"
+DESCRIPTION  'CPData Windows Dynamic Link Library'
+
+EXPORTS
+    ; Explicit exports can go here

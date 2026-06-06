@@ -1,0 +1,12 @@
+; Cp90Hatch.def : Declares the module parameters for the DLL.
+
+LIBRARY      "Cp90Hatch"
+;DESCRIPTION  'Cp90Hatch Windows Dynamic Link Library'
+
+EXPORTS
+    ; Explicit exports can go here
+	acrxEntryPoint
+	;_SetacrxPtp
+	acrxGetApiVersion
+	HatchDraw
+	WallHatchDraw

@@ -1,0 +1,297 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 18, 1\r\n"
+    "#pragma code_page(949)\r\n"
+    "#endif //_WIN32\r\n"
+    "\r\n"
+    "#include ""l.kor\\afxres.rc""          // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,15
+ PRODUCTVERSION 10,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041204b0"
+        BEGIN
+            VALUE "FileDescription", "CpDoor2 ARX"
+            VALUE "FileVersion", "1, 0, 0, 15"
+            VALUE "InternalName", "CpDoor2"
+            VALUE "LegalCopyright", "Copyright (C) 2002"
+            VALUE "OriginalFilename", "CpDoor2.irx"
+            VALUE "ProductName", "Cadpower 2026"
+            VALUE "ProductVersion", "10, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x412, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_DOD_DATA_PAGE DIALOG  0, 0, 263, 212
+STYLE DS_SETFONT | WS_CHILD
+FONT 9, "굴림"
+BEGIN
+    GROUPBOX        "레이어/색상",IDC_STATIC,156,156,102,50
+    CTEXT           "문:",IDC_STATIC,164,169,15,15,SS_CENTERIMAGE
+    CONTROL         "",IDC_DOD_COLOR,"Button",BS_OWNERDRAW | BS_FLAT | WS_TABSTOP,168,186,75,15
+    GROUPBOX        "개폐 방향/문틀",IDC_STATIC,110,55,76,45
+    CONTROL         "왼쪽",IDC_DOD_LEFT,"Button",BS_AUTORADIOBUTTON | WS_GROUP,118,68,28,14
+    CONTROL         "오른쪽",IDC_DOD_RIGHT,"Button",BS_AUTORADIOBUTTON,148,68,32,14
+    GROUPBOX        "문의 크기",IDC_STATIC,110,5,76,46
+    LTEXT           "높이:",IDC_STATIC,119,32,17,14,SS_CENTERIMAGE
+    EDITTEXT        IDC_DOD_HEIGHT,140,32,32,14,ES_AUTOHSCROLL | ES_NUMBER
+    LTEXT           "  폭 :",IDC_STATIC,119,17,18,14,SS_CENTERIMAGE
+    EDITTEXT        IDC_DOD_WIDTH,140,17,32,14,ES_AUTOHSCROLL | ES_NUMBER
+    CONTROL         "문틀 그리기 ",IDC_DOD_CHECK,"Button",BS_AUTOCHECKBOX | WS_GROUP | WS_TABSTOP,119,83,53,14
+    GROUPBOX        "문유형",IDC_STATIC,3,5,104,143
+    CONTROL         "Button1",IDC_DOD_TYPE,"Button",BS_OWNERDRAW | BS_FLAT | WS_TABSTOP,8,17,93,124
+    GROUPBOX        "고정문",IDC_STATIC,189,5,69,95
+    CONTROL         "상부",IDC_DOD_FIX_UPPER,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,197,18,26,12
+    CONTROL         "왼쪽",IDC_DOD_FIX_LEFT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,197,32,31,12
+    CONTROL         "오른쪽",IDC_DOD_FIX_RIGHT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,197,46,37,12
+    LTEXT           "높이:",IDC_STATIC,196,81,17,14,SS_CENTERIMAGE
+    EDITTEXT        IDC_DOD_FIX_HEIGHT,217,81,32,14,ES_AUTOHSCROLL | ES_NUMBER
+    LTEXT           "  폭 :",IDC_STATIC,196,66,18,14,SS_CENTERIMAGE
+    EDITTEXT        IDC_DOD_FIX_WIDTH,217,66,32,14,ES_AUTOHSCROLL | ES_NUMBER
+    GROUPBOX        "그릴위치",IDC_STATIC,189,104,69,46
+    LTEXT           "X간격:",IDC_STATIC,195,116,22,14,SS_CENTERIMAGE
+    EDITTEXT        IDC_DOD_XPOS,219,116,32,14,ES_AUTOHSCROLL
+    LTEXT           "Y간격:",IDC_STATIC,195,131,22,14,SS_CENTERIMAGE
+    EDITTEXT        IDC_DOD_YPOS,219,131,32,14,ES_AUTOHSCROLL
+    GROUPBOX        "손잡이",IDC_STATIC,3,155,151,50
+    CONTROL         "Button2",IDC_DOD_HANDLE1,"Button",BS_OWNERDRAW | BS_FLAT | WS_TABSTOP,9,169,25,28
+    CONTROL         "Button2",IDC_DOD_HANDLE2,"Button",BS_OWNERDRAW | BS_FLAT | WS_TABSTOP,37,169,25,28
+    CONTROL         "Button2",IDC_DOD_HANDLE3,"Button",BS_OWNERDRAW | BS_FLAT | WS_TABSTOP,65,169,25,28
+    CONTROL         "Button2",IDC_DOD_HANDLE4,"Button",BS_OWNERDRAW | BS_FLAT | WS_TABSTOP,94,169,25,28
+    CONTROL         "Button2",IDC_DOD_HANDLE5,"Button",BS_OWNERDRAW | BS_FLAT | WS_TABSTOP,123,169,25,28
+    GROUPBOX        "힌지",IDC_STATIC,111,104,75,46
+    CONTROL         "힌지그리기",IDC_DOD_HINGE_DRAW,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,118,117,52,12
+    CONTROL         "2개",IDC_DOD_HINGE2,"Button",BS_AUTORADIOBUTTON | WS_GROUP,118,130,24,14
+    CONTROL         "3개",IDC_DOD_HINGE3,"Button",BS_AUTORADIOBUTTON,148,130,32,14
+    COMBOBOX        IDC_DOD_LAYER,183,169,60,42,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_DOD_DLG DIALOGEX 0, 0, 275, 257
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "입면문 그리기"
+FONT 9, "굴림", 0, 0, 0x0
+BEGIN
+    DEFPUSHBUTTON   "확인(&O)",IDOK,85,237,50,14
+    PUSHBUTTON      "취소(&C)",IDCANCEL,140,237,50,14
+    CONTROL         "Tab1",IDC_DOD_TAB,"SysTabControl32",0x0,4,5,265,226
+END
+
+IDD_DOD_TYPE_PAGE DIALOG  0, 0, 263, 208
+STYLE DS_SETFONT | WS_CHILD
+FONT 9, "굴림"
+BEGIN
+    CONTROL         "",IDC_DOD_IMAGE0,"Button",BS_OWNERDRAW | BS_FLAT | WS_TABSTOP,7,10,59,92
+    CONTROL         "",IDC_DOD_IMAGE1,"Button",BS_OWNERDRAW | BS_FLAT | WS_TABSTOP,70,10,59,92
+    CONTROL         "",IDC_DOD_IMAGE2,"Button",BS_OWNERDRAW | BS_FLAT | WS_TABSTOP,133,10,59,92
+    CONTROL         "",IDC_DOD_IMAGE3,"Button",BS_OWNERDRAW | BS_FLAT | WS_TABSTOP,196,10,59,92
+    CONTROL         "",IDC_DOD_IMAGE4,"Button",BS_OWNERDRAW | BS_FLAT | WS_TABSTOP,7,106,59,92
+    CONTROL         "",IDC_DOD_IMAGE5,"Button",BS_OWNERDRAW | BS_FLAT | WS_TABSTOP,70,106,59,92
+    CONTROL         "",IDC_DOD_IMAGE6,"Button",BS_OWNERDRAW | BS_FLAT | WS_TABSTOP,133,106,59,92
+    CONTROL         "",IDC_DOD_IMAGE7,"Button",BS_OWNERDRAW | BS_FLAT | WS_TABSTOP,196,106,59,92
+    GROUPBOX        "",IDC_STATIC,2,0,257,204
+END
+
+IDD_DSD_DLG DIALOG  0, 0, 269, 263
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+CAPTION "단면문 그리기"
+FONT 9, "굴림"
+BEGIN
+    GROUPBOX        "단면문",IDC_DSD_GROUP1,4,6,74,92
+    CONTROL         "",IDC_DSD_DOOR_TYPE,"Button",BS_OWNERDRAW | BS_FLAT | WS_TABSTOP,10,19,63,72
+    GROUPBOX        "문데이타",IDC_DSD_GROUP2,81,5,83,93
+    LTEXT           "문크기       :",IDC_DSD_STATIC2,89,63,40,12
+    EDITTEXT        IDC_DSD_DOOR_SIZE,132,60,27,14,ES_AUTOHSCROLL | ES_NUMBER
+    LTEXT           "Cap 간격   :",IDC_DSD_STATIC3,89,79,43,12
+    EDITTEXT        IDC_DSD_CAP_DIST,132,76,27,14,ES_AUTOHSCROLL | ES_NUMBER
+    CONTROL         "벽체선 정리",IDC_DSD_WALL_BREAK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,90,29,52,14
+    GROUPBOX        "문틀데이타",IDC_DSD_GROUP3,167,5,96,93
+    LTEXT           "문틀폭    :",IDC_DSD_STATIC5,174,19,35,12
+    EDITTEXT        IDC_DSD_FRAME_WIDTH,210,17,33,14,ES_AUTOHSCROLL | ES_NUMBER
+    LTEXT           "문틀두께 :",IDC_DSD_STATIC6,174,35,34,12
+    EDITTEXT        IDC_DSD_FRAME_THK,210,33,33,14,ES_AUTOHSCROLL | ES_NUMBER
+    LTEXT           "돌출길이 :",IDC_DSD_STATIC7,174,51,34,12
+    EDITTEXT        IDC_DSD_EXT_DIST,210,49,33,14,ES_AUTOHSCROLL
+    GROUPBOX        "선택방법",IDC_DSD_GROUP5,4,142,74,39
+    CONTROL         "단순선택",IDC_DSD_1P,"Button",BS_AUTORADIOBUTTON | WS_GROUP,10,154,38,11
+    CONTROL         "구체적선택",IDC_DSD_3P,"Button",BS_AUTORADIOBUTTON,10,166,47,11
+    GROUPBOX        "중심선",IDC_DSD_GROUP6,4,185,73,44
+    CONTROL         "중심선제외",IDC_DSD_CEN_OFF,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,11,197,51,14
+    COMBOBOX        IDC_DSD_CEN_LAYER,11,211,61,47,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    GROUPBOX        "벽체정리 ",IDC_DSD_GROUP7,81,104,38,126
+    CONTROL         "",IDC_DSD_WALL_TYPE1,"Button",BS_OWNERDRAW | BS_FLAT | WS_TABSTOP,84,118,32,25
+    GROUPBOX        "레이어/색상",IDC_DSD_GROUP8,164,139,100,91
+    LTEXT           "문 :",IDC_STATIC,170,153,13,15,SS_CENTERIMAGE
+    LTEXT           "문색상   :",IDC_DSD_STATIC9,168,173,30,15,SS_CENTERIMAGE
+    CONTROL         "Button6",IDC_DSD_DOOR_COLOR,"Button",BS_OWNERDRAW | BS_FLAT | WS_TABSTOP,202,173,55,15
+    LTEXT           "문틀색상:",IDC_DSD_STATIC10,168,191,31,15,SS_CENTERIMAGE
+    CONTROL         "Button6",IDC_DSD_FRAME_COLOR,"Button",BS_OWNERDRAW | BS_FLAT | WS_TABSTOP,202,191,55,15
+    LTEXT           "SILL색상:",IDC_DSD_STAIC11,168,209,33,15,SS_CENTERIMAGE
+    CONTROL         "Button6",IDC_DSD_SILL_COLOR,"Button",BS_OWNERDRAW | BS_FLAT | WS_TABSTOP,202,209,55,15
+    LTEXT           "문틀정렬 :",IDC_DSD_STATIC8,174,65,35,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_DSD_FRAME_ALIGN,210,65,46,60,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "떨어진거리 :",IDC_DSD_STATIC1,89,48,41,12
+    EDITTEXT        IDC_DSD_OFFSET,132,44,27,14,ES_AUTOHSCROLL | ES_NUMBER
+    GROUPBOX        "손잡이",IDC_DSD_GROUP4,4,103,74,33
+    CONTROL         "위치 :",IDC_DSD_HAND,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,11,116,29,12
+    EDITTEXT        IDC_DSD_HAND_POS,43,115,27,13,ES_AUTOHSCROLL | ES_NUMBER
+    CONTROL         "Sill 그리기",IDC_DSD_SILL,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,90,16,52,14
+    GROUPBOX        "고정창",IDC_STATIC,165,103,98,30
+    CONTROL         "높이 :",IDC_DSD_FIX,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,177,116,29,12
+    EDITTEXT        IDC_DSD_FIX_HEIGHT,209,115,28,13,ES_AUTOHSCROLL | ES_NUMBER
+    CONTROL         "",IDC_DSD_WALL_TYPE2,"Button",BS_OWNERDRAW | BS_FLAT | WS_TABSTOP,84,145,32,25
+    CONTROL         "",IDC_DSD_WALL_TYPE3,"Button",BS_OWNERDRAW | BS_FLAT | WS_TABSTOP,84,172,32,25
+    CONTROL         "",IDC_DSD_WALL_TYPE4,"Button",BS_OWNERDRAW | BS_FLAT | WS_TABSTOP,84,199,32,25
+    COMBOBOX        IDC_DSD_LAYER,202,154,56,93,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    GROUPBOX        "문틀형태",IDC_DSD_GROUP9,122,103,40,127
+    CONTROL         "",IDC_DSD_FRAME_TYPE1,"Button",BS_OWNERDRAW | BS_FLAT | WS_TABSTOP,125,118,32,25
+    CONTROL         "",IDC_DSD_FRAME_TYPE2,"Button",BS_OWNERDRAW | BS_FLAT | WS_TABSTOP,125,145,32,25
+    CONTROL         "",IDC_DSD_FRAME_TYPE3,"Button",BS_OWNERDRAW | BS_FLAT | WS_TABSTOP,125,172,32,25
+    CONTROL         "",IDC_DSD_FRAME_TYPE4,"Button",BS_OWNERDRAW | BS_FLAT | WS_TABSTOP,125,199,32,25
+    DEFPUSHBUTTON   "확인(&O)",IDOK,90,238,42,15
+    PUSHBUTTON      "취소(&C)",IDCANCEL,134,238,42,15
+    CONTROL         "바닥문틀 그리기",IDC_DSD_BOTTOM,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,174,81,66,14
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_DOD_DLG, DIALOG
+    BEGIN
+        RIGHTMARGIN, 272
+        BOTTOMMARGIN, 256
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog Info
+//
+
+IDD_DSD_DLG DLGINIT
+BEGIN
+    IDC_DSD_FRAME_ALIGN, 0x403, 5, 0
+0xdac0, 0xbfb5, "\000" 
+    IDC_DSD_FRAME_ALIGN, 0x403, 5, 0
+0xc8be, 0xcac2, "\000" 
+    IDC_DSD_FRAME_ALIGN, 0x403, 7, 0
+0xd9b9, 0xf9b1, 0xcac2, "\000" 
+    IDC_DSD_FRAME_ALIGN, 0x403, 7, 0
+0xa1b0, 0xeebf, 0xa5b5, "\000" 
+    0
+END
+
+#endif    // 한국어 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE 18, 1
+#pragma code_page(949)
+#endif //_WIN32
+
+#include "l.kor\afxres.rc"          // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

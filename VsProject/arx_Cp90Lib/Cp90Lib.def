@@ -1,0 +1,34 @@
+
+LIBRARY      "Cp90Lib"
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+	Lib00
+	Lib10
+	Lib11
+	Lib12
+	Lib13
+	Lib20
+	Lib21
+	Lib22
+	Lib23
+	Lib30
+	Lib31
+	Lib32
+	Lib33
+	Lib34
+	Lib35
+	Lib40
+	Lib41
+	Lib50
+	Lib51
+	Lib52
+	Lib53
+	Lib60
+	Lib70
+	Lib80
+	Lib90
+	Lib100
+	Lib101
+	LastIconAction

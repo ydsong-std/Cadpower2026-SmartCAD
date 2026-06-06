@@ -1,0 +1,233 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#include ""res\\WallModify.rc2"" // non-Microsoft Visual C++ edited resources\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 9,0,0,15
+ PRODUCTVERSION 10,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "Comments", "by Lado"
+            VALUE "CompanyName", "주식회사 엔씨피"
+            VALUE "FileDescription", "WallModify ObjectARX application"
+            VALUE "FileVersion", "9, 0, 0, 15"
+            VALUE "InternalName", "WallModify"
+            VALUE "LegalCopyright", "Copyright 2002 NCP co."
+            VALUE "OriginalFilename", "Cp90Wall.irx"
+            VALUE "ProductName", "Cadpower 2026"
+            VALUE "ProductVersion", "10, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_WALLOPEN_DLG DIALOGEX 0, 0, 203, 185
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_TOOLWINDOW
+CAPTION "개구부 만들기"
+FONT 9, "굴림", 400, 0, 0x0
+BEGIN
+    DEFPUSHBUTTON   "확 인",IDOK,50,164,50,14
+    PUSHBUTTON      "취 소",IDCANCEL,103,164,50,14
+    PUSHBUTTON      "",IDC_WALLOPEN_IMAGE,7,7,76,72,BS_BITMAP
+    GROUPBOX        "설정",IDC_STATIC,86,2,109,78
+    LTEXT           "개구부 크기:",IDC_STATIC,93,10,38,14,SS_CENTERIMAGE
+    EDITTEXT        IDC_WALLOPEN_WIDTH,156,10,32,14,ES_AUTOHSCROLL
+    CONTROL         "한점 지정",IDC_WALLOPEN_METHOD1,"Button",
+                    BS_AUTORADIOBUTTON | WS_GROUP,93,28,43,14
+    EDITTEXT        IDC_WALLOPEN_DIST,156,28,32,14,ES_AUTOHSCROLL
+    CONTROL         "세점 지정",IDC_WALLOPEN_METHOD2,"Button",
+                    BS_AUTORADIOBUTTON,93,44,43,14
+    CONTROL         "문턱 그리기",IDC_WALLOPEN_SILL,"Button",BS_AUTOCHECKBOX | 
+                    WS_GROUP | WS_TABSTOP,93,61,50,10
+    GROUPBOX        "마구리 정리",IDC_STATIC,7,84,189,75
+    CONTROL         "TrimType1",IDC_WALLOPEN_TRIMTYPE1,"Button",
+                    BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE | WS_GROUP,
+                    12,95,43,39
+    CONTROL         "TrimType2",IDC_WALLOPEN_TRIMTYPE2,"Button",
+                    BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE,57,95,43,39
+    CONTROL         "TrimType3",IDC_WALLOPEN_TRIMTYPE3,"Button",
+                    BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE,102,95,43,
+                    39
+    CONTROL         "TrimType4",IDC_WALLOPEN_TRIMTYPE4,"Button",
+                    BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE,148,95,43,
+                    39
+    CTEXT           "마구리 두께:",IDC_STATIC,57,139,44,14,SS_CENTERIMAGE
+    EDITTEXT        IDC_WALLOPEN_TRIMWIDTH,108,139,32,14,ES_AUTOHSCROLL
+    LTEXT           "<- added by lado",IDC_STATIC,140,139,56,14,
+                    SS_CENTERIMAGE | NOT WS_VISIBLE
+END
+
+IDD_WALLMOD_DLG DIALOGEX 0, 0, 286, 180
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_TOOLWINDOW
+CAPTION "벽체 수정하기"
+FONT 9, "굴림", 400, 0, 0x0
+BEGIN
+    DEFPUSHBUTTON   "확 인",IDOK,190,159,43,14
+    PUSHBUTTON      "취 소",IDCANCEL,236,159,43,14
+    CONTROL         "Radio1",IDC_WALLMOD_METHOD1,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE | WS_GROUP,12,18,64,65
+    CONTROL         "Radio1",IDC_WALLMOD_METHOD2,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,78,18,64,65
+    CONTROL         "Radio1",IDC_WALLMOD_METHOD3,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,144,18,64,65
+    CONTROL         "Radio1",IDC_WALLMOD_METHOD4,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,210,18,64,65
+    EDITTEXT        IDC_WALLMOD_TRIMWIDTH,55,108,33,14,ES_AUTOHSCROLL
+    CONTROL         "서로 다른 벽체",IDC_WALLMOD_DIFFWALL,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,11,132,58,10
+    CONTROL         "",IDC_WALLMOD_TRIMTYPE1,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE | WS_GROUP,100,105,41,42
+    CONTROL         "",IDC_WALLMOD_TRIMTYPE2,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,144,105,41,42
+    CONTROL         "",IDC_WALLMOD_TRIMTYPE3,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,188,105,41,42
+    CONTROL         "",IDC_WALLMOD_TRIMTYPE4,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,232,105,41,42
+    GROUPBOX        "방법",IDC_STATIC,7,7,272,82
+    GROUPBOX        "설정",IDC_STATIC,7,92,85,62
+    LTEXT           "마구리 두께:",IDC_STATIC,11,108,38,14,SS_CENTERIMAGE
+    GROUPBOX        "마구리 정리",IDC_STATIC,96,92,183,62
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_WALLOPEN_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 196
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 178
+    END
+
+    IDD_WALLMOD_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 279
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 173
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_WALLOPEN_IMAGE2     BITMAP                  "res\\wallopen2.bmp"
+IDB_WALLOPEN_IMAGE1     BITMAP                  "res\\wallopen1.bmp"
+IDB_WALLMOD_METHOD4     BITMAP                  "res\\wallmod_method4.bmp"
+IDB_WALLMOD_METHOD3     BITMAP                  "res\\wallmod_method3.bmp"
+IDB_WALLMOD_METHOD2     BITMAP                  "res\\wallmod_method2.bmp"
+IDB_WALLMOD_METHOD1     BITMAP                  "res\\wallmod_method1.bmp"
+IDB_TRIM_TYPE4          BITMAP                  "res\\trim_type4.bmp"
+IDB_TRIM_TYPE3          BITMAP                  "res\\trim_type3.bmp"
+IDB_TRIM_TYPE2          BITMAP                  "res\\trim_type2.bmp"
+IDB_TRIM_TYPE1          BITMAP                  "res\\trim_type1.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDS_PROJNAME            "WallModify"
+END
+
+#endif    // 한국어 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#include "res\WallModify.rc2" // non-Microsoft Visual C++ edited resources
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

@@ -1,0 +1,9 @@
+; CpAutho.def : Declares the module parameters.
+
+LIBRARY      "CpAutho.DLL"
+
+EXPORTS
+	DllCanUnloadNow		PRIVATE
+	DllGetClassObject	PRIVATE
+	DllRegisterServer	PRIVATE
+	DllUnregisterServer	PRIVATE

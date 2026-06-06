@@ -1,0 +1,1490 @@
+[FORM]
+{FORM}
+<Form-simple>
+3     WXH=1020X742  a0-1.dwg
+3     WXH=1020X742  a0-2.dwg
+3     WXH=727X510   a1-1.dwg
+3     WXH=727X510   a1-2.dwg
+3     WXH=727X510   a2-1.dwg
+3     WXH=727X510   a2-2.dwg
+3     WXH=410X270   a3.dwg
+3     WXH=727X510   a1-1-d.dwg
+3     WXH=727X510   a1-1-e.dwg
+3     WXH=640X424   a1-1-l.dwg
+3     WXH=714X441   a1-1-m.dwg
+3     WXH=483X311   a1-1-s.dwg
+3     WXH=643X416   a1-1-ta.dwg
+3     WXH=643X416   a1-1-ts.dwg
+3     WXH=724X438   a1-1-w.dwg
+<Form-Detail>
+<Form-3D>
+[DOOR]
+{WOOD}
+<Wood-Simple>
+<Wood-Detail>
+550   W=550         2p-d101.dwg
+600   W=600         2p-d102.dwg
+650   W=650         2p-d103.dwg
+700   W=700         2p-d104.dwg
+750   W=750         2p-d105.dwg
+800   W=800         2p-d106.dwg
+850   W=850         2p-d107.dwg
+900   W=900         2p-d108.dwg
+950   W=950         2p-d109.dwg
+1000  W=1000        2p-d110.dwg
+1050  W=1050        2p-d111.dwg
+1100  W=1100        2p-d112.dwg
+1500  W=1500        2p-d113.dwg
+1800  W=1800        2p-d114.dwg
+1500  W=1500        2p-d115.dwg
+1500  W=1500        2p-d116.dwg
+1800  W=1800        2p-d117.dwg
+<Wood-3D>
+{STEEL}
+<Steel-Simple>
+<Steel-Detail>
+700   W=700         2p-d201.dwg
+800   W=800         2p-d202.dwg
+900   W=900         2p-d203.dwg
+1000  W=1000        2p-d204.dwg
+1500  W=1500        2p-d205.dwg
+1500  W=1500        2p-d206.dwg
+1800  W=1800        2p-d207.dwg
+1800  W=1800        2p-d208.dwg
+2000  W=2000        2p-d209.dwg
+2000  W=2000        2p-d210.dwg
+1800  W=1800        2p-d301.dwg
+1800  W=1800        2p-d302.dwg
+1800  W=1800        2p-d303.dwg
+2700  W=2700        2p-d304.dwg
+2000  W=2000        2p-d305.dwg
+4200  W=4200        2p-d306.dwg
+5400  W=5400        2p-d307.dwg
+7000  W=7000        2p-d308.dwg
+11200 W=11200       2p-d309.dwg
+4000  W=4000        2p-d310.dwg
+<Steel-3D>
+{ELEV-ONE}
+<One-Simple>
+<One-Detail>
+1     WXH=600X1200  2e-d101.dwg
+1     WXH=700X2100  2e-d102.dwg
+1     WXH=700X2100  2e-d103.dwg
+1     WXH=700X2100  2e-d104.dwg
+1     WXH=800X2100  2e-d105.dwg
+1     WXH=900X1500  2e-d106.dwg
+1     WXH=900X2100  2e-d107.dwg
+1     WXH=900X2100  2e-d108.dwg
+1     WXH=900X2100  2e-d109.dwg
+1     WXH=900X2100  2e-d110.dwg
+1     WXH=900X2100  2e-d111.dwg
+1     WXH=900X2100  2e-d112.dwg
+1     WXH=900X2100  2e-d113.dwg
+1     WXH=900X2100  2e-d114.dwg
+1     WXH=900X2100  2e-d115.dwg
+1     WXH=900X2100  2e-d116.dwg
+1     WXH=900X2100  2e-d117.dwg
+1     WXH=900X2100  2e-d118.dwg
+1     WXH=900X2400  2e-d121.dwg
+1     WXH=900X2400  2e-d122.dwg
+1     WXH=900X2400  2e-d123.dwg
+1     WXH=1200X2100 2e-d124.dwg
+1     WXH=1200X2400 2e-d125.dwg
+1     WXH=1200X2100 2e-d126.dwg
+1     WXH=1200X2400 2e-d127.dwg
+1     WXH=1500X2400 2e-d128.dwg
+1     WXH=3000X2400 2e-d129.dwg
+<One-3D>
+{ELEV-TWO}
+<Two/Three-Simple>
+<Two/Three-Detail >
+1     WXH=700X2100  2e-d201.dwg
+1     WXH=900X2100  2e-d202.dwg
+1     WXH=1200X1800 2e-d203.dwg
+1     WXH=1800X2100 2e-d204.dwg
+1     WXH=1800X2100 2e-d205.dwg
+1     WXH=1800X2100 2e-d206.dwg
+1     WXH=1800X2100 2e-d207.dwg
+1     WXH=1800X2100 2e-d208.dwg
+1     WXH=1800X2100 2e-d209.dwg
+1     WXH=1800X2400 2e-d210.dwg
+1     WXH=1800X2400 2e-d211.dwg
+1     WXH=1800X2400 2e-d212.dwg
+1     WXH=2100X2400 2e-d213.dwg
+1     WXH=2400X2400 2e-d214.dwg
+1     WXH=1350X1800 2e-d301.dwg
+1     WXH=2400X2100 2e-d302.dwg
+1     WXH=2400X2100 2e-d303.dwg
+1     WXH=2400X2100 2e-d304.dwg
+1     WXH=3200X2100 2e-d305.dwg
+1     WXH=3200X2100 2e-d306.dwg
+1     WXH=1800X2400 2e-d311.dwg
+1     WXH=2800X2400 2e-d312.dwg
+1     WXH=3000X2400 2e-d313.dwg
+1     WXH=3600X2400 2e-d314.dwg
+1     WXH=4200X2400 2e-d315.dwg
+<Two/Three-3D>
+[WIND]
+{ALUMINIUM}
+<Al-Simple>
+<Al-Detail >
+600   W=600         2p-w101.dwg
+900   W=900         2p-w102.dwg
+1200  W=1200        2p-w103.dwg
+1500  W=1500        2p-w104.dwg
+1800  W=1800        2p-w105.dwg
+2100  W=2100        2p-w106.dwg
+1500  W=1500        2p-w107.dwg
+1800  W=1800        2p-w108.dwg
+2100  W=2100        2p-w109.dwg
+2400  W=2400        2p-w110.dwg
+2700  W=2700        2p-w111.dwg
+3000  W=3000        2p-w112.dwg
+1800  W=1800        2p-w113.dwg
+2100  W=2100        2p-w114.dwg
+2400  W=2400        2p-w115.dwg
+2700  W=2700        2p-w116.dwg
+3000  W=3000        2p-w117.dwg
+3200  W=3200        2p-w118.dwg
+3300  W=3300        2p-w119.dwg
+1800  W=1800        2p-w121.dwg
+2100  W=2100        2p-w121.dwg
+2400  W=2400        2p-w122.dwg
+2700  W=2700        2p-w123.dwg
+3000  W=3000        2p-w124.dwg
+2400  W=2400        2p-w125.dwg
+2700  W=2700        2p-w126.dwg
+3000  W=3000        2p-w127.dwg
+3200  W=3200        2p-w128.dwg
+300   W=300         2p-w129.dwg
+450   W=450         2p-w130.dwg
+600   W=600         2p-w131.dwg
+900   W=900         2p-w132.dwg
+1000  W=1000        2p-w133.dwg
+1200  W=1200        2p-w134.dwg
+1500  W=1500        2p-w135.dwg
+<Al-3D>
+{WOOD}
+<Wood-Simple>
+<Wood-Detail>
+600   W=600         2p-w201.dwg
+900   W=900         2p-w202.dwg
+1200  W=1200        2p-w203.dwg
+1500  W=1500        2p-w204.dwg
+1800  W=1800        2p-w205.dwg
+2100  W=2100        2p-w206.dwg
+1800  W=1800        2p-w207.dwg
+2100  W=2100        2p-w208.dwg
+2400  W=2400        2p-w209.dwg
+2100  W=2100        2p-w210.dwg
+2400  W=2400        2p-w211.dwg
+2700  W=2700        2p-w212.dwg
+3000  W=3000        2p-w213.dwg
+2100  W=2100        2p-w214.dwg
+2400  W=2400        2p-w215.dwg
+2700  W=2700        2p-w216.dwg
+3000  W=3000        2p-w217.dwg
+3200  W=3200        2p-w218.dwg
+1500  W=1500        2p-w219.dwg
+2700  W=2700        2p-w220.dwg
+<Wood-3D>
+{DOUBLE}
+<Double-Simple>
+<Double-Detail>
+600   W=600         2p-w301.dwg
+900   W=900         2p-w302.dwg
+1000  W=1000        2p-w303.dwg
+1200  W=1200        2p-w304.dwg
+1400  W=1400        2p-w305.dwg
+1500  W=1500        2p-w306.dwg
+1800  W=1800        2p-w307.dwg
+2100  W=2100        2p-w308.dwg
+2100  W=2100        2p-w309.dwg
+2400  W=2400        2p-w310.dwg
+2700  W=2700        2p-w311.dwg
+3000  W=3000        2p-w312.dwg
+2100  W=2100        2p-w313.dwg
+2400  W=2400        2p-w314.dwg
+2700  W=2700        2p-w315.dwg
+3000  W=3000        2p-w316.dwg
+3200  W=3200        2p-w317.dwg
+<Double-3D>
+{ELEV}
+<Elevation-Simple>
+<Elevation-Detail >
+1     WXH=600X1200  2e-w101.dwg
+1     WXH=600X1200  2e-w102.dwg
+1     WXH=900X750   2e-w103.dwg
+1     WXH=900X750   2e-w104.dwg
+1     WXH=900X900   2e-w105.dwg
+1     WXH=900X900   2e-w106.dwg
+1     WXH=1200X900  2e-w107.dwg
+1     WXH=1200X900  2e-w108.dwg
+1     WXH=1200X1200 2e-w109.dwg
+1     WXH=1500X800) 2e-w110.dwg
+1     WXH=1500X1200 2e-w111.dwg
+1     WXH=1500X1500 2e-w112.dwg
+1     WXH=1500X1500 2e-w113.dwg
+1     WXH=1500X1500 2e-w114.dwg
+1     WXH=1800X1200 2e-w115.dwg
+1     WXH=1800X1200 2e-w116.dwg
+1     WXH=1800X1200 2e-w117.dwg
+1     WXH=1800X1500 2e-w118.dwg
+1     WXH=1800X1800 2e-w119.dwg
+1     WXH=2100X900  2e-w120.dwg
+1     WXH=2100X1200 2e-w121.dwg
+1     WXH=2300X1000 2e-w122.dwg
+1     WXH=2400X1200 2e-w123.dwg
+1     WXH=2400X1200 2e-w124.dwg
+1     WXH=2400X1200 2e-w125.dwg
+1     WXH=2400X1800 2e-w126.dwg
+1     WXH=2400X2100 2e-w127.dwg
+1     WXH=900X900   2e-w128.dwg
+1     WXH=900X900   2e-w129.dwg
+<Elevation-3D>
+[FURN]
+{DESK}
+<Desk-Simple>
+2     WXH=1800X850  1p-f103.dwg
+2     WXH=1500X1400 1p-f104.dwg
+2     WXH=1500X750  1p-f105.dwg
+2     WXH=1800X900  1p-f106.dwg
+2     WXH=1800X900  1p-f107.dwg
+2     WXH=1200X800  1p-f111.dwg
+2     WXH=1200X450  1p-f113.dwg
+2     WXH=2200X1200 1p-f114.dwg
+2     WXH=3000X1150 1p-f115.dwg
+2     WXH=800X1200  1p-f121.dwg
+2     WXH=800X1800  1p-f122.dwg
+2     DIA=1500      1p-f123.dwg
+2     WXH=120X3000  1p-f101l.dwg   ; sss
+2     WXH=1500X3000 1p-f102l.dwg   ; sss
+2     DIA=1200      1p-f103l.dwg   ; sss
+2     WXH=900X900   1p-f104l.dwg   ; sss
+2     WXH=1600X750  1p-f105l.dwg   ; sss
+2     WXH=750X1200  1p-f106l.dwg   ; sss
+2     WXH=1200X2400 1p-f107l.dwg   ; sss
+2     WXH=1200X800  1p-f108l.dwg   ; sss
+2     WXH=1450X800  1p-f109l.dwg   ; sss
+2     DIA=1200      1p-f111l.dwg   ; sss
+<Desk-Detail>
+2     WXH=375X600   2p-f101.dwg
+2     WXH=450X900   2p-f102.dwg
+2     WXH=1800X850  2p-f103.dwg
+2     WXH=1500X1400 2p-f104.dwg
+2     WXH=900X450   2p-f105.dwg
+2     WXH=1050X450  2p-f106.dwg
+2     WXH=1500X750  2p-f107.dwg
+2     WXH=1500X750  2p-f108.dwg
+2     WXH=1800X900  2p-f109.dwg
+2     WXH=1800X900  2p-f110.dwg
+2     WXH=1200X800  2p-f111.dwg
+2     WXH=540X650   2p-f112.dwg
+2     WXH=1200X450  2p-f113.dwg
+2     WXH=2200X1200 2p-f114.dwg
+2     WXH=3000X1150 2p-f115.dwg
+2     WXH=800X1200  2p-f116.dwg
+2     WXH=1000X1300 2p-f117.dwg
+2     WXH=1320X1780 2p-f118.dwg   ;수정
+2     WXH=1400X2400 2p-f119.dwg
+2     WXH=1500X3000 2p-f120.dwg
+2     WXH=1200X3000 2p-f121.dwg   ; size없음.  sss
+2     WXH=900X2100  2p-f122.dwg   ;
+2     DIA=1200      2p-f123.dwg   ;
+2     WXH=700X1600  2p-f124.dwg   ;
+2     WXH=1200X2400 2p-f125.dwg   ;
+2     WXH=900X1800  2p-f126.dwg   ;
+2     DIA=1200      2p-f127.dwg   ;
+2     WXH=1600X750  2p-f128.dwg   ;
+2     WXH=1200X800  2p-f131.dwg   ;
+2     WXH=1500X800  2p-f132.dwg   ;
+2     DIA=1200      2p-f133.dwg   ;
+2     WXH=1125X1125 2p-f134.dwg   ;
+2     WXH=2100X900  2p-f135.dwg   ;
+2     DIA=1200      2p-f136.dwg   ;
+<Desk-3D>
+2     WXH=375X600   3p-f101.dwg
+2     WXH=450X900   3p-f102.dwg
+2     WXH=1800X850  3p-f103.dwg
+2     WXH=1500X1400 3p-f104.dwg
+2     WXH=900X450   3p-f105.dwg
+2     WXH=1050X450  3p-f106.dwg
+2     WXH=1500X750  3p-f107.dwg
+2     WXH=1500X750  3p-f108.dwg
+2     WXH=1800X900  3p-f109.dwg
+2     WXH=1800X900  3p-f110.dwg
+2     WXH=1200X800  3p-f111.dwg
+2     WXH=540X650   3p-f112.dwg
+2     WXH=1200X450  3p-f113.dwg
+2     WXH=2200X1200 3p-f114.dwg
+2     WXH=3000X1150 3p-f115.dwg
+2     WXH=800X1200  3p-f116.dwg
+2     WXH=1000X1300 3p-f117.dwg
+2     WXH=1320X1780 3p-f118.dwg   ;수정
+2     WXH=1400X2400 3p-f119.dwg
+{SOFA}
+<Sofa-Simple>
+2     WXH=750X900   1p-f201.dwg
+2     WXH=900X900   1p-f202.dwg
+2     WXH=1800X900  1p-f203.dwg
+2     WXH=1500X900  1p-f204.dwg
+2     WXH=1500X900  1p-f205.dwg
+2     WXH=2000X775  1p-f206.dwg
+2     WXH=2750X2130 1p-f207.dwg
+2     WXH=810X810   1p-f208.dwg   ;수정
+<Sofa-Detail>
+2     WXH=750X900   2p-f201.dwg   ;수정
+2     WXH=900X900   2p-f202.dwg   ;수정
+2     WXH=1800X900  2p-f203.dwg   ;수정
+2     WXH=1500X900  2p-f204.dwg   ;수정
+2     WXH=1500X900  2p-f205.dwg   ;수정
+2     WXH=2000X775  2p-f206.dwg   ;수정
+2     WXH=2750X2130 2p-f207.dwg   ;수정
+2     WXH=810X810   2p-f208.dwg   ;수정
+2     WXH=540X1620  2p-f209.dwg
+2     WXH=500X2400  2p-f210.dwg
+2     WXH=675X810   2p-f211.dwg
+2     WXH=540X810   2p-f212.dwg
+2     WXH=2700X2200 2p-f213.dwg
+2     WXH=1420X770  2p-f214.dwg
+2     WXH=1980X770  2p-f215.dwg
+<Sofa-3D>
+2     WXH=750X900   3p-f201.dwg
+2     WXH=900X900   3p-f202.dwg
+2     WXH=1800X900  3p-f203.dwg
+2     WXH=1500X900  3p-f204.dwg
+2     WXH=1500X900  3p-f205.dwg
+2     WXH=2000X775  3p-f206.dwg
+2     WXH=2750X2130 3p-f207.dwg
+2     WXH=810X810   3p-f208.dwg   ;수정 
+2     WXH=540X1620  3p-f209.dwg
+2     WXH=500X2400  3p-f210.dwg
+2     WXH=675X810   3p-f211.dwg
+2     WXH=540X810   3p-f212.dwg
+2     WXH=2700X2200 3p-f213.dwg
+2     WXH=1420X770  3p-f214.dwg
+2     WXH=1980X770  3p-f215.dwg
+{BED}
+<Bed-Simple>
+2     WXH=2400X1080 1p-f301.dwg
+2     WXH=2400X1170 1p-f302.dwg
+2     WXH=2250X1440 1p-f303.dwg
+2     WXH=1500X750  1p-f304.dwg
+2     WXH=2400X1620 1p-f305.dwg
+2     WXH=2400X1800 1p-f306.dwg
+2     WXH=2400X2160 1p-f307.dwg
+2     WXH=2250X990  1p-f308.dwg
+2     WXH=1900X900  1p-f309.dwg
+<Bed-Detail>
+2     WXH=2400X1080 2p-f301.dwg
+2     WXH=2400X1170 2p-f302.dwg
+2     WXH=2250X1440 2p-f303.dwg
+2     WXH=1500X750  2p-f304.dwg
+2     WXH=2400X1620 2p-f305.dwg
+2     WXH=2400X1800 2p-f306.dwg
+2     WXH=2400X2160 2p-f307.dwg
+2     WXH=2250X990  2p-f308.dwg
+2     WXH=1900X900  2p-f309.dwg
+2     WXH=900X1870  2p-f310.dwg
+2     WXH=1000X1900 2p-f311.dwg
+2     WXH=1400X1900 2p-f312.dwg
+2     WXH=1520X2030 2p-f313.dwg
+2     WXH=1980X2130 2p-f314.dwg   ;수정
+2     WXH=1980X2130 2p-f315.dwg   ;수정
+<Bed-3D>
+2     WXH=2400X1080 3p-f301.dwg
+2     WXH=2400X1170 3p-f302.dwg
+2     WXH=2250X1440 3p-f303.dwg
+2     WXH=1500X750  3p-f304.dwg
+2     WXH=2400X1620 3p-f305.dwg
+2     WXH=2400X1800 3p-f306.dwg
+2     WXH=2400X2160 3p-f307.dwg
+2     WXH=2250X990  3p-f308.dwg
+2     WXH=1900X900  3p-f309.dwg
+2     WXH=900X1870  3p-f310.dwg
+2     WXH=1000X1900 3p-f311.dwg
+2     WXH=1400X1900 3p-f312.dwg
+2     WXH=1520X2030 3p-f313.dwg   ;수정
+2     WXH=1980X2130 3p-f314.dwg   ;수정
+{CHAIR}
+<Chair-Simple>
+2     WXH=500X600   1p-f401.dwg
+2     WXH=800X775   1p-f402.dwg
+2     WXH=750X750   1p-f403.dwg
+2     WXH=600X600   1p-f404.dwg
+2     WXH=450X450   1p-f405.dwg
+2     WXH=600X600   1p-f406.dwg
+2     WXH=750X675   1p-f407.dwg
+2     WXH=750X675   1p-f408.dwg
+2     DIA=300       1p-f411.dwg
+2     WXH=550X500   1p-f412.dwg
+2     WXH=550X700   1p-f413.dwg
+2     WXH=610X610   1p-f401c.dwg   ; sss
+<Chair-Detail>
+2     WXH=500X600   2p-f401.dwg
+2     WXH=800X775   2p-f402.dwg
+2     WXH=750X750   2p-f403.dwg
+2     WXH=600X600   2p-f404.dwg
+2     WXH=450X450   2p-f405.dwg
+2     WXH=600X600   2p-f406.dwg
+2     WXH=750X675   2p-f407.dwg
+2     WXH=750X675   2p-f408.dwg
+2     WXH=700X580   2p-f409.dwg
+2     WXH=580X700   2p-f410.dwg
+2     DIA=300       2p-f411.dwg
+2     WXH=550X500   2p-f412.dwg
+2     WXH=550X555   2p-f413.dwg
+2     WXH=580X610   2p-f414.dwg
+2     DIA=500       2p-f415.dwg
+2     WXH=800X800   2p-f416.dwg
+<Chair-3D>
+2     WXH=500X600   3p-f401.dwg
+2     WXH=800X775   3p-f402.dwg
+2     WXH=750X750   3p-f403.dwg
+2     WXH=600X600   3p-f404.dwg
+2     WXH=450X450   3p-f405.dwg
+2     WXH=600X600   3p-f406.dwg
+2     WXH=750X675   3p-f407.dwg
+2     WXH=750X675   3p-f408.dwg
+2     WXH=580X700   3p-f410.dwg
+2     DIA=300       3p-f411.dwg
+2     WXH=550X500   3p-f412.dwg
+2     WXH=550X700   3p-f413.dwg
+2     WXH=580X610   3p-f414.dwg
+2     DIA=500       3p-f415.dwg
+2     WXH=800X800   3p-f416.dwg
+{OFFICE}
+<Office-Simple>
+2     WXH=375X675   2p-f501.dwg
+2     WXH=450X675   2p-f502.dwg
+2     WXH=750X450   2p-f503.dwg
+2     WXH=900X450   2p-f504.dwg
+2     WXH=1050X450  2p-f505.dwg
+2     WXH=1300X950  2p-f506.dwg
+2     WXH=900X300   2p-f507.dwg
+2     WXH=900X300   2p-f508.dwg
+2     WXH=900X300   2p-f509.dwg
+2     WXH=450X1500  2p-f510.dwg
+2     WXH=450X1500  2p-f511.dwg   ;수정
+2     WXH=450X1050  2p-f512.dwg
+2     WXH=450X1050  2p-f513.dwg
+2     WXH=800X1600  2p-f516.dwg
+2     WXH=450X1050  2p-f517.dwg
+2     WXH=375X675   2p-f901.dwg
+2     WXH=450X675   2p-f902.dwg
+2     WXH=750X450   2p-f903.dwg
+2     WXH=900X450   2p-f904.dwg
+2     WXH=1050X450  2p-f905.dwg
+2     WXH=1300X950  2p-f906.dwg
+2     WXH=900X300   2p-f907.dwg
+2     WXH=900X300   2p-f911.dwg
+2     WXH=900X300   2p-f912.dwg
+2     WXH=375X450   2p-f913.dwg
+2     WXH=375X675   2p-f518.dwg
+2     WXH=450X675   2p-f519.dwg
+2     WXH=750X450   2p-f520.dwg
+2     WXH=900X450   2p-f521.dwg
+2     WXH=375X675   2p-f522.dwg
+2     WXH=450X675   2p-o106.dwg
+2     WXH=400X400   2p-o108.dwg   ;수정
+2     WXH=400X400   2p-f525.dwg   ;수정
+2     WXH=400X450   2p-f526.dwg   ;수정
+2     WXH=450X180   2p-f527.dwg   ;수정
+2     WXH=700X320   2p-f528.dwg   ;수정
+2     WXH=390X580   2p-f529.dwg   ;수정
+2     WXH=360X470   2p-f530.dwg   ;수정
+2     WXH=450X450   2p-f701.dwg
+2     WXH=340X430   2p-f702.dwg
+2     WXH=280X500   2p-f703.dwg
+2     WXH=430X330   2p-f704.dwg
+2     WXH=280X450   2p-f705.dwg
+2     W =1200       2p-o206.dwg  
+2     W =900        2p-f707.dwg
+2     W =1200       2p-f708.dwg
+2     W =1500       2p-f709.dwg
+2     W =1200       2p-f710.dwg
+2     W =900        2p-f711.dwg
+2     WXH=280X500   2p-f712.dwg
+2     WXH=9760X3130 2p-f809.dwg
+2     WXH=3260X600  2p-f810.dwg
+2     WXH=2750X3600 2p-f811.dwg
+2     WXH=4300X800  2p-f812.dwg
+2     WXH=4200X800  2p-f813.dwg
+2     WXH=2500X2500 2p-f814.dwg
+2     DIA=1500      2p-f815.dwg
+2     WXH=10750X49002p-f816.dwg
+2     WXH=1530X2800 2p-f817.dwg
+2     WXH=1450X2650 2p-f818.dwg
+2     WXH=1200X1750 2p-f819.dwg
+2     WXH=2450X1600 2p-f820.dwg
+2     WXH=2500X1600 2p-f821.dwg
+<Office-Detail>
+<Office-3D>
+2     WXH=375X675   3p-f501.dwg
+2     WXH=450X675   3p-f502.dwg
+2     WXH=750X450   3p-f503.dwg
+2     WXH=900X450   3p-f504.dwg
+2     WXH=1050X450  3p-f505.dwg
+2     WXH=1300X950  3p-f506.dwg
+2     WXH=900X300   3p-f507.dwg
+2     WXH=900X300   3p-f508.dwg
+2     WXH=900X300   3p-f509.dwg
+2     WXH=450X1500  3p-f510.dwg
+2     WXH=450X1500  3p-f511.dwg   ;수정
+2     WXH=450X1050  3p-f512.dwg
+2     WXH=450X1050  3p-f513.dwg
+2     WXH=760X380   3p-f516.dwg   ;수정
+2     WXH=450X1050  3p-f517.dwg
+2     WXH=375X675   3p-f701.dwg
+2     WXH=450X675   3p-f702.dwg
+2     WXH=750X450   3p-f703.dwg
+2     WXH=900X450   3p-f704.dwg
+2     WXH=1050X450  3p-f705.dwg
+2     WXH=1300X950  3p-f706.dwg
+2     WXH=900X300   3p-f707.dwg
+2     WXH=900X300   3p-f708.dwg
+2     WXH=900X300   3p-f709.dwg
+2     WXH=450X1500  3p-f710.dwg
+2     WXH=450X1050  3p-f711.dwg
+2     WXH=450X1050  3p-f712.dwg
+2     WXH=375X675   3p-f901.dwg
+2     WXH=450X675   3p-f902.dwg
+2     WXH=750X450   3p-f903.dwg
+2     WXH=900X450   3p-f904.dwg
+2     WXH=1050X450  3p-f905.dwg
+2     WXH=1300X950  3p-f906.dwg
+2     WXH=900X300   3p-f907.dwg
+2     WXH=900X300   3p-f911.dwg
+2     WXH=900X300   3p-f912.dwg
+2     WXH=375X450   3p-f913.dwg
+2     WXH=450X675   3p-f518.dwg
+2     WXH=750X450   3p-f519.dwg
+2     WXH=900X450   3p-f520.dwg
+2     WXH=375X675   3p-f521.dwg
+2     WXH=450X675   3p-f522.dwg
+2     WXH=750X450   3p-f523.dwg
+2     WXH=900X450   3p-f524.dwg
+2     WXH=375X675   3p-f525.dwg
+2     WXH=450X675   3p-f526.dwg
+2     WXH=450X450   3p-f701l.dwg
+2     WXH=340X430   3p-f702l.dwg
+2     WXH=280X500   3p-f703l.dwg
+2     WXH=430X330   3p-f704l.dwg
+2     WXH=280X450   3p-f705l.dwg
+2     W = 1200      3p-f706l.dwg
+2     W = 900       3p-f707l.dwg
+2     W = 1200      3p-f708l.dwg
+2     W = 1500      3p-f709l.dwg
+2     W = 700       3p-f710l.dwg   ;수정
+2     W = 900       3p-f711l.dwg
+2     WXH=280X500   3p-f712l.dwg
+2     WXH=9760X3130 3p-f801l.dwg
+2     WXH=3260X600  3p-f802l.dwg
+2     WXH=2750X3600 3p-f803ldwg
+2     WXH=4300X800  3p-f804l.dwg
+2     WXH=4200X800  3p-f805l.dwg
+2     WXH=2500X2500 3p-f806l.dwg
+2     DIA=1500      3p-f807l.dwg
+2     WXH=10750X49003p-f808l.dwg
+2     WXH=1530X2800 3p-f809l.dwg
+2     WXH=1200X1750 3p-f810l.dwg
+2     WXH=2450X1600 3p-f812l.dwg
+2     WXH=2500X1600 3p-f813l.dwg
+{HOUSE}
+<House-Simple>
+2     WXH=300X600   1p-f601.dwg
+2     WXH=450X600   1p-f602.dwg
+2     WXH=600X600   1p-f603.dwg
+2     WXH=750X600   1p-f604.dwg
+2     WXH=900X600   1p-f605.dwg
+2     WXH=1200X600  1p-f606.dwg
+2     WXH=300X600   1p-f607.dwg
+2     WXH=600X600   1p-f608.dwg
+2     WXH=900X600   1p-f609.dwg
+2     WXH=1200X600  1p-f610.dwg
+2     WXH=600X600   1p-f611.dwg
+2     WXH=900X900   1p-f612.dwg
+2     WXH=1500X450  1p-f613.dwg
+2     WXH=1800X450  1p-f614.dwg
+2     WXH=1800X600  1p-f615.dwg
+2     WXH=900X600   1p-f616.dwg
+2     WXH=540X540   1p-f622.dwg
+2     DIA=400       1p-f624.dwg
+2     DIA=800       1p-f625.dwg
+2     DIA=1000      1p-f626.dwg
+<House-detail>
+<House-3D>
+2     WXH=300X600   3p-f601.dwg
+2     WXH=450X600   3p-f602.dwg
+2     WXH=600X600   3p-f603.dwg
+2     WXH=750X600   3P-F604.dwg
+2     WXH=900X600   3p-f605.dwg
+2     WXH=1200X600  3p-f606.dwg
+2     WXH=300X600   3p-f607.dwg
+2     WXH=600X600   3p-f608.dwg
+2     WXH=900X600   3p-f609.dwg
+2     WXH=1200X600  3p-f610.dwg
+2     WXH=600X600   3p-f611.dwg
+2     WXH=900X900   3p-f612.dwg
+2     WXH=1500X450  3p-f613.dwg
+2     WXH=1800X450  3p-f614.dwg
+2     WXH=1800X600  3p-f615.dwg
+2     WXH=900X600   3p-f616.dwg
+2     WXH=540X540   3p-f622.dwg
+2     DIA=400       3p-f624.dwg
+2     DIA=800       3p-f625.dwg
+2     DIA=1000      3p-f626.dwg
+2     WXH=600X900   3p-f631.dwg
+2     WXH=900X600   3p-f632.dwg
+2     WXH=900X600   3p-f633.dwg
+{ETC}
+<ETC-Simple>
+<ETC-detail>
+2     WXH=3000X1500 2p-f801.dwg
+2     WXH=1850X1500 2p-f802.dwg
+2     DIA=2400      2p-f803.dwg
+2     WXH=1130X1500 2p-f804.dwg
+2     WXH=700X900   2p-f805.dwg
+2     WXH=1500X1500 2p-f806.dwg
+2     WXH=1500X1500 2p-f807.dwg
+2     WXH=1050X700  2p-f808.dwg
+2     PLAY1         2p-e601l.dwg   ; sss
+2     PLAY2         2p-e602l.dwg   ; sss
+2     PLAY3         2p-e603l.dwg   ; sss
+2     PLAY4         2p-e604l.dwg   ; sss
+2     PLAY5         2p-e605l.dwg   ; sss
+2     PLAY6         2p-e606l.dwg   ; sss
+2     PLAY7         2p-e607l.dwg   ; sss
+2     PLAY8         2p-e608l.dwg   ; sss
+2     PLAY9         2p-e609l.dwg   ; sss
+2     PLAY10        2p-e610l.dwg   ; sss
+2     PLAY11        2p-e611l.dwg   ; sss
+2     PLAY12        2p-e701C.dwg   ; sss
+2     PLAY13        2p-e702l.dwg   ; sss
+2     PLAY13        2p-e702C.dwg   ; sss
+2     PLAY14        2p-e703l.dwg   ; sss
+2     PLAY15        2p-e704l.dwg   ; sss
+2     PLAY16        2p-e705l.dwg   ; sss
+2     PLAY17        2p-e706l.dwg   ; sss
+2     PLAY18        2p-e707l.dwg   ; sss
+2     PLAY19        2p-e708l.dwg   ; sss
+2     PLAY20        2p-e709l.dwg   ; sss
+2     PLAY21        2p-e710l.dwg   ; sss
+<ETC-3D>
+2     WXH=3000X1500 3p-f801.dwg
+2     WXH=1850X1500 3p-f802.dwg
+2     DIA=2400      3p-f803.dwg
+2     WXH=1130X1500 3p-f804.dwg
+2     WXH=700X900   3p-f805.dwg
+2     WXH=1500X1500 3p-f806.dwg
+2     WXH=1500X1500 3p-f807.dwg
+2     WXH=1050X700  3p-f808.dwg
+2     ETC1          3p-e901.dwg   ; sss
+2     ETC2          3p-e902.dwg   ;
+2     ETC3          3p-e903.dwg   ;
+2     ETC4          3p-e904.dwg   ;
+2     ETC5          3p-e905.dwg   ;
+2     ETC6          3p-e906.dwg   ;
+2     ETC7          3p-e907.dwg   ;
+2     ETC8          3p-e908.dwg   ;
+2     ETC9          3p-e909.dwg   ;
+2     ETC10         3p-e911.dwg   ;
+2     ETC11         3p-e912.dwg   ;
+2     ETC12         3p-e913.dwg   ;
+2     ETC13         3p-e914.dwg   ;
+2     ETC14         3p-e915.dwg   ;
+2     ETC15         3p-e920.dwg   ;
+2     ETC16         3p-e921.dwg   ;
+2     ETC18         3p-e923.dwg   ;
+2     ETC19         3p-e924.dwg   ;
+2     ETC20         3p-e925.dwg   ;
+[KITC]
+{RANGE-WASH}
+<Gas range/Washer-Simple>
+2     WXH=600X400   1p-k101.dwg
+2     WXH=600X520   1p-k102.dwg
+2     WXH=600X520   1p-k103.dwg
+2     WXH=750X650   1p-k104.dwg
+2     WXH=900X700   1p-k301.dwg
+2     WXH=775X685   1p-k302.dwg
+2     WXH=900X650   1p-k303.dwg
+2     WXH=1200X600  1p-k304.dwg
+2     WXH=600X600   1p-k306.dwg
+2     WXH=600X900   1p-k307.dwg
+2     WXH=750X750   1p-k308.dwg
+2     WXH=300X300   1p-k309.dwg
+2     WXH=350X200   1p-k310.dwg
+2     WXH=750X650   1p-k311.dwg
+2     WXH=750X650   1p-k312.dwg
+2     WXH=625X580   1p-k321.dwg
+2     WXH=800X520   1p-k322.dwg
+<Gas range/Washer-Detail>
+2     WXH=600X400   2p-k101.dwg
+2     WXH=600X520   2p-k102.dwg
+2     WXH=600X520   2p-k103.dwg
+2     WXH=600X400   2p-k105.dwg
+2     WXH=600X550   2p-k106.dwg
+2     WXH=580X400   2p-k107.dwg
+2     WXH=600X250   2p-k108.dwg
+2     WXH=600X520   2p-k109.dwg
+2     WXH=600X500   2p-k110.dwg
+2     WXH=540X600   2p-k111.dwg
+2     WXH=580X650   2p-k112.dwg
+2     WXH=730X765   2p-k113.dwg
+2     WXH=780X765   2p-k114.dwg
+2     WXH=680X865   2p-k115.dwg
+2     WXH=720X1050  2p-k116.dwg
+2     WXH=560X620   2p-k117.dwg
+2     WXH=600X600   2p-k118.dwg
+2     WXH=650X510   2p-k119.dwg
+2     WXH=750X770   2p-k120.dwg
+2     WXH=900X700   2p-k301.dwg
+2     WXH=775X685   2p-k302.dwg
+2     WXH=900X650   2p-k303.dwg
+2     WXH=1200X600  2p-k304.dwg
+2     WXH=720X610   2p-k305.dwg
+2     WXH=600X600   2p-k306.dwg
+2     WXH=600X900   2p-k307.dwg
+2     WXH=750X750   2p-k308.dwg
+2     WXH=300X300   2p-k309.dwg
+2     WXH=350X200   2p-k310.dwg
+2     WXH=750X650   2p-k311.dwg
+2     WXH=750X650   2p-k312.dwg
+2     WXH=690X890   2p-k313.dwg
+2     WXH=770X770   2p-k314.dwg
+2     WXH=770X780   2p-k315.dwg
+2     WXH=770X770   2p-k316.dwg
+2     WXH=630X640   2p-k317.dwg
+2     WXH=660X610   2p-k318.dwg
+2     WXH=240X121   2p-k319.dwg
+2     WXH=625X580   2p-k321.dwg
+2     WXH=800X520   2p-k322.dwg
+2     WXH=1500X550  2p-k101l.dwg   ; sss
+2     WXH=560X500   2p-k102C.dwg   ; sss
+2     WXH=625X580   2p-k103C.dwg   ; sss
+<Gas range/Washer-3D>
+2     WXH=600X400   3p-k101.dwg
+2     WXH=600X520   3p-k102.dwg
+2     WXH=600X520   3p-k103.dwg
+2     WXH=750X650   3p-k104.dwg
+2     WXH=600X400   3p-k105.dwg
+2     WXH=600X250   3p-k108.dwg
+2     WXH=600X520   3p-k109.dwg
+2     WXH=600X500   3p-k110.dwg
+2     WXH=540X600   3p-k111.dwg
+2     WXH=580X650   3p-k112.dwg
+2     WXH=730X765   3p-k113.dwg
+2     WXH=780X765   3p-k114.dwg
+2     WXH=680X865   3p-k115.dwg
+2     WXH=720X1050  3p-k116.dwg
+2     WXH=560X620   3p-k117.dwg
+2     WXH=600X600   3p-k118.dwg
+2     WXH=650X510   3p-k119.dwg
+2     WXH=750X770   3p-k120.dwg
+2     WXH=900X700   3p-k301.dwg
+2     WXH=775X685   3p-k302.dwg
+2     WXH=900X650   3p-k303.dwg
+2     WXH=1200X600  3p-k304.dwg
+2     WXH=720X610   3p-k305.dwg
+2     WXH=600X600   3p-k306.dwg
+2     WXH=600X900   3p-k307.dwg
+2     WXH=750X750   3p-k308.dwg
+2     WXH=300X300   3p-k309.dwg
+2     WXH=350X200   3p-k310.dwg
+2     WXH=750X650   3p-k311.dwg
+2     WXH=750X650   3p-k312.dwg
+2     WXH=690X890   3p-k313.dwg
+2     WXH=770X770   3p-k314.dwg
+2     WXH=770X780   3p-k315.dwg
+2     WXH=770X770   3p-k316.dwg
+2     WXH=630X640   3p-k317.dwg
+2     WXH=660X610   3p-k318.dwg
+2     WXH=240X121   3p-k319.dwg
+{SINK}
+<Sink unit-Simple>
+2     WXH=900X560   1p-k201.dwg
+2     WXH=1200X560  1p-k202.dwg
+2     WXH=1200X560  1p-k203.dwg
+2     WXH=600X560   1p-k204.dwg
+2     WXH=900X560   1p-k205.dwg
+2     WXH=1200X560  1p-k206.dwg
+2     WXH=560X560   1p-k207.dwg
+2     WXH=600X560   1p-k208.dwg
+2     WXH=2400X560  1p-k211.dwg
+2     WXH=2925X560  1p-k212.dwg
+2     WXH=4425X560  1p-k213.dwg
+2     WXH=3365X1340 1p-k214.dwg
+2     WXH=1940X2765 1p-k215.dwg
+2     WXH=2400X2540 1p-k216.dwg
+2     WXH=1200X550  1p-k204l.dwg   ; sss
+2     WXH=1200X550  1p-k205l.dwg   ; sss
+<Sink unit-Detail>
+2     WXH=900X560   2p-k201.dwg
+2     WXH=1200X560  2p-k202.dwg
+2     WXH=1200X560  2p-k203.dwg
+2     WXH=600X560   2p-k204.dwg
+2     WXH=900X560   2p-k205.dwg
+2     WXH=1200X560  2p-k206.dwg
+2     WXH=560X560   2p-k207.dwg
+2     WXH=600X560   2p-k208.dwg
+2     WXH=2400X560  2p-k211.dwg
+2     WXH=2925X560  2p-k212.dwg
+2     WXH=4425X560  2p-k213.dwg
+2     WXH=3365X1340 2p-k214.dwg
+2     WXH=1940X2765 2p-k215.dwg
+2     WXH=2400X2540 2p-k216.dwg
+2     WXH=400X350   2p-k401.dwg
+2     WXH=400X430   2p-k402.dwg
+2     WXH=350X600   2p-k403.dwg
+2     WXH=375X450   2p-k404.dwg
+2     WXH=360X500   2p-k405.dwg
+2     WXH=350X450   2p-k406.dwg
+2     WXH=390X450   2p-k407.dwg
+2     WXH=450X450   2p-k408.dwg
+2     WXH=1200X380  2p-k409.dwg
+2     DIA=350       2p-k410.dwg
+2     WXH=600X600   2p-k501.dwg
+2     WXH=600X820   2p-k502.dwg
+2     WXH=600X600   2p-k503.dwg
+2     WXH=380X430   2p-k504.dwg
+2     WXH=450X750   2p-k505.dwg
+2     WXH=580X820   2p-k506.dwg
+2     WXH=600X600   2p-k507.dwg
+2     WXH=550X550   2p-k508.dwg
+2     WXH=600X900   2p-k509.dwg
+2     WXH=600X900   2p-k510.dwg
+2     WXH=600X900   2p-k511.dwg
+2     WXH=600X1300  2p-k512.dwg
+2     WXH=600X1300  2p-k513.dwg
+2     WXH=600X1200  2p-k514.dwg
+2     WXH=450X500   2p-k515.dwg
+<Sink unit-3D>
+2     WXH=900X560   3p-k201.dwg
+2     WXH=1200X560  3p-k202.dwg
+2     WXH=1200X560  3p-k203.dwg
+2     WXH=600X560   3p-k204.dwg
+2     WXH=900X600   3p-k205.dwg   ;수정
+2     WXH=1200X560  3p-k206.dwg
+2     WXH=560X560   3p-k207.dwg
+2     WXH=600X560   3p-k208.dwg
+2     WXH=2400X560  3p-k211.dwg
+2     WXH=2925X560  3p-k212.dwg
+2     WXH=4425X560  3p-k213.dwg
+2     WXH=3365X1340 3p-k214.dwg
+2     WXH=1940X2765 3p-k215.dwg
+2     WXH=2400X2540 3p-k216.dwg
+2     WXH=400X350   3p-k401.dwg
+2     WXH=400X430   3p-k402.dwg
+2     WXH=350X600   3p-k403.dwg
+2     WXH=375X450   3p-k404.dwg
+2     WXH=360X500   3p-k405.dwg
+2     WXH=350X450   3p-k406.dwg
+2     WXH=390X450   3p-k407.dwg
+2     WXH=450X450   3p-k408.dwg
+2     WXH=1200X380  3p-k409.dwg
+2     WXH=DIA=350   3p-k410.dwg
+2     WXH=600X600   3p-k501.dwg
+2     WXH=600X820   3p-k502.dwg
+2     WXH=600X600   3p-k503.dwg
+2     WXH=380X430   3p-k504.dwg
+2     WXH=450X750   3p-k505.dwg
+2     WXH=580X820   3p-k506.dwg
+2     WXH=600X600   3p-k507.dwg
+2     WXH=550X550   3p-k508.dwg
+2     WXH=600X900   3p-k509.dwg
+2     WXH=600X900   3p-k510.dwg
+2     WXH=600X900   3p-k511.dwg
+2     WXH=600X1300  3p-k512.dwg
+2     WXH=600X1300  3p-k513.dwg
+2     WXH=600X1200  3p-k514.dwg
+2     WXH=450X500   3p-k515.dwg
+2     WXH=630X550   3p-k201l.dwg   ; sss
+2     WXH=870X580   3p-k202l.dwg   ; sss
+2     WXH=1130X580  3p-k203l.dwg   ; sss
+2     WXH=610X530   3p-k204l.dwg   ; sss
+2     WXH=1200X550  3p-k205l.dwg   ; sss
+2     WXH=1800X550  3p-k206l.dwg   ; sss
+2     WXH=760X460   3p-k207l.dwg   ; sss
+2     WXH=750X650   3p-k208l.dwg   ; sss
+2     WXH=580X580   3p-k209l.dwg   ; sss
+2     WXH=710X550   3p-k210l.dwg   ; sss
+2     WXH=600X450   3p-k211l.dwg   ; sss
+2     WXH=600X590   3p-k212l.dwg   ; sss
+2     WXH=600X590   3p-k213l.dwg   ; sss
+2     WXH=900X590   3p-k214l.dwg   ; sss
+2     WXH=600X600   3p-k215l.dwg   ; sss
+2     WXH=960X580   3p-k302l.dwg   ; sss
+[TOIL]
+{BASIN}
+<Basin-Simple>
+2     WXH=475X375   1p-t101.dwg
+2     WXH=475X375   1p-t102.dwg
+2     WXH=550X450   1p-t103.dwg
+2     WXH=625X500   1p-t104.dwg
+2     WXH=550X550   1p-t105.dwg
+2     WXH=900X550   1p-t106.dwg
+2     WXH=1200X570  1p-t111.dwg
+2     WXH=1200X570  1p-t112.dwg
+2     WXH=1700X700  1p-t113.dwg
+2     WXH=1620X725  1p-t114.dwg
+2     WXH=1800X795  1p-t115.dwg
+2     WXH=1400X795  1p-t116.dwg
+<Basin-Detail>
+2     WXH=475X375   2p-t101.dwg
+2     WXH=475X375   2p-t102.dwg
+2     WXH=550X450   2p-t103.dwg
+2     WXH=625X500   2p-t104.dwg
+2     WXH=550X550   2p-t105.dwg
+2     WXH=900X550   2p-t106.dwg       ;2     WXH=900X550   2p-t106.dwg
+2     WXH=560X560   2p-t107.dwg
+2     WXH=380X640   2p-t108.dwg
+2     WXH=560X765   2p-t109.dwg
+2     WXH=490X490   2p-t110.dwg
+2     WXH=1200X570  2p-t111.dwg
+2     WXH=1200X570  2p-t112.dwg
+2     WXH=1700X700  2p-t113.dwg
+2     WXH=1620X725  2p-t114.dwg
+2     WXH=1800X795  2p-t115.dwg
+2     WXH=1400X795  2p-t116.dwg
+2     WXH=460X510   2p-t117.dwg
+2     WXH=390X460   2p-t118.dwg
+2     WXH=460X500   2p-t119.dwg   ;
+2     WXH=485X490   2p-t120.dwg   ;
+2     WXH=912X690   2p-t121.dwg   ;
+2     WXH=1996X196  2p-t122.dwg   ;
+2     WXH=1523X686  2p-t123.dwg   ;
+1     508X660X485   2p-t101l.dwg   ; sss
+1     560X460X630   2p-t102l.dwg   ; sss
+1     475X365X222   2p-t121l.dwg   ; sss
+1     500X400X227   2p-t122l.dwg   ; sss
+1     560X460X212   2p-t123l.dwg   ; sss
+1     590X480X210   2p-t124l.dwg   ; sss
+1     WXH=1200X525  2p-t125l.dwg   ; sss
+1     WXH=1300X890  2p-t126l.dwg   ; sss
+1     WXH=390X150   2e-t101.dwg
+1     WXH=390X110   2e-t102.dwg
+1     WXH=400X150   2e-t103.dwg
+1     WXH=400X200   2e-t104.dwg
+1     WXH=1700X170  2e-t105.dwg
+1     WXH=540X170)  2e-t106.dwg
+1     WXH=1620X170  2e-t107.dwg
+1     WXH=670X375   2e-t108.dwg
+1     WXH=560X630   2e-t109.dwg
+1     WXH=460X630   2e-t110.dwg
+1     WXH=390X150   2e-t111.dwg   ;
+1     WXH=407X472   2e-t112.dwg   ;
+1     WXH=912X1115  2e-t113.dwg   ;
+1     WXH=1520X970  2e-t114.dwg   ;
+1     WXH=1990X940  2e-t115.dwg   ;
+1     WXH=682X1115  2e-t116.dwg   ;
+1     508X660X485   2e-t101l.dwg   ; sss
+1     560X460X630   2e-t102l.dwg   ; sss
+1     1000X570X915  2e-t103l.dwg   ; sss
+1     1000X570X915  2e-t104l.dwg   ; sss
+1     810X485X915   2e-t110l.dwg   ; sss
+1     980X480X460   2e-t111l.dwg   ; sss
+1     475X365X222   2e-t121l.dwg   ; sss
+1     540X460X190   2e-t122l.dwg   ; sss
+1     560X460X200   2e-t123l.dwg   ; sss
+1     800X500X225   2e-t124l.dwg   ; sss
+1     1200X540X120  2e-t125l.dwg   ; sss
+1     530X430X185   2e-t126l.dwg   ; sss
+1     560X460X212   2e-t127l.dwg   ; sss
+1     653X540X210   2e-t128l.dwg   ; sss
+1     1200X540X120  2e-t129l.dwg   ; sss
+<Basin-Elev/3D>
+2     WXH=475X375   3p-t101.dwg
+2     WXH=475X375   3p-t102.dwg
+2     WXH=550X450   3p-t103.dwg
+2     WXH=625X500   3p-t104.dwg
+2     WXH=550X550   3p-t105.dwg
+2     WXH=900X550   3p-t106.dwg
+2     WXH=560X560   3p-t107.dwg
+2     WXH=380X640   3p-t108.dwg
+2     WXH=560X765   3p-t109.dwg
+2     WXH=490X490   3p-t110.dwg
+2     WXH=460X510   3p-t117.dwg
+2     WXH=390X460   3p-t118.dwg
+{URINAL}
+<Urinal-Simple>
+2     WXH=370X625   1p-t201.dwg
+2     WXH=500X675   1p-t202.dwg
+2     WXH=520X750   1p-t203.dwg
+2     WXH=520X775   1p-t204.dwg
+2     WXH=450X320   1p-t205.dwg
+2     WXH=460X360   1p-t206.dwg
+2     WXH=360X650   1p-t211.dwg
+2     WXH=360X600   1p-t212.dwg
+2     WXH=550X235   1p-t213.dwg
+2     WXH=540X280   1p-t214.dwg
+2     WXH=1520X450  1p-t215.dwg
+2     WXH=950X1500  1p-t216.dwg
+2     WXH=1000X1500 1p-t217.dwg
+<Urinal-Detail>
+2     WXH=370X625   2p-t201.dwg
+2     WXH=500X675   2p-t202.dwg
+2     WXH=520X750   2p-t203.dwg
+2     WXH=520X775   2p-t204.dwg
+2     WXH=450X320   2p-t205.dwg
+2     WXH=460X360   2p-t206.dwg
+2     WXH=550X700   2p-t207.dwg
+2     WXH=530X700   2p-t208.dwg
+2     WXH=570X700   2p-t209.dwg
+2     WXH=570X700   2p-t210.dwg
+2     WXH=360X650   2p-t211.dwg
+2     WXH=360X600   2p-t212.dwg
+2     WXH=550X235   2p-t213.dwg
+2     WXH=540X280   2p-t214.dwg
+2     WXH=1520X450  2p-t215.dwg
+2     WXH=950X1500  2p-t216.dwg
+2     WXH=1000X1500 2p-t217.dwg
+2     WXH=650X510   2p-t221.dwg
+2     WXH=650X410   2p-t222.dwg
+2     WXH=650X440   2p-t223.dwg
+2     WXH=450X300   2p-t224.dwg
+2     WXH=450X400   2p-t225.dwg
+2     WXH=400X1200  2p-t226.dwg
+2     WXH=450X450   2p-t227.dwg
+1     WXH=440X620   2p-t228.dwg   ;  ------ size없음. sss
+1     WXH=225X450   2p-t229.dwg   ;
+1     WXH=500X800   2p-t230.dwg   ;
+1     WXH=870X900   2p-t231.dwg   ;
+1     WXH=455X1500  2p-t232.dwg   ;
+1     WXH=460X540   2e-t201.dwg
+1     WXH=255X605   2e-t202.dwg
+1     WXH=380X920   2e-t203.dwg
+1     WXH=215X920   2e-t204.dwg
+1     WXH=360X370   2e-t205.dwg
+1     WXH=600X370   2e-t206.dwg
+1     WXH=350X390   2e-t207.dwg
+1     WXH=650X390   2e-t208.dwg
+1     WXH=650X380   2e-t209.dwg
+1     WXH=665X380   2e-t210.dwg
+1     WXH=490X800   2e-t211.dwg   ; ------ size없고  sss
+1     WXH=320X1100  2e-t212.dwg   ; 
+1     WXH=700X900   2e-t213.dwg   ; 
+1     WXH=700X900   2e-t214.dwg   ; 
+1     WXH=1120X1195 2e-t215.dwg   ; 
+1     WXH=230X1250  2e-t216.dwg   ; 
+1     WXH=350X1100  2e-t217.dwg   ; 
+<Urinal-Elevation/3D >
+2     WXH=370X625   3p-t201.dwg
+2     WXH=500X675   3p-t202.dwg
+2     WXH=520X750   3p-t203.dwg
+2     WXH=520X775   3p-t204.dwg
+2     WXH=450X320   3p-t205.dwg
+2     WXH=460X360   3p-t206.dwg
+2     WXH=550X700   3p-t207.dwg
+2     WXH=530X700   3p-t208.dwg
+2     WXH=570X700   3p-t209.dwg
+2     WXH=570X700   3p-t210.dwg
+2     WXH=650X510   3p-t221.dwg
+2     WXH=650X410   3p-t222.dwg
+2     WXH=650X440   3p-t223.dwg
+2     WXH=450X300   3p-t224.dwg
+2     WXH=450X400   3p-t225.dwg
+2     WXH=400X1200  3p-t226.dwg
+2     WXH=450X450   3p-t227.dwg
+2     WXH=330X620   3p-t228.dwg
+2     WXH=450X225   3p-t229.dwg
+{BATH}
+<Bath tub-Simple>
+2     WXH=1425X650  1p-t301.dwg
+2     WXH=1200X750  1p-t302.dwg
+2     WXH=1500X750  1p-t303.dwg
+2     WXH=1500X800  1p-t304.dwg
+2     WXH=1500X800  1p-t305.dwg
+2     WXH=2100X1475 1p-t306.dwg
+<Bath tub-Detail>
+2     WXH=1425X650  2p-t301.dwg
+2     WXH=1200X750  2p-t302.dwg
+2     WXH=1500X750  2p-t303.dwg
+2     WXH=1500X800  2p-t304.dwg
+2     WXH=1650X800  2p-t305.dwg
+2     WXH=2100X1475 2p-t306.dwg
+2     WXH=800X1500  2p-t307.dwg
+2     WXH=800X1500  2p-t308.dwg
+2     WXH=850X1700  2p-t309.dwg
+2     WXH=1100X1200 2p-t310.dwg
+2     WXH=900X900   2p-t311.dwg
+2     WXH=900X900   2p-t312.dwg
+2     WXH=900X900   2p-t313.dwg
+2     WXH=900X900   2p-t314.dwg
+2     WXH=1400X700  2p-t315.dwg   ; -- size없음 sss
+2     WXH=1700X700  2p-t316.dwg   ;
+2     WXH=1500X700  2p-t317.dwg   ;
+2     WXH=1500X700  2p-t318.dwg   ;
+2     WXH=1200X530  2e-t301l.dwg   ; sss
+2     WXH=1300X520  2e-t302l.dwg   ; sss
+2     WXH=760X530   2e-t312l.dwg   ; sss
+2     WXH=730X490   2e-t313l.dwg   ; sss
+<Bath tub-3D>
+2     WXH=1425X650  3p-t301.dwg
+2     WXH=1200X750  3p-t302.dwg
+2     WXH=1500X750  3p-t303.dwg
+2     WXH=1500X800  3p-t304.dwg
+2     WXH=1650X800  3p-t305.dwg
+2     WXH=2100X1475 3p-t306.dwg
+2     WXH=800X1500  3p-t307.dwg
+2     WXH=800X1500  3p-t308.dwg
+2     WXH=850X1700  3p-t309.dwg
+2     WXH=1100X1200 3p-t310.dwg
+2     WXH=900X900   3p-t311.dwg
+2     WXH=900X900   3p-t312.dwg
+2     WXH=900X900   3p-t313.dwg
+2     WXH=900X900   3p-t314.dwg
+{TOIL}
+<Toil-Simple>
+<Toil-Detail>
+2     WXH=1500X90   2p-t401.dwg
+2     WXH=1650X200  2p-t402.dwg
+2     WXH=600X100   2p-t403.dwg
+2     WXH=775X475   2p-t404.dwg
+2     WXH=775X475   2p-t405.dwg
+2     WXH=775X475   2p-t406.dwg
+2     WXH=775X475   2p-t407.dwg
+2     WXH=775X475   2p-t408.dwg
+2     WXH=775X475   2p-t409.dwg
+2     WXH=775X475   2p-t410.dwg
+2     WXH=775X475   2p-t411.dwg
+2     WXH=775X475   2p-t412.dwg
+1     WXH=500X470   2s-t401.dwg
+1     WXH=1500X470  2s-t402.dwg
+1     WXH=775X475   2s-t403.dwg
+<Bath-3D>
+2     WXH=1500X90   3p-t401.dwg
+2     WXH=1650X200  3p-t402.dwg
+2     WXH=600X100   3p-t403.dwg
+2     WXH=775X475   3p-t404.dwg
+2     WXH=775X475   3p-t405.dwg
+2     WXH=775X475   3p-t406.dwg
+2     WXH=775X475   3p-t407.dwg
+2     WXH=775X475   3p-t408.dwg
+2     WXH=775X475   3p-t409.dwg
+2     WXH=775X475   3p-t410.dwg
+2     WXH=775X475   3p-t411.dwg
+2     WXH=775X475   3p-t412.dwg
+[CORE]
+{ELEVATOR}
+<Elevator-Simple>
+2     1400X1030< 8> 1p-c101.dwg
+2     1400X1350<11> 1p-c102.dwg
+2     1600X1350<13> 1p-c103.dwg
+2     1600X1500<15> 1p-c104.dwg
+2     1800X1500<17> 1p-c105.dwg
+2     1800X1700<20> 1p-c106.dwg
+2     2000X1750<24> 1p-c107.dwg
+2     1400X1030< 8> 1p-c111.dwg
+2     1400X1350<11> 1p-c112.dwg
+2     1600X1350<13> 1p-c113.dwg
+2     1600X1500<15> 1p-c114.dwg
+2     1800X1500<17> 1p-c115.dwg
+2     1800X1700<20> 1p-c116.dwg
+2     2000X1750<24> 1p-c117.dwg
+2     1400X1030< 8> 1p-c201.dwg
+2     1400X1350<11> 1p-c202.dwg
+2     1600X1350<13> 1p-c203.dwg
+2     1600X1500<15> 1p-c204.dwg
+2     1800X1500<17> 1p-c205.dwg
+2     1400X1030< 8> 1p-c211.dwg
+2     1400X1350<11> 1p-c212.dwg
+2     1600X1350<13> 1p-c213.dwg
+2     1600X1500<15> 1p-c214.dwg
+2     1800X1500<17> 1p-c215.dwg
+<Elevator-Detail>
+2     1400X1030< 8> 2p-c101.dwg
+2     1400X1350<11> 2p-c102.dwg
+2     1600X1350<13> 2p-c103.dwg
+2     1600X1500<15> 2p-c104.dwg
+2     1800X1500<17> 2p-c105.dwg
+2     1800X1700<20> 2p-c106.dwg
+2     2000X1750<24> 2p-c107.dwg
+2     1400X1030< 8> 2p-c111.dwg
+2     1400X1350<11> 2p-c112.dwg
+2     1600X1350<13> 2p-c113.dwg
+2     1600X1500<15> 2p-c114.dwg
+2     1800X1500<17> 2p-c115.dwg
+2     1800X1700<20> 2p-c116.dwg
+2     2000X1750<24> 2p-c117.dwg
+2     1400X1030< 8> 2p-c201.dwg
+2     1400X1350<11> 2p-c202.dwg
+2     1600X1350<13> 2p-c203.dwg
+2     1600X1500<15> 2p-c204.dwg
+2     1800X1500<17> 2p-c205.dwg
+2     1400X1030< 8> 2p-c211.dwg
+2     1400X1350<11> 2p-c212.dwg
+2     1600X1350<13> 2p-c213.dwg
+2     1600X1500<15> 2p-c214.dwg
+2     1800X1500<17> 2p-c215.dwg
+2     Escalator_1   2p-c301c.dwg   ; sss
+2     Escalator_2   2p-c302c.dwg   ; sss
+<Elevator-3D>
+2     1400X1030<8>  3d-c101.dwg   ;SLIDE 추가해야함.. ---sss
+2     1400X1350<11> 3d-c102.dwg   ;SLIDE 추가해야함.
+2     1600X1350<13> 3d-c103.dwg   ;SLIDE 추가해야함.
+2     1600X1500<15> 3d-c104.dwg   ;SLIDE 추가해야함.
+2     1800X1500<17> 3d-c105.dwg   ;SLIDE 추가해야함.
+2     1800X1700<20> 3d-c106.dwg   ;SLIDE 추가해야함.
+2     2000X1750<24> 3d-c107.dwg   ;SLIDE 추가해야함.
+2     1400X1030<8>  3d-c111.dwg   ;SLIDE 추가해야함.
+2     1400X1350<11> 3d-c112.dwg   ;SLIDE 추가해야함.
+2     1600X1350<13> 3d-c113.dwg   ;SLIDE 추가해야함.
+2     1600X1500<15> 3d-c114.dwg   ;SLIDE 추가해야함.
+2     1800X1500<17> 3d-c115.dwg   ;SLIDE 추가해야함.
+2     1800X1700<20> 3d-c116.dwg   ;SLIDE 추가해야함.
+2     2000X1750<24> 3d-c117.dwg   ;SLIDE 추가해야함.
+2     1400X1030<8>  3d-c201.dwg   ;SLIDE 추가해야함
+2     1400X1350<11> 3d-c202.dwg   ;SLIDE 추가해야함.
+2     1600X1350<13> 3d-c203.dwg   ;SLIDE 추가해야함.
+2     1600X1500<15> 3d-c204.dwg   ;SLIDE 추가해야함.
+2     1800X1500<17> 3d-c205.dwg   ;SLIDE 추가해야함.
+2     1400X1030<8>  3d-c211.dwg   ;SLIDE 추가해야함.
+2     1400X1350<11> 3d-c212.dwg   ;SLIDE 추가해야함.
+2     1600X1350<13> 3d-c213.dwg   ;SLIDE 추가해야함.
+2     1600X1500<15> 3d-c214.dwg   ;SLIDE 추가해야함.
+2     1800X1500<17> 3d-c215.dwg   ;SLIDE 추가해야함.
+[SYMB]
+{SYMBOL}
+<Symbol-Simple>
+<Symbol-Detail>
+4     WXH=750X900   2p-s101.dwg
+4     WXH=750X900   2p-s102.dwg
+4     WXH=750X900   2p-s103.dwg
+4     WXH=750X900   2p-s104.dwg
+4     WXH=750X900   2p-s105.dwg
+4     WXH=750X900   2p-s106.dwg
+4     WXH=750X900   2p-s107.dwg
+4     WXH=750X900   2p-s108.dwg
+4     WXH=750X900   2p-s109.dwg
+4     WXH=750X900   2p-s110.dwg
+4     WXH=750X900   2p-s111.dwg
+4     WXH=750X900   2p-s112.dwg
+4     WXH=750X900   2p-s113.dwg
+4     WXH=750X900   2p-s114.dwg
+4     WXH=750X900   2p-s115.dwg
+4     WXH=750X900   2p-s116.dwg
+4     WXH=750X900   2p-s117.dwg
+4     WXH=750X900   2p-s118.dwg
+4     WXH=750X900   2p-s119.dwg
+4     WXH=750X900   2p-s120.dwg
+<Symbol-3D>
+[CAR]
+{CAR}
+<Car-Simple>
+2     WXH=4000X1700 1p-e101.dwg
+2     WXH=4700X1700 1p-e102.dwg
+2     WXH=5200X1800 1p-e103.dwg
+2     WXH=4800X1800 1p-e104.dwg
+2     WXH=5800X2100 1p-e201.dwg
+2     WXH=9500X2500 1p-e202.dwg
+2     WXH=17000X25001p-e203.dwg
+2     WXH=17000X25001p-e204.dwg
+2     WXH=20000X25001p-e205.dwg
+2     WXH=10000X21001p-e206.dwg
+<Car-Detail>
+2     WXH=4000X1700 2p-e101.dwg
+2     WXH=4700X1700 2p-e102.dwg
+2     WXH=5200X1800 2p-e103.dwg
+2     WXH=4800X1800 2p-e104.dwg
+2     WXH=4200X1800 2p-e105.dwg    ;
+2     WXH=4040X1680 2p-e106.dwg    ;
+2     WXH=5000X1740 2p-e107.dwg    ;
+2     WXH=5300X2280 2p-e108.dwg    ;
+2     WXH=4960X1720 2p-e109.dwg    ;
+2     WXH=3950X1650 2p-e110.dwg    ;
+2     WXH=5800X2100 2p-e201.dwg
+2     WXH=9500X2500 2p-e202.dwg
+2     WXH=17000X25002p-e203.dwg
+2     WXH=17000X25002p-e204.dwg
+2     WXH=20000X25002p-e205.dwg
+2     WXH=10000X21002p-e206.dwg
+2     WXH=6800X2300 2p-e207.dwg   ;
+2     WXH=4500X1700 2p-e208.dwg   ;
+1     WXH=1550X1300 2e-e101.dwg
+1     WXH=1550X1300 2e-e102.dwg
+1     WXH=1700X1450 2e-e103.dwg
+1     WXH=1750X1450 2e-e104.dwg
+1     WXH=1700X1400 2e-e105.dwg
+1     WXH=6850X1800 2e-e106.dwg
+1     WXH=4700X1500 2e-e107.dwg
+1     WXH=4340X1400 2e-e108.dwg   ;
+1     WXH=4700X1900 2e-e207.dwg   ;
+<Car-3D/ELEV>
+2     WXH=4000X1700 3p-e101.dwg
+2     WXH=4700X1700 3p-e102.dwg
+2     WXH=5200X1800 3p-e103.dwg
+2     WXH=4800X1800 3p-e104.dwg
+2     WXH=5800X2100 3p-e201.dwg
+2     WXH=9500X2500 3p-e202.dwg
+2     WXH=17000X25003p-e203.dwg
+2     WXH=17000X25003p-e204.dwg
+2     WXH=20000X25003p-e205.dwg
+2     WXH=10000X21003p-e206.dwg
+2     WXH=1404X439  3p-e701.dwg
+2     WXH=2620X1120 3p-e702.dwg
+2     WXH=5802X2127 3p-e703.dwg
+2     WXH=8097X1975 3p-e704.dwg
+2     WXH=3709X1699 3p-e706.dwg
+[TREE]
+{TREE}
+<Tree-Simple>
+3     D=1100        1p-e301.dwg
+3     D=1200        1p-e302.dwg
+3     D=1300        1p-e303.dwg
+3     D=1150        1p-e304.dwg
+3     D=1150        1p-e305.dwg
+3     D=1200        1p-e306.dwg
+3     D=1100        1p-e307.dwg
+3     D=1150        1p-e308.dwg
+3     D=1200        1p-e309.dwg
+3     D=1250        1p-e310.dwg
+3     D=1250        1p-e311.dwg
+3     D=1050        1p-e312.dwg
+3     D=1050        1p-e313.dwg
+3     D=1400        1p-e314.dwg
+3     D=1150        1p-e315.dwg
+3     D=1250        1p-e316.dwg
+3     D=1000        1p-e317.dwg
+3     D=1100        1p-e318.dwg
+3     D=1150        1p-e319.dwg
+3     D=1200        1p-e320.dwg
+<Tree-Detail>
+3     D=1100        2p-e301.dwg
+3     D=1200        2p-e302.dwg
+3     D=1300        2p-e303.dwg
+3     D=1150        2p-e304.dwg
+3     D=1150        2p-e305.dwg
+3     D=1200        2p-e306.dwg
+3     D=1100        2p-e307.dwg
+3     D=1150        2p-e308.dwg
+3     D=1200        2p-e309.dwg
+3     D=1250        2p-e310.dwg
+3     D=1250        2p-e311.dwg
+3     D=1050        2p-e312.dwg
+3     D=1050        2p-e313.dwg
+3     D=1400        2p-e314.dwg
+3     D=1150        2p-e315.dwg
+3     D=1200        2p-e316.dwg   ;수정
+3     D=1000        2p-e317.dwg
+3     D=1100        2p-e318.dwg
+3     D=1150        2p-e319.dwg
+3     D=1200        2p-e320.dwg
+3     D=1300        2p-e321.dwg
+3     D=1200        2p-e322.dwg
+3     D=1200        2p-e323.dwg
+3     D=1200        2p-e324.dwg
+3     D=1200        2p-e325.dwg
+3     D=1200        2p-e326.dwg
+3     D=1250        2p-e327.dwg
+3     D=1200        2p-e328.dwg
+3     D=1300        2p-e329.dwg
+3     D=1150        2p-e330.dwg
+3     WXH=1400X1000 2e-e301.dwg
+3     WXH=1200X620  2e-e302.dwg
+3     WXH=1200X1500 2e-e303.dwg
+3     WXH=1200X1400 2e-e304.dwg
+3     WXH=1150X950  2e-e305.dwg
+3     WXH=1500X450  2e-e306.dwg
+3     WXH=2200X2500 2e-e307.dwg
+3     WXH=2500X3000 2e-e308.dwg
+3     WXH=2200X2300 2e-e309.dwg
+3     WXH=1800X2400 2e-e310.dwg
+3     WXH=6500X2850 2e-e311.dwg
+3     WXH=1800X1000 2e-e312.dwg
+3     WXH=4500X1500 2e-e313.dwg
+3     WXH=2700X3800 2e-e314.dwg
+3     WXH=2400X3000 2e-e315.dwg
+3     WXH=3200X3500 2e-e316.dwg
+3     WXH=1450X3500 2e-e317.dwg
+3     WXH=2550X1750 2e-e318.dwg
+3     WXH=3000X3000 2e-e319.dwg
+<Tree-3D/ELEV>
+3     D=1100        3p-e301.dwg
+3     D=1200        3p-e302.dwg
+3     D=1300        3p-e303.dwg
+3     D=1150        3p-e304.dwg
+3     D=1150        3p-e305.dwg
+3     D=1200        3p-e306.dwg
+3     D=1100        3p-e307.dwg
+3     D=1200        3p-e309.dwg
+3     D=1250        3p-e310.dwg
+3     D=1250        3p-e311.dwg
+3     D=1050        3p-e312.dwg
+3     D=1050        3p-e313.dwg
+3     D=1400        3p-e314.dwg
+3     D=1150        3p-e315.dwg
+3     D=1250        3p-e316.dwg
+3     D=1100        3p-e318.dwg
+3     D=1150        3p-e319.dwg
+3     D=1200        3p-e320.dwg
+[MAN]
+{MAN}
+<Man-Simple>
+1     H=1680        1e-e401.dwg
+1     H=1470        1e-e402.dwg
+1     H=1580        1e-e403.dwg
+1     H=1500        1e-e404.dwg
+1     H=1600        1e-e405.dwg
+1     H=1720        1e-e406.dwg
+1     H=1300        1e-e407.dwg
+<Man-Detail>
+1     H=1750        2e-e401.dwg
+1     H=1700        2e-e402.dwg
+1     H=1750        2e-e403.dwg
+1     H=1730        2e-e404.dwg
+1     H=1730        2e-e405.dwg   ;
+1     H=1680        2e-e406.dwg   ;
+<Man-3D>
+1     H=1811        3p-e405.dwg
+1     H=1801        3p-e407.dwg
+1     H=1798        3p-e409.dwg
+1     H=1778        3p-e410.dwg
+1     H=1720        3p-e411.dwg
+1     H=1818        3p-e413.dwg
+1     H=1829        3p-e415.dwg
+1     H=1664        3p-e417.dwg
+1     H=1571        3p-e418.dwg
+1     H=1445        3p-e419.dwg
+{LANDSCAPE}
+<Landscape-Simple>
+2     WXH=1200X200  1p-e501.dwg
+2     WXH=980X300   1p-e502.dwg
+2     WXH=1860X300  1p-e503.dwg
+2     WXH=1860X980  1p-e504.dwg
+2     WXH=1860X1860 1p-e505.dwg
+<Landscape-Detail>
+2     WXH=9400X360  2p-e506.dwg
+2     WXH=820X820   2p-e507.dwg
+2     WXH=1320X1320 2p-e508.dwg
+2     WXH=1100X260  2p-e509.dwg
+2     WXH=2400X160  2p-e510.dwg
+2     WXH=1320X1320 2p-e511.dwg
+2     WXH=1630X1630 2p-e512.dwg
+2     WXH=1790X1850 2p-e513.dwg
+2     WXH=1960X1750 2p-e514.dwg
+2     WXH=1380X1380 2p-e515.dwg
+2     WXH=150X150   2p-e516.dwg   ; SLIDE 추가해야 함. SIZE  --- sss
+2     WXH=133X133   2p-e517.dwg   ; SLIDE 추가해야 함.
+2     WXH=170X170   2p-e518.dwg   ; SLIDE 추가해야 함.
+2     WXH=160X152   2p-e519.dwg   ; SLIDE 추가해야 함.
+2     WXH=190X190   2p-e520.dwg   ; SLIDE 추가해야 함.
+2     WXH=250X250   2p-e521.dwg   ; SLIDE 추가해야 함.
+2     WXH=198X198   2p-e522.dwg   ; SLIDE 추가해야 함.
+2     WXH=320X320   2p-e523.dwg   ; SLIDE 추가해야 함.
+2     WXH=210X210   2p-e524.dwg   ; SLIDE 추가해야 함.
+<Landscape-3D>
+2     WXH=1200X200  3p-e501.dwg
+2     WXH=980X300   3p-e502.dwg
+2     WXH=1860X300  3p-e503.dwg
+2     WXH=1860X980  3p-e504.dwg
+2     WXH=1860X1860 3p-e505.dwg
+2     WXH=9400X360  3p-e506.dwg
+2     WXH=820X820   3p-e507.dwg
+2     WXH=1320X1320 3p-e508.dwg
+2     WXH=1100X260  3p-e509.dwg
+2     WXH=2400X160  3p-e510.dwg
+2     WXH=1320X1320 3p-e511.dwg
+2     WXH=1630X1630 3p-e512.dwg
+2     WXH=1790X1850 3p-e513.dwg
+2     WXH=1380X1380 3p-e515.dwg
+{END}

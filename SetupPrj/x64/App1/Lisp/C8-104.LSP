@@ -1,0 +1,313 @@
+(defun c:bsb (/ cl)
+   (cadpl)
+   (lisp_init)
+   (c:LDOT1)	 ; 
+   (setq k_gr_qua 100)
+   (setq qgl1 10 k_gr_bge 10 k_gr_dgl 10 k_gr_dpl 10)
+   (setq k_gr1_qua (/ k_gr_qua qgl1))
+   (setq qu (fix (- k_gr1_qua 1)))
+   (setq qgl (fix (- qgl1 1)))
+   (setq qqg 0)
+   (setq guw (+ (* k_gr_bge 2) (* qgl k_gr_dgl)))
+   (setq guh (+ (* k_gr_bge 2) (* qu k_gr_dpl)))
+   (setq dsc (getvar "dimscale"))
+   (setq clr (* 0.15 dsc))
+   (setvar "dimscale" clr)
+   (graphscr)
+   (setvar "osmode" 32)
+   (initget 1)
+   (setq csp (getpoint "\nÀ§Ä¡: "))
+   (bsb_1)
+   (bsb_2)
+  (setvar "blipmode" 0)
+   (setlayer "C31")
+  (command "pline" cp1 cf1 cw1 "a"  cw11 "l" cw33 "a" cw3 "l" cf3 cp3
+                    cp4 cf4 cw4 "a" cw44 "l" cw22 "a" cw2 "l" cf2 cp2 cp1 ""
+            "layer" "s" #d ""
+            "line" cf1 cf3 ""
+            "pline" cf2 uxur "a" up1 "l" up2 up3 up4 uxp4 ""
+            "pline" cf4 uxp5 "a" uxp4 ""
+            "line" gf1 gf2 ""
+            "line" gf4 gf3 ""
+            "pline" tp1 tl1 tp2 ""
+;           "extend" "l" "" gf2 gf4 ""
+            "line" gp2 gp1 up1 ""
+            "line" up4 gp3 gp4 "")
+   (setlayer "C32")
+   (command "insert" (strcat cadp_path "\\libr\\symb\\bolt") bp2 "1" "" "")
+        (command "array" "l" "" "r" k_gr1_qua (fix qgl1) k_gr_dgl  (if (/= qgl1 1) (- k_gr_dgl))
+            "arc" "c" cw02 ort2 "a" "90"
+            "arc" "c" cw01 ort1 "a" "-90"
+            "arc" "c" cw04 ort4 "a" "-90"
+            "arc" "c" cw03 ort3 "a" "90"
+            "layer" "s" #c ""
+            "line" jsp jep ""
+            "layer" "s" #h ""
+            "line" up1 uxp4 ""
+   )
+   (if (= k_gr_yn "1") (c:dimins1))
+   (setq ch1 k_gr_ch cw111 k_gr_cw cwt1 k_gr_cwt cft1 k_gr_cft gh1 k_gr_gh gft1 k_gr_gft gl1 k_gr_gl qgl11 qgl1
+      dgl1 k_gr_dgl dpl1 k_gr_dpl bge1 k_gr_bge quat k_gr1_qua)
+   (setlayer "C32")
+   (cond ((= llld "EJDOT") (C:ldot1))
+         ((= llld "GHK")   (C:ldot2))
+         ((= llld "GHK1")  (C:ldot3))
+         ((= llld ".")     (C:ldot4))
+         (t (C:ldot5))
+   )
+   (setvar "dimscale" dsc)
+   (setvar "blipmode" 1)
+   (lisp_reco)
+   (princ)
+)
+(defun bsb_1 ()
+   (if (or (= k_gr_ch nil)(= k_gr_ch 0)) (progn (print "Data is zero or empty.")(null)))
+   (if (or (= k_gr_cwt nil)(= k_gr_cwt 0)) (progn (print "Data is zero or empty.")(null)))
+   (if (or (= k_gr_cft nil)(= k_gr_cft 0)) (progn (print "Data is zero or empty.")(null)))
+   (if (or (= k_gr_cw nil)(= k_gr_cw 0)) (progn (print "Data is zero or empty.")(null)))
+   (if (or (= k_gr_gl nil)(= k_gr_gl 0)) (progn (print "Data is zero or empty.")(null)))
+   (if (or (= k_gr_gh nil)(= k_gr_gh 0)) (progn (print "Data is zero or empty.")(null)))
+   (setq cep (polar csp (dtr 270) k_gr_ch))
+   (setq ccp (polar cep (dtr 90) (/ k_gr_ch 2.0)))
+   (setq jsp (polar csp (dtr 90) (* 10 dsc)))
+   (setq jep (polar cep (dtr 270) (* 10 dsc)))
+   (setq cp1 (polar csp  (dtr 180) (/ k_gr_cw 2.0)))
+   (setq cp2 (polar csp  (dtr 0) (/ k_gr_cw 2.0)))
+   (setq cp3 (polar cep  (dtr 180) (/ k_gr_cw 2.0)))
+   (setq cp4 (polar cep  (dtr 0) (/ k_gr_cw 2.0)))
+   (setq cf1 (polar cp1  (dtr -90) k_gr_cft))
+   (setq cf2 (polar cp2  (dtr -90) k_gr_cft))
+   (setq cf3 (polar cp3  (dtr 90) k_gr_cft))
+   (setq cf4 (polar cp4  (dtr 90) k_gr_cft))
+   (setq cw1 (polar cf1  (dtr 0) (- (/ k_gr_cw 2.0) (+ (/ k_gr_cwt 2.0) k_gr_cft))))
+   (setq cw11 (polar cw1 (dtr -45) (* (sqrt 2.0) k_gr_cft)))
+   (setq cw2 (polar cf2  (dtr 180) (- (/ k_gr_cw 2.0) (+ (/ k_gr_cwt 2.0) k_gr_cft))))
+   (setq cw22 (polar cw2 (dtr 225) (* (sqrt 2.0) k_gr_cft)))
+   (setq cw3 (polar cf3  (dtr 0) (- (/ k_gr_cw 2.0) (+ (/ k_gr_cwt 2.0) k_gr_cft))))
+   (setq cw33 (polar cw3 (dtr 45) (* (sqrt 2.0) k_gr_cft)))
+   (setq cw4 (polar cf4  (dtr 180) (- (/ k_gr_cw 2.0) (+ (/ k_gr_cwt 2.0) k_gr_cft))))
+   (setq cw44 (polar cw4 (dtr 135) (* (sqrt 2.0) k_gr_cft)))
+
+   (setq cw01 (polar cf1 (dtr 0) (- (/ k_gr_cw 2.0) (/ k_gr_cwt 2.0))))
+   (setq cw02 (polar cf2 (dtr 180) (- (/ k_gr_cw 2.0) (/ k_gr_cwt 2.0))))
+   (setq cw03 (polar cf3 (dtr 0) (- (/ k_gr_cw 2.0) (/ k_gr_cwt 2.0))))
+   (setq cw04 (polar cf4 (dtr 180) (- (/ k_gr_cw 2.0) (/ k_gr_cwt 2.0))))
+   (setq gp1 (polar cp2 (dtr 0) clr))
+   (setq gsp (polar gp1 (dtr -90) (/ k_gr_gh 2.0)))  ;Start point of girder
+   (setq gep (polar gsp (dtr 0) k_gr_gl))  ;Start point of girder
+)
+(defun bsb_2 ()
+   (if (or (= k_gr_gh nil)(= k_gr_gh 0)) (progn (print "Data is zero or empty.")(null)))
+   (if (or (= k_gr_gft nil)(= k_gr_gft 0)) (progn (print "Data is zero or empty.")(null)))
+   (if (or (= k_gr_bge nil)(= k_gr_bge 0)) (progn (print "Data is zero or empty.")(null)))
+   (if (or (= k_gr_dgl nil)(= k_gr_dgl 0)) (progn (print "Data is zero or empty.")(null)))
+
+   (setq gp2 (polar gep (dtr 90) (/ k_gr_gh 2.0)))
+   (setq gp3 (polar gsp (dtr -90) (/ k_gr_gh 2.0)))
+   (setq gp4 (polar gep (dtr -90) (/ k_gr_gh 2.0)))
+   (setq gf1 (polar gp1 (dtr -90) k_gr_gft))
+   (setq gf2 (polar gp2 (dtr -90) k_gr_gft))
+   (setq gf3 (polar gp3 (dtr 90) k_gr_gft))
+   (setq gf4 (polar gp4 (dtr 90) k_gr_gft))
+   (setq upr (polar gsp (dtr 180) clr))
+   (setq uur (polar upr (dtr 90) (/ guh 2.0)))
+   (setq uxur (polar uur (dtr 90) clr))
+   (setq up1 (polar uur (dtr 0) clr))
+   (setq up2 (polar up1 (dtr 0) guw))
+   (setq up3 (polar up2 (dtr 270) guh))
+   (setq up4 (polar up3 (dtr 180) guw))
+
+   (setq kaa (distance cp2 cf4))
+   (setq kab (distance gp1 up4))
+   (setq kac (polar up4 (dtr 180) clr))
+   (setq kad (polar up4 (dtr 90) (- kab kaa)))
+   (if (>= kaa kab) (setq up5 kac) (setq up5 kad))
+
+   (setq uxp45 (angle up4 up5))
+   (setq uxp4  (polar up5 (+ uxp45 (dtr 180)) clr))
+   (setq uxp5  (polar up5 (+ uxp45 (dtr  90)) clr))
+   (setq bp1 (polar up2 (dtr 225) (/ k_gr_bge (cos (dtr 45)))))
+   (setq bp2 (polar up3 (dtr 135) (/ k_gr_bge (cos (dtr 45)))))
+   (setq cop (polar bp1 (dtr 180) k_gr_dgl))
+   (setq tl1 (polar gep (dtr 0) (/ k_gr_gh 6.0)))
+   (setq ang (- (angle tl1 gp2) (dtr 90)))
+   (setq tp1 (polar tl1 (+ (dtr 90) ang) (+ 30 (/ (/ k_gr_gh 2.0) (cos ang)))))
+   (setq tp2 (polar tl1 (- (dtr 270) ang) (+ 30 (/ (/ k_gr_gh 2.0) (cos ang)))))
+   (setq ort1 (polar cw01 (dtr -90) (+ 15 k_gr_cft)))
+   (setq ort2 (polar cw02 (dtr -90) (+ 15 k_gr_cft)))
+   (setq ort3 (polar cw03 (dtr 90) (+ 15 k_gr_cft)))
+   (setq ort4 (polar cw04 (dtr 90) (+ 15 k_gr_cft)))
+   (setvar "osmode" 0)
+
+)
+
+
+(defun C:Girder_Draw ()
+  (cadpl)
+  (print ">> Girder Draw ")
+  (lisp_init)
+  (setq dcl_id4 (load_dialog "girder"))
+  (if (not(new_dialog "angle" dcl_id4))(exit))
+  (init_2)
+  (read4_dfs)
+  (action4_tiles)
+  (unload_dialog dcl_id4)
+  (lisp_reco)
+  (princ)
+)
+
+;;;Display list_box
+;;;
+  (defun read4_dfs ()
+    (setq s_list '() s_ht '() s_tk1 '()  s_tk2 '() s_wd '() cnt 0)
+    (if (setq f (open (strcat cadp_path "\\h_steel.dat") "r"))
+      (progn
+        (while (setq a (read-line f))
+          (if (> cnt 0)
+             (progn
+                (setq s_list (cons (substr a 11 22) s_list))
+                (setq s_ht (cons (substr a 11 5) s_ht))
+                (setq s_tk1(cons (substr a 21 5) s_tk1))
+                (setq s_wd (cons (substr a 16 5) s_wd))
+                (setq s_tk2(cons (substr a 27 5) s_tk2))
+             )
+          )
+          (setq cnt (1+ cnt))
+        )
+        (close f)
+        (updbox4 "s_list" s_list)
+      )
+    )
+  )
+  ;;
+
+  ;;
+  ;; Build and display a list in the list_box
+  ;;
+  (defun updbox4 (key_val1 key_val2)
+    (start_list key_val1)
+    (mapcar 'add_list key_val2)
+    (end_list)
+  )
+
+;;
+;;Display angle size, when Axis angle is "OFF" or Axis angle is "ON"
+;;
+(defun s1_list ($value)
+   (setq count 1)
+   (setq height_ (atoi(nth (atoi $value) s_ht)))
+   (setq width_  (atoi(nth (atoi $value) s_wd)))
+   (setq thik1_  (atof(nth (atoi $value) s_tk1)))
+   (setq thik2_  (atof(nth (atoi $value) s_tk2)))
+   (if (= _on_off "tog1")
+      (progn
+          (set_tile "length" (itoa (setq  k_gr_ch  height_)))
+          (set_tile "width"  (itoa (setq  k_gr_cw   width_)))
+          (set_tile "memb_1" (rtos (setq  k_gr_cwt  thik1_) 2 2))
+          (set_tile "memb_2" (rtos (setq  k_gr_cft  thik2_) 2 2))
+      )
+      (progn
+         (set_tile "hei"   (itoa (setq  k_gr_gh  height_)))
+         (set_tile "thk1"  (itoa (setq  k_gr_gft  width_)))
+      )
+   )
+)
+
+
+
+
+
+;;
+;;Expression of action tiles
+(defun action4_tiles (/ what_next)
+   (action_tile "s_list"  "(s1_list $value)")
+   (action_tile "on_off"  "(setq _on_off $value)")
+   (action_tile "length"  "(setq k_gr_ch      (atoi $value))")
+   (action_tile "width"   "(setq k_gr_cw      (atoi $value))")
+   (action_tile "memb_1"  "(setq k_gr_cwt     (atof $value))")
+   (action_tile "memb_2"  "(setq k_gr_cft     (atof $value))")
+   (action_tile "hei"     "(setq k_gr_gh      (atoi $value))")
+   (action_tile "thk1"    "(setq k_gr_gft     (atoi $value))")
+   (action_tile "lenth"   "(setq k_gr_gl      (atoi $value))")
+   (action_tile "dimm"    "(setq k_gr_yn            $value)")
+   (action_tile "memb_3"   "(setq k_gr_qua     (atoi $value))")
+   (action_tile "gagl"    "(setq qgl1    (atoi $value))")
+   (action_tile "gagg"    "(setq k_gr_dgl     (atoi $value))")
+   (action_tile "edge"    "(setq k_gr_bge     (atoi $value))")
+   (action_tile "pit#1"   "(setq k_gr_dpl     (atoi $value))")
+   (action_tile "help"    "(help_sld \"cadph(girder)\")")
+
+   (setq what_next (start_dialog))
+   (if (= what_next 0) (done_dialog)
+      (progn
+         (done_dialog)
+         (c:bsb)
+      )
+   )  ;;;end if
+)
+;;
+(defun init_2 ()
+    (set_tile "on_off" (setq _on_off "tog1"))
+    (set_tile "dimm"     (setq k_gr_yn "1"))
+   (if k_gr_ch    (set_tile "length"   (itoa     k_gr_ch)))
+   (if k_gr_cw    (set_tile "width"    (itoa     k_gr_cw)))
+   (if k_gr_cwt   (set_tile "memb_1"   (rtos    k_gr_cwt 2 2)))
+   (if k_gr_cft   (set_tile "memb_2"   (rtos    k_gr_cft 2 2)))
+   (if k_gr_gh    (set_tile "hei"      (itoa     k_gr_gh)))
+   (if k_gr_gft   (set_tile "thk1"     (itoa    k_gr_gft)))
+   (if k_gr_gl    (set_tile "lenth"    (itoa     k_gr_gl))
+                  (set_tile "lenth"    (itoa (setq k_gr_gl 1000))))
+   (if k_gr_qua   (set_tile "memb_3"   (itoa    k_gr_qua))
+                  (set_tile "memb_3"   (itoa (setq k_gr_qua 2))))
+   (if k_gr_dgl   (set_tile "gagg"     (itoa    k_gr_dgl))
+                  (set_tile "gagg"     (itoa (setq k_gr_dgl 60))))
+   (if qgl1       (set_tile "gagl"     (itoa   qgl1))
+                  (set_tile "gagl"     (itoa (setq qgl1 1))))
+   (if k_gr_bge   (set_tile "edge"     (itoa    k_gr_bge))
+                  (set_tile "edge"     (itoa (setq k_gr_bge 40))))
+   (if k_gr_dpl   (set_tile "pit#1"    (itoa    k_gr_dpl))
+                  (set_tile "pit#1"    (itoa (setq k_gr_dpl 200))))
+)
+   (defun c:dimins1 (/ d01 d0n d02 d03 d04 d05 d11 d12 d13 d14 )
+       (setq d01 (polar gp1 (dtr 0) guw))
+       (setq d0n (polar gp1 (dtr 0) k_gr_bge))
+       (setq d02 (polar d01 (dtr 0) (* 5 dsc)))
+       (setq d03 (polar d02 (dtr -90) (+ k_gr_bge (- (/ k_gr_gh 2.0) (/ guh 2.0)))))
+       (setq d04 (polar d03 (dtr -90) (- guh (* k_gr_bge 2.0))))
+       (setq d05 (polar d02 (dtr -90) k_gr_gh))
+       (setq d06 (polar d01 (dtr 0) (* 30 dsc)))
+       (setq d11 (polar cp2 (dtr 90) (* 5 dsc)))
+       (setq d12 (polar gp1 (dtr 90) (* 5 dsc)))
+       (setq d13 (polar d0n (dtr 90) (* 5 dsc)))
+       (setq d14 (polar d01 (dtr 90) (* 5 dsc)))
+       (setq d15 (polar d14 (dtr 90) (* 20 dsc)))
+       (setq tes (getvar "textstyle"))
+;      (IF (/= TS l#trs)
+;        (COMMAND "STYLE" l#trs l#trs "0" l#ts "" "" "" ""))
+;      (command "layer" "m" #d "")
+                (setvar "dimzin" 8)
+                (setvar "dimse1" 1)
+       (command "dim1" "vertical" d02 d03 d06 ""
+                "dim1" "vertical" d03 d04 d06 "" )
+                (setvar "dimse2" 1)
+       (command "dim1" "vertical" d04 d05 d06 "" )
+                (setvar "dimse1" 0)
+       (command "dim1" "horiz" d11 d12 d15 "5")
+       (setvar "dimtvp" -1)
+       (command "dim1" "horiz" d12 d13 d15 "" )
+       (setq oz -1)
+       (setvar "dimtvp" 1)
+       (repeat qgl
+          (setq d14 (polar d13 (dtr 0) k_gr_dgl))
+          (command "dim1" "horiz" d13 d14 d15 ""
+                   "dim1" "dimtvp" oz)
+          (if (= oz 1) (setq oz -1) (setq oz 1))
+          (setq d13 d14)
+       )
+       (setq d14 (polar d01 (dtr 90) (* 5 dsc)))
+       (setvar "dimse2" 0)
+       (command "dim1" "horiz" d13 d14 d15 "")
+;               "style" tes "" "" "" "" "" "" ""
+;      )
+       (setvar "dimtvp" 1)
+   )

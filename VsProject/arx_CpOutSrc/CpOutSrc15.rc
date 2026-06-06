@@ -1,0 +1,741 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Korean resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 18, 1\r\n"
+    "#pragma code_page(949)\r\n"
+    "#endif //_WIN32\r\n"
+    "#include ""res\\CpOutSrc15.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""l.kor\\afxres.rc""          // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+#ifndef _MAC
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,15
+ PRODUCTVERSION 10,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041204b0"
+        BEGIN
+            VALUE "Comments", "\0"
+            VALUE "CompanyName", "\0"
+            VALUE "FileDescription", "CpOutSrc ARX\0"
+            VALUE "FileVersion", "1, 0, 0, 15\0"
+            VALUE "InternalName", "CpOutSrc15\0"
+            VALUE "LegalCopyright", "Copyright (C) 2003\0"
+            VALUE "LegalTrademarks", "\0"
+            VALUE "OriginalFilename", "CpOutSrc.irx\0"
+            VALUE "PrivateBuild", "\0"
+            VALUE "ProductName", "CP\0"
+            VALUE "ProductVersion", "10, 0, 0, 1\0"
+            VALUE "SpecialBuild", "\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x412, 1200
+    END
+END
+
+#endif    // !_MAC
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_SLB_DLG DIALOG DISCARDABLE  0, 0, 207, 243
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "단면 보/슬라브 그리기"
+FONT 9, "굴림"
+BEGIN
+    DEFPUSHBUTTON   "확인(&O)",IDOK,52,222,50,14
+    PUSHBUTTON      "취소(&C)",IDCANCEL,105,222,50,14
+    GROUPBOX        "이미지",IDC_STATIC,6,6,195,66
+    CONTROL         "",IDC_SLB_IMAGE,"Button",BS_OWNERDRAW | BS_FLAT | 
+                    WS_TABSTOP,11,17,187,51
+    GROUPBOX        "슬라브 데이타",IDC_STATIC,6,78,195,98
+    LTEXT           "슬라브 두께:",IDC_STATIC,15,90,39,14,SS_CENTERIMAGE
+    EDITTEXT        IDC_SLB_SLAB_THICK,58,90,35,13,ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    LTEXT           "보폭:",IDC_STATIC,15,128,18,13,SS_CENTERIMAGE
+    EDITTEXT        IDC_SLB_OBEAM_THICK,35,128,35,13,ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    LTEXT           "높이:",IDC_STATIC,15,142,19,13,SS_CENTERIMAGE
+    EDITTEXT        IDC_SLB_OBEAM_HEIGHT,35,142,35,13,ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    LTEXT           "편심:",IDC_STATIC,15,156,18,13,SS_CENTERIMAGE
+    EDITTEXT        IDC_SLB_OBEAM_OFFSET,35,156,35,13,ES_AUTOHSCROLL
+    CONTROL         "중간보 ",IDC_SLB_CBEAM_EXIST,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,77,113,36,14
+    LTEXT           "보폭:",IDC_STATIC,76,128,20,13,SS_CENTERIMAGE
+    EDITTEXT        IDC_SLB_CBEAM_THICK,96,128,35,13,ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    LTEXT           "높이:",IDC_STATIC,76,142,20,13,SS_CENTERIMAGE
+    EDITTEXT        IDC_SLB_CBEAM_HEIGHT,96,142,35,13,ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    LTEXT           "편심:",IDC_STATIC,76,156,20,13,SS_CENTERIMAGE
+    EDITTEXT        IDC_SLB_CBEAM_OFFSET,96,156,35,13,ES_AUTOHSCROLL
+    GROUPBOX        "레이어/색상",IDC_STATIC,6,180,195,34
+    LTEXT           "슬라브:",IDC_STATIC,20,194,27,14,SS_CENTERIMAGE
+    CONTROL         "",IDC_SLB_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,140,
+                    194,54,13
+    COMBOBOX        IDC_SLB_LAYER,51,194,85,54,CBS_DROPDOWNLIST | WS_VSCROLL | 
+                    WS_TABSTOP
+    LTEXT           "외부보",IDC_STATIC,15,113,43,10,SS_CENTERIMAGE
+    LTEXT           "보폭:",IDC_STATIC,136,128,18,13,SS_CENTERIMAGE
+    EDITTEXT        IDC_SLB_IBEAM_THICK,156,128,35,13,ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    LTEXT           "높이:",IDC_STATIC,136,142,19,13,SS_CENTERIMAGE
+    EDITTEXT        IDC_SLB_IBEAM_HEIGHT,156,142,35,13,ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    LTEXT           "편심:",IDC_STATIC,136,156,18,13,SS_CENTERIMAGE
+    EDITTEXT        IDC_SLB_IBEAM_OFFSET,156,156,35,13,ES_AUTOHSCROLL
+    LTEXT           "내부보",IDC_STATIC,136,113,43,10,SS_CENTERIMAGE
+    LTEXT           "슬라브 위치:",IDC_STATIC,104,90,39,14,SS_CENTERIMAGE
+    EDITTEXT        IDC_SLB_SLAB_POS,147,90,35,13,ES_AUTOHSCROLL | ES_NUMBER
+END
+
+IDD_DSE_DLG DIALOGEX 0, 0, 263, 267
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "입면/단면 중심선 그리기"
+FONT 9, "굴림", 0, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "확인(&O)",IDOK,78,247,50,14
+    PUSHBUTTON      "취소(&C)",IDCANCEL,134,247,50,14
+    GROUPBOX        "층고데이타",IDC_STATIC,5,7,142,60
+    LTEXT           "지상층:",IDC_STATIC,12,20,25,14,SS_CENTERIMAGE
+    EDITTEXT        IDC_DSE_UDATA,41,20,100,13,ES_AUTOHSCROLL
+    LTEXT           "지하층:",IDC_STATIC,12,34,25,14,SS_CENTERIMAGE
+    EDITTEXT        IDC_DSE_BDATA,41,34,100,13,ES_AUTOHSCROLL
+    LTEXT           "합   계:",IDC_STATIC,12,49,25,13,SS_CENTERIMAGE
+    LTEXT           "",IDC_DSE_SUM1,41,49,46,13,SS_CENTERIMAGE,
+                    WS_EX_STATICEDGE
+    GROUPBOX        "주열 데이타",IDC_STATIC,5,72,143,50
+    LTEXT           "주  열:",IDC_STATIC,12,85,25,14,SS_CENTERIMAGE
+    EDITTEXT        IDC_DSE_BUBBLE,41,85,100,13,ES_AUTOHSCROLL
+    LTEXT           "합  계:",IDC_STATIC,12,101,25,13,SS_CENTERIMAGE
+    LTEXT           "",IDC_DSE_SUM2,41,101,45,13,SS_CENTERIMAGE,
+                    WS_EX_STATICEDGE
+    CONTROL         "주열그리기",IDC_DSE_BUB_DRAW,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,95,102,47,13
+    GROUPBOX        "층고심볼 데이타",IDC_STATIC,151,7,105,115
+    LTEXT           "심볼유형:",IDC_STATIC,160,20,34,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_DSE_SYM_TYPE,199,20,51,68,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    LTEXT           "심볼위치:",IDC_STATIC,160,34,31,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_DSE_SYM_POS,199,34,51,68,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    LTEXT           "문자유형:",IDC_STATIC,160,48,34,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_DSE_SYM_TSTYLE,199,48,51,68,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "문자높이:",IDC_STATIC,160,62,31,14,SS_CENTERIMAGE
+    EDITTEXT        IDC_DSE_SYM_THEIGHT,199,62,51,13,ES_AUTOHSCROLL
+    LTEXT           "GL. 위치: -",IDC_STATIC,160,76,38,14,SS_CENTERIMAGE
+    EDITTEXT        IDC_DSE_GL_POS,199,76,51,13,ES_AUTOHSCROLL
+    CONTROL         "Button3",IDC_DSE_SYM_IMAGE,"Button",BS_OWNERDRAW | 
+                    BS_FLAT | WS_TABSTOP,161,93,88,26
+    GROUPBOX        "치수표기",IDC_STATIC,5,126,250,33
+    LTEXT           "치수위치:",IDC_STATIC,102,139,34,12,SS_CENTERIMAGE
+    LTEXT           "치수유형:",IDC_STATIC,11,139,31,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_DSE_DIM_STYLE,43,139,52,68,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    GROUPBOX        "주열표기",IDC_STATIC,5,162,104,80
+    LTEXT           "주열유형:",IDC_STATIC,12,176,34,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_DSE_BUB_TYPE,51,176,52,68,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    LTEXT           "지      름:",IDC_STATIC,12,192,31,14,SS_CENTERIMAGE
+    EDITTEXT        IDC_DSE_BUB_DIA,51,192,52,13,ES_AUTOHSCROLL
+    LTEXT           "길      이:",IDC_STATIC,12,207,31,14,SS_CENTERIMAGE
+    EDITTEXT        IDC_DSE_BUB_LEN,51,207,52,13,ES_AUTOHSCROLL
+    LTEXT           "문자높이:",IDC_STATIC,12,223,31,14,SS_CENTERIMAGE
+    EDITTEXT        IDC_DSE_BUB_THEIGHT,51,223,52,13,ES_AUTOHSCROLL
+    GROUPBOX        "레이어/색상",IDC_STATIC,113,162,142,80
+    LTEXT           "중심선:",IDC_STATIC,121,176,23,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_DSE_CEN_LAYER,147,176,45,79,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Button1",IDC_DSE_CEN_COLOR,"Button",BS_OWNERDRAW | 
+                    BS_FLAT | WS_TABSTOP,194,175,54,14
+    LTEXT           "심  볼:",IDC_STATIC,121,192,23,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_DSE_SYM_LAYER,147,192,45,82,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Button1",IDC_DSE_SYM_COLOR,"Button",BS_OWNERDRAW | 
+                    BS_FLAT | WS_TABSTOP,194,191,54,14
+    LTEXT           "문  자:",IDC_STATIC,121,207,23,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_DSE_TXT_LAYER,147,207,45,70,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Button1",IDC_DSE_TXT_COLOR,"Button",BS_OWNERDRAW | 
+                    BS_FLAT | WS_TABSTOP,194,206,54,14
+    LTEXT           "치  수:",IDC_STATIC,121,223,23,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_DSE_DIM_LAYER,147,223,45,70,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Button1",IDC_DSE_DIM_COLOR,"Button",BS_OWNERDRAW | 
+                    BS_FLAT | WS_TABSTOP,194,222,54,14
+    CONTROL         "좌측",IDC_DSE_DIM_LEFT,"Button",BS_AUTOCHECKBOX | 
+                    WS_GROUP | WS_TABSTOP,138,139,24,12
+    CONTROL         "우측",IDC_DSE_DIM_RIGHT,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,168,139,24,12
+    CONTROL         "상측",IDC_DSE_DIM_TOP,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,198,139,24,12
+    CONTROL         "하측",IDC_DSE_DIM_BOTTOM,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,224,139,24,12
+END
+
+IDD_DRS_DLG DIALOG DISCARDABLE  0, 0, 215, 209
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "원형계단 그리기"
+FONT 9, "굴림"
+BEGIN
+    DEFPUSHBUTTON   "확인(&O)",IDOK,66,185,40,15
+    PUSHBUTTON      "취소(&C)",IDCANCEL,109,185,40,15
+    GROUPBOX        "기타 데이타",IDC_DRS_GROUP3,119,7,92,97
+    LTEXT           "화살표 크기:",IDC_DRS_STATIC4,124,21,39,13,
+                    SS_CENTERIMAGE
+    EDITTEXT        IDC_DRS_ARROW_SIZE,166,21,30,13,ES_AUTOHSCROLL
+    LTEXT           "도트 크기  :",IDC_DRS_STATIC5,125,36,38,13,
+                    SS_CENTERIMAGE
+    EDITTEXT        IDC_DRS_DOT_SIZE,166,36,30,13,ES_AUTOHSCROLL
+    CONTROL         "계단절단하기",IDC_DRS_CUTTING,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,124,73,56,10
+    GROUPBOX        "계단요소 형태",IDC_DRS_GROUP5,2,112,73,66
+    CONTROL         "",IDC_DRS_NONS_IMAGE,"Button",BS_OWNERDRAW | BS_FLAT | 
+                    WS_TABSTOP,6,124,32,23
+    CONTROL         "",IDC_DRS_CUTT_IMAGE,"Button",BS_OWNERDRAW | BS_FLAT | 
+                    WS_TABSTOP,40,124,32,23
+    GROUPBOX        "레이어/색상",IDC_DRS_GROUP6,78,112,133,66
+    LTEXT           "계단:",IDC_STATIC,84,126,18,12,SS_CENTERIMAGE
+    CONTROL         "",IDC_DRS_STAIR_COLOR,"Button",BS_OWNERDRAW | 
+                    WS_TABSTOP,150,125,54,14
+    GROUPBOX        "문자",IDC_DRS_GROUP4,2,56,114,49
+    LTEXT           "높이:",IDC_DRS_STATIC6,7,68,19,14,SS_CENTERIMAGE
+    EDITTEXT        IDC_DRS_TEXT_HEIGHT,26,68,27,14,ES_AUTOHSCROLL
+    CONTROL         "기울여쓰기",IDC_DRS_ALIGN,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,58,68,47,11
+    LTEXT           "유형:",IDC_DRS_STATIC7,6,85,18,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_DRS_TEXT_STYLE,27,85,58,83,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    GROUPBOX        "계단 방향",IDC_DRS_GROUP2,61,7,55,45
+    CONTROL         "시계방향",IDC_DRS_CLOCK,"Button",BS_AUTORADIOBUTTON | 
+                    WS_GROUP,65,20,43,14
+    CONTROL         "반시계방향",IDC_DRS_ANTI_CLOCK,"Button",
+                    BS_AUTORADIOBUTTON,65,34,47,14
+    GROUPBOX        "계단 데이타",IDC_DRS_GROUP1,3,8,56,44
+    LTEXT           "단수:",IDC_DRS_STATIC1,6,20,17,13,SS_CENTERIMAGE
+    EDITTEXT        IDC_DRS_STAIR_NUM,27,20,26,13,ES_AUTOHSCROLL | ES_NUMBER
+    LTEXT           "너비:",IDC_DRS_STATIC8,6,34,16,13,SS_CENTERIMAGE
+    EDITTEXT        IDC_DRS_STAIR_WIDTH,27,34,26,13,ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    LTEXT           "손잡이 위치:",IDC_STATIC,124,51,41,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_DRS_HANDLE,166,51,38,51,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_DRS_ARROW_IMAGE,"Button",BS_OWNERDRAW | BS_FLAT | 
+                    WS_TABSTOP,6,150,32,23
+    CONTROL         "",IDC_DRS_DOT_IMAGE,"Button",BS_OWNERDRAW | BS_FLAT | 
+                    WS_TABSTOP,40,150,32,23
+    COMBOBOX        IDC_DRS_STAIR_LAYER,105,126,43,59,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "기호:",IDC_STATIC,84,142,18,12,SS_CENTERIMAGE
+    CONTROL         "",IDC_DRS_SYMBOL_COLOR,"Button",BS_OWNERDRAW | 
+                    WS_TABSTOP,150,141,54,14
+    COMBOBOX        IDC_DRS_SYMBOL_LAYER,105,142,43,53,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "문자:",IDC_STATIC,84,158,18,12,SS_CENTERIMAGE
+    CONTROL         "",IDC_DRS_TEXT_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    150,157,54,14
+    COMBOBOX        IDC_DRS_TEXT_LAYER,105,158,43,43,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "계단번호표시",IDC_DRS_NUM_TEXT,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,124,85,56,10
+END
+
+IDD_CFD_DLG DIALOG DISCARDABLE  0, 0, 239, 261
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "천정틀 그리기"
+FONT 9, "굴림"
+BEGIN
+    CONTROL         "",IDC_CFD_IMAGE,"Button",BS_OWNERDRAW | BS_FLAT | 
+                    WS_TABSTOP,10,17,117,88
+    GROUPBOX        "천정틀 유형",IDC_STATIC,6,7,125,118
+    CONTROL         "목재",IDC_CFD_WOOD,"Button",BS_AUTORADIOBUTTON | 
+                    WS_GROUP,14,110,30,10
+    CONTROL         "철재",IDC_CFD_STEEL,"Button",BS_AUTORADIOBUTTON,48,110,
+                    30,10
+    GROUPBOX        "달대",IDC_STATIC,136,7,94,63
+    LTEXT           "간격 : ",IDC_STATIC,141,36,22,8
+    LTEXT           "두께 :",IDC_STATIC,141,53,19,8
+    EDITTEXT        IDC_CFD_DAL_OFFSET,177,35,40,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_CFD_DAL_THICK,177,51,40,14,ES_AUTOHSCROLL
+    GROUPBOX        "달대받이",IDC_STATIC,136,73,94,43
+    LTEXT           "위치 : ",IDC_STATIC,143,86,18,8
+    CONTROL         "왼쪽",IDC_CFD_DAL_LEFT,"Button",BS_AUTORADIOBUTTON | 
+                    WS_GROUP,164,86,25,10
+    CONTROL         "오른쪽",IDC_CFD_DAL_RIGHT,"Button",BS_AUTORADIOBUTTON,
+                    190,86,31,10
+    LTEXT           "크기 : ",IDC_STATIC,143,100,22,8
+    EDITTEXT        IDC_CFD_DAL_SIZE,165,98,53,14,ES_AUTOHSCROLL
+    GROUPBOX        "반자틀",IDC_STATIC,7,131,125,49
+    LTEXT           "크기 : ",IDC_STATIC,13,162,19,8
+    CONTROL         "왼쪽",IDC_CFD_BAN_LEFT,"Button",BS_AUTORADIOBUTTON | 
+                    WS_GROUP,35,146,25,10
+    CONTROL         "오른쪽",IDC_CFD_BAN_RIGHT,"Button",BS_AUTORADIOBUTTON,
+                    63,146,31,10
+    EDITTEXT        IDC_CFD_BAN_SIZE2,80,158,31,14,ES_AUTOHSCROLL
+    GROUPBOX        "천정",IDC_STATIC,136,202,95,32
+    LTEXT           "마감두께  : ",IDC_STATIC,141,217,38,8
+    EDITTEXT        IDC_CFD_FIN_THICK,180,214,32,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_CFD_BAN_SIZE1,35,158,31,14,ES_AUTOHSCROLL
+    LTEXT           "X",IDC_STATIC,70,162,8,8
+    GROUPBOX        "커튼박스",IDC_STATIC,136,119,95,79
+    CONTROL         "왼쪽",IDC_CFD_CUR_LEFT,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,145,133,30,10
+    CONTROL         "오른쪽",IDC_CFD_CUR_RIGHT,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,176,133,37,10
+    LTEXT           "가로 : ",IDC_STATIC,145,149,19,8
+    LTEXT           "세로 : ",IDC_STATIC,145,165,19,8
+    EDITTEXT        IDC_CFD_CUR_VER,175,163,39,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_CFD_CUR_HOR,175,147,39,14,ES_AUTOHSCROLL
+    GROUPBOX        "레이어/색상",IDC_STATIC,6,185,125,49
+    LTEXT           "천정틀:",IDC_STATIC,12,197,23,12,SS_CENTERIMAGE
+    CONTROL         "",IDC_CFD_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,37,
+                    214,72,14
+    PUSHBUTTON      "확인",IDOK,74,243,40,14
+    PUSHBUTTON      "취소",IDCANCEL,124,243,40,14
+    LTEXT           "위치 : ",IDC_STATIC,13,146,18,8
+    LTEXT           "시작거리 : ",IDC_STATIC,141,22,32,8
+    EDITTEXT        IDC_CFD_DAL_DIST,177,19,40,14,ES_AUTOHSCROLL
+    COMBOBOX        IDC_CFD_LAYER,37,196,72,61,CBS_DROPDOWNLIST | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "두께:",IDC_CFD_CUR_IS_THICK,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,145,179,28,14
+    EDITTEXT        IDC_CFD_CUR_THICK,175,179,39,14,ES_AUTOHSCROLL
+END
+
+IDD_ACT_DLG DIALOG DISCARDABLE  0, 0, 206, 149
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "경계선 자르기"
+FONT 9, "굴림"
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,49,130,50,14
+    PUSHBUTTON      "취소",IDCANCEL,105,130,50,14
+    GROUPBOX        "경계선 지정방법",IDC_STATIC,4,4,198,80
+    CONTROL         "",IDC_ACT_TYPE1,"Button",BS_OWNERDRAW | BS_FLAT | 
+                    WS_TABSTOP,8,14,61,50
+    CONTROL         "",IDC_ACT_TYPE2,"Button",BS_OWNERDRAW | BS_FLAT | 
+                    WS_TABSTOP,72,14,61,50
+    CONTROL         "",IDC_ACT_TYPE3,"Button",BS_OWNERDRAW | BS_FLAT | 
+                    WS_TABSTOP,136,14,61,50
+    CONTROL         "사각형",IDC_ACT_RECT,"Button",BS_AUTORADIOBUTTON | 
+                    WS_GROUP,13,67,36,12
+    CONTROL         "다각형",IDC_ACT_POLY,"Button",BS_AUTORADIOBUTTON,77,67,
+                    34,12
+    CONTROL         "요소선택",IDC_ACT_SELECT,"Button",BS_AUTORADIOBUTTON,
+                    141,67,43,12
+    GROUPBOX        "자를위치",IDC_STATIC,4,89,65,31
+    CONTROL         "안쪽",IDC_ACT_INNER,"Button",BS_AUTORADIOBUTTON | 
+                    WS_GROUP,10,103,25,13
+    CONTROL         "바깥쪽",IDC_ACT_OUTTER,"Button",BS_AUTORADIOBUTTON,36,
+                    103,30,13
+    GROUPBOX        "잘라낸 부분 처리",IDC_STATIC,70,89,132,32
+    CONTROL         "복사",IDC_ACT_COPY,"Button",BS_AUTORADIOBUTTON | 
+                    WS_GROUP,74,103,25,12
+    CONTROL         "이동",IDC_ACT_MOVE,"Button",BS_AUTORADIOBUTTON,102,103,
+                    24,13
+    CONTROL         "지우기",IDC_ACT_ERASE,"Button",BS_AUTORADIOBUTTON,130,
+                    103,31,13
+    CONTROL         "자르기",IDC_ACT_TRIM,"Button",BS_AUTORADIOBUTTON,164,
+                    103,31,13
+END
+
+IDD_GWD_DLG DIALOG DISCARDABLE  0, 0, 238, 209
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "커튼월/강화유리벽/칸막이벽 그리기"
+FONT 9, "굴림"
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,67,189,50,14
+    PUSHBUTTON      "취소",IDCANCEL,120,189,50,14
+    GROUPBOX        "종류",IDC_STATIC,3,3,141,80
+    CONTROL         "",IDC_GWD_IMAGE,"Button",BS_OWNERDRAW | BS_FLAT | 
+                    WS_TABSTOP,9,14,128,51
+    CONTROL         "커튼월",IDC_GWD_CURTAIN,"Button",BS_AUTORADIOBUTTON | 
+                    WS_GROUP,11,66,32,15
+    CONTROL         "강화유리벽",IDC_GWD_GLASS,"Button",BS_AUTORADIOBUTTON,
+                    45,66,47,15
+    CONTROL         "칸막이벽",IDC_GWD_DRY,"Button",BS_AUTORADIOBUTTON,94,66,
+                    40,15
+    GROUPBOX        "프레임",IDC_STATIC,148,3,87,79
+    LTEXT           "두께(T):",IDC_STATIC,154,20,27,13,SS_CENTERIMAGE
+    EDITTEXT        IDC_GWD_FRAME_THICK,186,20,35,13,ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    LTEXT           "폭(W):",IDC_STATIC,155,35,22,13,SS_CENTERIMAGE
+    EDITTEXT        IDC_GWD_FRAME_WIDTH,186,35,35,13,ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    LTEXT           "종류:",IDC_STATIC,156,50,19,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_GWD_FRAME_TYPE,186,50,43,42,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    GROUPBOX        "기타 옵션",IDC_STATIC,147,87,88,94
+    CONTROL         "Sill 그리기",IDC_GWD_SILL,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,161,159,62,12
+    LTEXT           "판두께(P):",IDC_STATIC,152,142,33,13,SS_CENTERIMAGE
+    EDITTEXT        IDC_GWD_THICK,188,142,27,13,ES_AUTOHSCROLL | ES_NUMBER
+    LTEXT           "방  법:",IDC_STATIC,163,98,25,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_GWD_METHOD,188,98,41,42,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    LTEXT           "표  시:",IDC_STATIC,163,112,23,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_GWD_SHOW,188,112,41,42,CBS_DROPDOWNLIST | WS_VSCROLL | 
+                    WS_TABSTOP
+    LTEXT           "창위치:",IDC_STATIC,161,126,23,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_GWD_POS,188,126,41,42,CBS_DROPDOWNLIST | WS_VSCROLL | 
+                    WS_TABSTOP
+    GROUPBOX        "레이어/색상",IDC_STATIC,2,117,142,64
+    LTEXT           "유리/마감:",IDC_STATIC,8,130,34,13,SS_CENTERIMAGE
+    COMBOBOX        IDC_GWD_GLASS_LAYER,45,130,39,55,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Button2",IDC_GWD_GLASS_COLOR,"Button",BS_OWNERDRAW | 
+                    BS_FLAT | WS_TABSTOP,85,130,54,14
+    CONTROL         "Button2",IDC_GWD_FRAME_COLOR,"Button",BS_OWNERDRAW | 
+                    BS_FLAT | WS_TABSTOP,85,146,54,14
+    LTEXT           "프레임:",IDC_STATIC,8,146,23,13,SS_CENTERIMAGE
+    CONTROL         "Button2",IDC_GWD_SILL_COLOR,"Button",BS_OWNERDRAW | 
+                    BS_FLAT | WS_TABSTOP,85,162,54,14
+    LTEXT           "Sill:",IDC_STATIC,8,162,23,13,SS_CENTERIMAGE
+    COMBOBOX        IDC_GWD_SILL_LAYER,45,162,39,55,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_GWD_FRAME_LAYER,45,146,39,55,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    GROUPBOX        "그릴위치",IDC_STATIC,3,87,141,26
+    CONTROL         "왼쪽",IDC_GWD_LEFT,"Button",BS_AUTORADIOBUTTON | 
+                    WS_GROUP,11,97,30,13
+    CONTROL         "가운데",IDC_GWD_CENTER,"Button",BS_AUTORADIOBUTTON,47,
+                    97,30,13
+    CONTROL         "오른쪽",IDC_GWD_RIGHT,"Button",BS_AUTORADIOBUTTON,94,97,
+                    30,13
+END
+
+IDD_LCC_DLG DIALOG DISCARDABLE  0, 0, 111, 183
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "레이어 선택"
+FONT 9, "굴림"
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,12,161,41,15
+    PUSHBUTTON      "취소",IDCANCEL,57,161,41,15
+    LTEXT           "변경하고자 하는 레이어를\r\n선택하세요.",IDC_STATIC,7,7,
+                    97,20
+    LISTBOX         IDC_LCC_LAYERLIST,7,29,97,124,LBS_SORT | 
+                    LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_LCC_LIST_DLG DIALOG DISCARDABLE  0, 0, 143, 179
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "레이어 목록"
+FONT 9, "굴림"
+BEGIN
+    DEFPUSHBUTTON   "확인",IDC_LCC_APPLY,103,27,34,15
+    LTEXT           "점검하고자 하는 레이어들을\r\n선택하세요.",IDC_LCC_TEXT,
+                    7,7,106,20
+    LISTBOX         IDC_LCC_LAYERLIST,7,27,93,146,LBS_SORT | 
+                    LBS_NOINTEGRALHEIGHT | LBS_EXTENDEDSEL | WS_VSCROLL | 
+                    WS_TABSTOP
+    PUSHBUTTON      "취소",IDCANCEL2,103,46,34,15
+END
+
+IDD_LJD_DLG DIALOG DISCARDABLE  0, 0, 143, 199
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "레이어 병합"
+FONT 9, "굴림"
+BEGIN
+    DEFPUSHBUTTON   "적용",IDOK,17,177,50,15
+    PUSHBUTTON      "취소",IDCANCEL,74,177,50,15
+    LTEXT           "병합할 레이어 목록:",IDC_STATIC,7,7,63,9
+    LISTBOX         IDC_LJD_LIST,7,19,87,99,LBS_SORT | LBS_NOINTEGRALHEIGHT | 
+                    LBS_EXTENDEDSEL | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "이동할 레이어 지정:",IDC_STATIC,7,123,74,14,
+                    SS_CENTERIMAGE
+    COMBOBOX        IDC_LJD_LAYER,7,137,88,59,CBS_DROPDOWNLIST | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "<<추가",IDC_LJD_ADD,98,19,38,15
+    PUSHBUTTON      "삭제>>",IDC_LJD_DEL,98,38,38,15
+    PUSHBUTTON      "신규",IDC_LJD_NEW,97,137,38,14
+    CONTROL         "이동후 레이어 삭제",IDC_LJD_CHECK,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,7,154,86,14
+END
+
+IDD_LJD_NEW_DLG DIALOG DISCARDABLE  0, 0, 117, 95
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "신규 레이어"
+FONT 9, "굴림"
+BEGIN
+    DEFPUSHBUTTON   "생성",IDOK,18,73,38,15
+    PUSHBUTTON      "취소",IDCANCEL,59,74,38,14
+    LTEXT           "레이어:",IDC_STATIC,16,23,26,12,SS_CENTERIMAGE
+    EDITTEXT        IDC_LJD_LNAME,43,23,54,14,ES_AUTOHSCROLL
+    LTEXT           "색상:",IDC_STATIC,16,41,25,14,SS_CENTERIMAGE
+    CONTROL         "Button1",IDC_LJD_COLOR,"Button",BS_OWNERDRAW | BS_FLAT | 
+                    WS_TABSTOP,43,41,54,14
+    GROUPBOX        "레이어/색상",IDC_STATIC,7,7,103,56
+END
+
+IDD_LJD_DLG2 DIALOG DISCARDABLE  0, 0, 133, 133
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "레이어 분할"
+FONT 9, "굴림"
+BEGIN
+    LTEXT           "이동할 레이어 지정:",IDC_STATIC,7,7,74,14,
+                    SS_CENTERIMAGE
+    PUSHBUTTON      "신규",IDC_LJD_NEW,89,23,36,14
+    LISTBOX         IDC_LJD_LAYER,7,23,79,102,LBS_SORT | 
+                    LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    DEFPUSHBUTTON   "적용",IDOK,89,39,36,14
+    PUSHBUTTON      "취소",IDCANCEL,89,56,36,14
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog Info
+//
+
+IDD_DSE_DLG DLGINIT
+BEGIN
+    IDC_DSE_SYM_TYPE, 0x403, 7, 0
+0x654c, 0x6576, 0x316c, "\000" 
+    IDC_DSE_SYM_TYPE, 0x403, 7, 0
+0x654c, 0x6576, 0x326c, "\000" 
+    IDC_DSE_SYM_TYPE, 0x403, 7, 0
+0x654c, 0x6576, 0x336c, "\000" 
+    IDC_DSE_SYM_TYPE, 0x403, 7, 0
+0x654c, 0x6576, 0x346c, "\000" 
+    IDC_DSE_SYM_POS, 0x403, 5, 0
+0xc2c1, 0xf8c3, "\000" 
+    IDC_DSE_SYM_POS, 0x403, 5, 0
+0xecbf, 0xf8c3, "\000" 
+    IDC_DSE_BUB_TYPE, 0x403, 4, 0
+0x4241, 0x0043, 
+    IDC_DSE_BUB_TYPE, 0x403, 4, 0
+0x3231, 0x0033, 
+    IDC_DSE_BUB_TYPE, 0x403, 7, 0
+0x3158, 0x3258, 0x3358, "\000" 
+    IDC_DSE_BUB_TYPE, 0x403, 7, 0
+0x3159, 0x3259, 0x3359, "\000" 
+    0
+END
+
+IDD_DRS_DLG DLGINIT
+BEGIN
+    IDC_DRS_HANDLE, 0x403, 5, 0
+0xf8be, 0xbdc0, "\000" 
+    IDC_DRS_HANDLE, 0x403, 5, 0
+0xc8be, 0xcac2, "\000" 
+    IDC_DRS_HANDLE, 0x403, 7, 0
+0xd9b9, 0xf9b1, 0xcac2, "\000" 
+    IDC_DRS_HANDLE, 0x403, 5, 0
+0xe7be, 0xcac2, "\000" 
+    0
+END
+
+IDD_GWD_DLG DLGINIT
+BEGIN
+    IDC_GWD_FRAME_TYPE, 0x403, 5, 0
+0xb6c3, 0xe7c0, "\000" 
+    IDC_GWD_FRAME_TYPE, 0x403, 5, 0
+0xf1b8, 0xe7c0, "\000" 
+    IDC_GWD_METHOD, 0x403, 7, 0
+0xa1c1, 0xd4c0, 0xc2b7, "\000" 
+    IDC_GWD_METHOD, 0x403, 9, 0
+0xb4b0, 0xbcc3, 0xb1bc, 0xc3c5, "\000" 
+    IDC_GWD_SHOW, 0x403, 5, 0
+0xdcb4, 0xf8bc, "\000" 
+    IDC_GWD_SHOW, 0x403, 5, 0
+0xf3bb, 0xbcbc, "\000" 
+    IDC_GWD_POS, 0x403, 5, 0
+0xdebf, 0xcac2, "\000" 
+    IDC_GWD_POS, 0x403, 5, 0
+0xdfc1, 0xd3be, "\000" 
+    IDC_GWD_POS, 0x403, 7, 0
+0xc0bf, 0xa5b8, 0xcac2, "\000" 
+    0
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO DISCARDABLE 
+BEGIN
+    IDD_SLB_DLG, DIALOG
+    BEGIN
+        BOTTOMMARGIN, 236
+    END
+
+    IDD_DSE_DLG, DIALOG
+    BEGIN
+        RIGHTMARGIN, 260
+        BOTTOMMARGIN, 266
+    END
+
+    IDD_DRS_DLG, DIALOG
+    BEGIN
+        BOTTOMMARGIN, 201
+    END
+
+    IDD_CFD_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 6
+        RIGHTMARGIN, 231
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 257
+    END
+
+    IDD_ACT_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 4
+        RIGHTMARGIN, 202
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 144
+    END
+
+    IDD_GWD_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 3
+        RIGHTMARGIN, 235
+        TOPMARGIN, 3
+        BOTTOMMARGIN, 204
+    END
+
+    IDD_LCC_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 104
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 176
+    END
+
+    IDD_LCC_LIST_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 136
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 172
+    END
+
+    IDD_LJD_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 136
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 192
+    END
+
+    IDD_LJD_NEW_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 110
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 88
+    END
+
+    IDD_LJD_DLG2, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 126
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 126
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+#endif    // Korean resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE 18, 1
+#pragma code_page(949)
+#endif //_WIN32
+#include "res\CpOutSrc15.rc2"  // non-Microsoft Visual C++ edited resources
+#include "l.kor\afxres.rc"          // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

@@ -1,0 +1,27 @@
+// stdData.cpp: implementation of the stdData class.
+//
+//////////////////////////////////////////////////////////////////////
+
+#include "stdafx.h"
+//#include "resource.h"	//-- by iknow... 2006.5.12 --//
+#include "stdData.h"
+
+#ifdef _DEBUG
+#undef THIS_FILE
+static char THIS_FILE[]=__FILE__;
+#define new DEBUG_NEW
+#endif
+
+//////////////////////////////////////////////////////////////////////
+// Construction/Destruction
+//////////////////////////////////////////////////////////////////////
+
+stdData::stdData()
+{
+
+}
+
+stdData::~stdData()
+{
+
+}

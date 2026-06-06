@@ -1,0 +1,27 @@
+HKCR
+{
+	CpAutho.ComAutho.1 = s 'ComAutho Class'
+	{
+		CLSID = s '{3E236152-AF2F-4547-9819-FC817E9FA15C}'
+	}
+	CpAutho.ComAutho = s 'ComAutho Class'
+	{
+		CLSID = s '{3E236152-AF2F-4547-9819-FC817E9FA15C}'
+		CurVer = s 'CpAutho.ComAutho.1'
+	}
+	NoRemove CLSID
+	{
+		ForceRemove {3E236152-AF2F-4547-9819-FC817E9FA15C} = s 'ComAutho Class'
+		{
+			ProgID = s 'CpAutho.ComAutho.1'
+			VersionIndependentProgID = s 'CpAutho.ComAutho'
+			ForceRemove 'Programmable'
+			InprocServer32 = s '%MODULE%'
+			{
+				val ThreadingModel = s 'Both'
+			}
+			val AppID = s '%APPID%'
+			'TypeLib' = s '{4540DFBB-6DD1-4BAC-BD89-0ADEA5C68C29}'
+		}
+	}
+}

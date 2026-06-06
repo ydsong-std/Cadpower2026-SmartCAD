@@ -1,0 +1,7 @@
+
+LIBRARY      "Cp90Main"
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+

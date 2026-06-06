@@ -1,0 +1,551 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#include ""res\\Dimension.rc2"" // non-Microsoft Visual C++ edited resources\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 9,0,0,16
+ PRODUCTVERSION 10,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "Comments", "by Lado"
+            VALUE "CompanyName", "주식회사 엔씨피"
+            VALUE "FileDescription", "Dimension ObjectARX application"
+            VALUE "FileVersion", "9, 0, 0, 16"
+            VALUE "InternalName", "Dimension"
+            VALUE "LegalCopyright", "Copyright 2002"
+            VALUE "OriginalFilename", "CpDimension.irx"
+            VALUE "ProductName", "Cadpower 2026"
+            VALUE "ProductVersion", "10, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_DIM_MAIN DIALOGEX 0, 0, 267, 345
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "치수 그리기"
+FONT 9, "굴림", 0, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,157,80,51,15
+    PUSHBUTTON      "취소",IDCANCEL,211,80,51,15
+    CONTROL         "Tab2",IDC_TAB_MAIN,"SysTabControl32",TCS_RAGGEDRIGHT,5,5,257,51,WS_EX_ACCEPTFILES | WS_EX_STATICEDGE
+    CONTROL         "",IDC_METHOD_RADIO1,"Button",BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE | WS_GROUP,10,23,29,28
+    CONTROL         "",IDC_METHOD_RADIO2,"Button",BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE,40,23,29,28
+    CONTROL         "",IDC_METHOD_RADIO3,"Button",BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE,70,23,29,28
+    CONTROL         "",IDC_METHOD_RADIO4,"Button",BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE,100,23,29,28
+    CONTROL         "",IDC_METHOD_RADIO5,"Button",BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE,130,23,29,28
+    CONTROL         "",IDC_METHOD_RADIO6,"Button",BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE,160,23,29,28
+    CONTROL         "",IDC_METHOD_RADIO7,"Button",BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE,190,23,29,28
+    CONTROL         "",IDC_METHOD_RADIO8,"Button",BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE,220,23,29,28
+    PUSHBUTTON      "변경사항 저장",IDC_APPLY_BTN,158,135,95,13,BS_VCENTER | BS_FLAT
+    CONTROL         202,IDC_STATIC,"Static",SS_BITMAP | WS_BORDER,13,139,133,92,WS_EX_STATICEDGE
+    PUSHBUTTON      "삭 제",IDC_DIMSTYLE_DEL,185,109,31,12,BS_FLAT
+    PUSHBUTTON      "개명",IDC_DIMSTYLE_REN,222,109,31,12,BS_FLAT
+    PUSHBUTTON      "...",IDC_DIMSTYLE_DDIM,124,109,14,12
+    PUSHBUTTON      "추 가",IDC_DIMSTYLE_ADD,146,109,33,12,BS_FLAT
+    COMBOBOX        IDC_DIMSTYLE_COMBO,12,109,108,131,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_SAME_ARROW_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,159,154,8,9
+    LTEXT           "문자유형:",IDC_STATIC,13,235,33,8,SS_CENTERIMAGE
+    LTEXT           "크기-A:",IDC_STATIC,13,255,25,11,SS_CENTERIMAGE
+    LTEXT           "간격-C:",IDC_STATIC,13,269,25,11,SS_CENTERIMAGE
+    LTEXT           "치 수  문 자:",IDC_STATIC,13,291,40,8
+    LTEXT           "치   수    선:",IDC_STATIC,13,305,40,8
+    LTEXT           "치수 보조선:",IDC_STATIC,13,319,40,8
+    CONTROL         "",IDC_TEXT_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,55,287,91,14
+    CONTROL         "",IDC_LINE_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,55,301,91,14
+    CONTROL         "",IDC_ASSIST_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,55,317,91,14
+    COMBOBOX        IDC_TEXTSTYLE_COMBO,47,233,98,97,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "...",IDC_TEXTSTYLE,145,233,13,12,NOT WS_VISIBLE | WS_DISABLED
+    EDITTEXT        IDC_GAB_A,42,253,33,12,ES_RIGHT | ES_AUTOHSCROLL
+    LTEXT           "간격-B:",IDC_STATIC,84,255,25,11,SS_CENTERIMAGE
+    EDITTEXT        IDC_GAB_B,113,253,33,12,ES_RIGHT | ES_AUTOHSCROLL
+    LTEXT           "화살 크기-F,G,I",IDC_STATIC,156,199,53,8
+    LTEXT           "너비 비율-E,H,J",IDC_STATIC,156,187,53,8
+    EDITTEXT        IDC_BLOCK_HEIGHT,215,197,38,12,ES_RIGHT | ES_AUTOHSCROLL
+    EDITTEXT        IDC_BLOCK_WIDTH,215,185,38,12,ES_RIGHT | ES_AUTOHSCROLL
+    EDITTEXT        IDC_FIX_LENGTH_EDIT,235,296,18,12,ES_RIGHT | ES_AUTOHSCROLL
+    EDITTEXT        IDC_SCALE,215,217,38,12,ES_RIGHT | ES_AUTOHSCROLL
+    EDITTEXT        IDC_SOSU_NUM,225,244,28,12,ES_RIGHT | ES_AUTOHSCROLL
+    LTEXT           "간격-D:",IDC_STATIC,84,269,25,11,SS_CENTERIMAGE
+    EDITTEXT        IDC_GAB_C,42,267,33,12,ES_RIGHT | ES_AUTOHSCROLL
+    CONTROL         "치수문자 생성방향 고정",IDC_UP_CHECK,"Button",BS_AUTO3STATE | WS_TABSTOP,157,280,88,9
+    CONTROL         "천단위 표시( , ) 사용",IDC_COMMA_CHECK,"Button",BS_AUTO3STATE | WS_TABSTOP,157,268,83,9
+    CONTROL         "미터 배율 지정",IDC_MITER_CHECK,"Button",BS_AUTO3STATE | WS_TABSTOP,157,256,64,9
+    CONTROL         "소수점 자리 지정",IDC_SOSU_CHECK,"Button",BS_AUTO3STATE | WS_TABSTOP,157,244,63,9
+    LTEXT           "치수 유형 축척",IDC_STATIC,157,219,47,9
+    EDITTEXT        IDC_GAB_D,113,267,33,12,ES_RIGHT | ES_AUTOHSCROLL
+    CONTROL         "분해된 치수 그리기",IDC_EXPLODE_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,157,322,88,9
+    CONTROL         "치수보조선 기준점 지정",IDC_BASE_DRAW_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,157,311,86,9
+    CONTROL         "치수보조선 길이지정",IDC_FIX_LENGTH_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,157,299,74,9
+    CONTROL         "수평",IDC_OPTION_RADIO1,"Button",BS_AUTORADIOBUTTON | WS_GROUP,17,62,25,11
+    CONTROL         "수직",IDC_OPTION_RADIO2,"Button",BS_AUTORADIOBUTTON,46,62,25,11
+    CONTROL         "경사",IDC_OPTION_RADIO3,"Button",BS_AUTORADIOBUTTON,75,62,25,11
+    CONTROL         "위쪽",IDC_OPTION_RADIO4,"Button",BS_AUTORADIOBUTTON | WS_GROUP,119,62,25,11
+    CONTROL         "아래쪽",IDC_OPTION_RADIO5,"Button",BS_AUTORADIOBUTTON,151,62,32,11
+    CONTROL         "수동",IDC_OPTION_RADIO6,"Button",BS_AUTORADIOBUTTON | WS_GROUP,199,62,25,11
+    CONTROL         "자동",IDC_OPTION_RADIO7,"Button",BS_AUTORADIOBUTTON,228,62,25,11
+    CONTROL         "DDSTART 축척",IDC_BYCPSCALE_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,157,232,60,9
+    EDITTEXT        IDC_CPSCALE_EDIT,225,230,28,12,ES_RIGHT | ES_AUTOHSCROLL
+    COMBOBOX        IDC_COMBO_ARROW1,171,152,83,217,CBS_DROPDOWNLIST | CBS_OWNERDRAWVARIABLE | CBS_HASSTRINGS | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_ARROW2,171,168,83,214,CBS_DROPDOWNLIST | CBS_OWNERDRAWVARIABLE | CBS_HASSTRINGS | WS_VSCROLL | WS_TABSTOP
+    GROUPBOX        "",IDC_STATIC,5,125,257,211
+    GROUPBOX        "치수 유형 및 설정",IDC_STATIC,5,97,257,33
+    GROUPBOX        "",IDC_STATIC,5,51,257,27
+END
+
+IDD_D_LAYER_SELECT DIALOG  0, 0, 107, 155
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "레이어 선택"
+FONT 9, "굴림"
+BEGIN
+    DEFPUSHBUTTON   "실행",IDOK,63,135,40,13
+    PUSHBUTTON      "개체 선택",IDC_ENTITY_SEL,3,135,13,13,BS_BITMAP
+    PUSHBUTTON      "",IDC_ENTITY_UNSEL,17,135,13,13,BS_BITMAP
+    PUSHBUTTON      "",IDC_ENTITY_SEL_ALL,31,135,13,13,BS_BITMAP
+    PUSHBUTTON      "",IDC_ENTITY_UNSEL_ALL,45,135,13,13,BS_BITMAP
+    CONTROL         "List1",IDC_LAYERLIST,"SysListView32",LVS_REPORT | LVS_SINGLESEL | LVS_SHOWSELALWAYS | LVS_SORTASCENDING | LVS_NOCOLUMNHEADER | WS_BORDER | WS_TABSTOP,3,3,99,126
+END
+
+IDD_DRS_DIALOG DIALOGEX 0, 0, 439, 292
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "중심선 그리기"
+FONT 9, "굴림", 0, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "확    인",IDOK,271,80,76,14
+    PUSHBUTTON      "취    소",IDCANCEL,352,80,76,14
+    CONTROL         "치수선 / 모듈 풍선 그리기",IDC_DIMDRAW_CHK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,100,80,133,14
+    LTEXT           "",IDC_STATIC,8,98,419,183,NOT WS_GROUP,WS_EX_STATICEDGE
+    EDITTEXT        IDC_CENEXT,353,150,51,12,ES_RIGHT | ES_AUTOHSCROLL
+    EDITTEXT        IDC_ASSIST,353,166,51,12,ES_RIGHT | ES_AUTOHSCROLL
+    EDITTEXT        IDC_GAB,353,181,51,12,ES_RIGHT | ES_AUTOHSCROLL
+    LTEXT           "BYLAYER",IDC_CEN_STATIC,356,221,40,12,SS_CENTERIMAGE
+    LTEXT           "BYLAYER",IDC_TXT_STATIC,356,237,40,12,SS_CENTERIMAGE
+    LTEXT           "BYLAYER",IDC_SYM_STATIC,356,252,40,12,SS_CENTERIMAGE
+    PUSHBUTTON      "",IDC_PREVIEW,8,14,85,68,BS_BITMAP | NOT WS_TABSTOP
+    CONTROL         "상부 ",IDC_TOP_CHK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,100,19,29,11
+    CONTROL         "하부 ",IDC_BTM_CHK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,100,33,31,11
+    CONTROL         "좌측",IDC_LT_CHK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,100,46,31,14
+    CONTROL         "우측",IDC_RT_CHK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,100,60,31,14
+    EDITTEXT        IDC_TOP_EDIT,132,19,137,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_BTM_EDIT,132,33,137,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_LT_EDIT,132,47,137,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_RT_EDIT,132,61,137,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_TOP_SUM_EDIT,274,19,42,12,ES_CENTER | ES_AUTOHSCROLL | ES_READONLY | NOT WS_TABSTOP
+    EDITTEXT        IDC_BTM_SUM_EDIT,274,33,42,12,ES_CENTER | ES_AUTOHSCROLL | ES_READONLY | NOT WS_TABSTOP
+    EDITTEXT        IDC_LT_SUM_EDIT,274,47,42,12,ES_CENTER | ES_AUTOHSCROLL | ES_READONLY | NOT WS_TABSTOP
+    EDITTEXT        IDC_RT_SUM_EDIT,274,61,42,12,ES_CENTER | ES_AUTOHSCROLL | ES_READONLY | NOT WS_TABSTOP
+    CONTROL         "",IDC_TOP_SYM_CHK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,320,17,7,14
+    CONTROL         "",IDC_BTM_SYM_CHK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,320,32,7,14
+    CONTROL         "",IDC_LT_SYM_CHK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,320,45,7,14
+    CONTROL         "",IDC_RT_SYM_CHK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,320,59,7,14
+    COMBOBOX        IDC_TOP_SYM_COMBO,332,19,63,111,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_BTM_SYM_COMBO,332,33,63,117,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_LT_SYM_COMBO,332,47,63,100,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_RT_SYM_COMBO,332,61,63,112,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_TOP_ANG_EDIT,400,19,28,12,ES_RIGHT | ES_AUTOHSCROLL
+    EDITTEXT        IDC_BTM_ANG_EDIT,400,33,28,12,ES_RIGHT | ES_AUTOHSCROLL
+    EDITTEXT        IDC_LT_ANG_EDIT,400,47,28,12,ES_RIGHT | ES_AUTOHSCROLL
+    EDITTEXT        IDC_RT_ANG_EDIT,400,61,28,12,ES_RIGHT | ES_AUTOHSCROLL
+    CTEXT           "주 열 간 격",IDC_STATIC,132,6,137,12,SS_CENTERIMAGE | SS_SUNKEN
+    CTEXT           "합계",IDC_STATIC,274,6,42,12,SS_CENTERIMAGE | SS_SUNKEN
+    CTEXT           "축열부호",IDC_STATIC,332,6,63,12,SS_CENTERIMAGE | SS_SUNKEN
+    CTEXT           "문자각",IDC_STATIC,400,6,28,12,SS_CENTERIMAGE | SS_SUNKEN
+    CONTROL         902,IDC_STATIC,"Static",SS_BITMAP | SS_CENTERIMAGE | SS_REALSIZEIMAGE | WS_TABSTOP,17,113,110,153,WS_EX_STATICEDGE
+    LTEXT           "중심선",IDC_STATIC,147,221,40,12,SS_CENTERIMAGE
+    LTEXT           "글   자",IDC_STATIC,147,237,40,12,SS_CENTERIMAGE
+    LTEXT           "부   호",IDC_STATIC,147,252,40,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_CENCOMBO,196,221,89,100,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_TXTCOMBO,196,237,89,120,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_SYMCOMBO,196,252,89,101,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_CEN_COLOR,"Button",BS_OWNERDRAW | BS_CENTER | BS_VCENTER | WS_TABSTOP,304,221,36,12
+    CONTROL         "",IDC_TXT_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,304,236,36,12
+    CONTROL         "",IDC_SYM_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,304,252,36,11
+    LTEXT           "지름(A)",IDC_STATIC,149,150,40,12,SS_CENTERIMAGE
+    LTEXT           "길이(B) ",IDC_STATIC,149,166,40,12,SS_CENTERIMAGE
+    LTEXT           "문자 유형",IDC_STATIC,149,118,40,12,SS_CENTERIMAGE
+    LTEXT           "글자 크기 ",IDC_STATIC,149,181,40,12,SS_CENTERIMAGE
+    LTEXT           "중심선 내민길이(D) ",IDC_STATIC,270,150,72,12,SS_CENTERIMAGE
+    LTEXT           "치수보조선 길이(E) ",IDC_STATIC,270,166,71,12,SS_CENTERIMAGE
+    LTEXT           "이격거리(F) ",IDC_STATIC,270,181,43,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_TXTSTY_COMBO,198,118,89,68,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_SYMDIA,198,150,51,12,ES_RIGHT | ES_AUTOHSCROLL
+    EDITTEXT        IDC_SYMLEN,198,166,51,12,ES_RIGHT | ES_AUTOHSCROLL
+    EDITTEXT        IDC_SYMTXTHEIGHT,198,181,51,12,ES_RIGHT | ES_AUTOHSCROLL
+    COMBOBOX        IDC_DIMSTY_COMBO,198,134,89,68,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    GROUPBOX        "도면층 및 색상 설정",IDC_STATIC,136,207,282,65
+    GROUPBOX        "문자유형 및 간격 설정",IDC_STATIC,136,105,282,95
+    LTEXT           "치수 유형",IDC_STATIC,149,134,40,12,SS_CENTERIMAGE
+END
+
+IDD_MODULE_DIM_CALC_DLG DIALOG  0, 0, 115, 206
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "안목치수 설정"
+FONT 9, "굴림"
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,8,187,47,13
+    PUSHBUTTON      "취소",IDCANCEL,61,187,47,13
+    EDITTEXT        IDC_A_EDIT,36,117,61,11,ES_CENTER | ES_AUTOHSCROLL
+    EDITTEXT        IDC_B_EDIT,36,131,61,11,ES_CENTER | ES_AUTOHSCROLL
+    CONTROL         "",IDC_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,17,147,35,13
+    CONTROL         "보조선 생성",IDC_CHK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,17,165,80,9
+    CONTROL         602,IDC_STATIC,"Static",SS_BITMAP,8,6,99,103
+    GROUPBOX        "보조선 설정",IDC_STATIC,8,105,99,77
+    LTEXT           "A",IDC_STATIC,17,118,9,7
+    LTEXT           "B",IDC_STATIC,17,133,9,7
+    CTEXT           "BYLAYER",IDC_COLOR_STATIC,55,150,40,7,SS_CENTERIMAGE
+END
+
+IDD_MODULE_SETUP_DLG DIALOG  0, 0, 235, 112
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "모듈 설정"
+FONT 9, "굴림"
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,120,87,48,13
+    PUSHBUTTON      "취소",IDCANCEL,178,87,48,13
+    EDITTEXT        IDC_RADIUS,168,6,57,11,ES_CENTER | ES_AUTOHSCROLL
+    EDITTEXT        IDC_LENGTH,168,23,57,11,ES_CENTER | ES_AUTOHSCROLL
+    CONTROL         "",IDC_COLOR_BTN,"Button",BS_OWNERDRAW | WS_TABSTOP,168,38,57,13
+    COMBOBOX        IDC_LAYER_COMBO,168,53,57,167,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "위치(P)",IDC_FIX_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,120,72,44,9
+    EDITTEXT        IDC_POS,168,70,57,11,ES_CENTER | ES_AUTOHSCROLL
+    LTEXT           "지   름(D) ",IDC_STATIC,120,8,37,9
+    LTEXT           "길   이(L) ",IDC_STATIC,120,25,36,9
+    LTEXT           "색      상 ",IDC_STATIC,120,41,35,9
+    LTEXT           "레  이  어 ",IDC_STATIC,120,56,36,9
+    CONTROL         652,IDC_STATIC,"Static",SS_BITMAP,8,6,23,19
+END
+
+IDD_BUBBLE_DLG DIALOG  0, 0, 265, 136
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "풍선 설정"
+FONT 9, "굴림"
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,113,108,64,13
+    PUSHBUTTON      "취소",IDCANCEL,186,108,64,13
+    EDITTEXT        IDC_SYM_DIA,196,14,47,11,ES_CENTER | ES_AUTOHSCROLL
+    EDITTEXT        IDC_SYM_LEN,196,30,47,11,ES_CENTER | ES_AUTOHSCROLL
+    COMBOBOX        IDC_TXT_COMBO,167,45,76,68,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_SYM_TXTHEIGHT,196,61,47,11,ES_CENTER | ES_AUTOHSCROLL
+    CONTROL         "위치(D) ",IDC_POS_CHK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,123,79,47,9
+    EDITTEXT        IDC_POS_EDIT,196,77,47,11,ES_CENTER | ES_AUTOHSCROLL
+    LTEXT           "지름(A) ",IDC_STATIC,122,15,29,8
+    GROUPBOX        "",IDC_STATIC,113,3,137,94
+    LTEXT           "길이(B) ",IDC_STATIC,122,31,28,8
+    LTEXT           "글자(C) ",IDC_STATIC,122,47,29,8
+    LTEXT           "글자 크기 ",IDC_STATIC,122,63,36,8
+    CONTROL         802,IDC_STATIC,"Static",SS_BITMAP,8,6,23,19
+END
+
+IDD_DIALOG_INPUTBOX DIALOG  0, 0, 283, 71
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "입력 상자"
+FONT 9, "굴림"
+BEGIN
+    EDITTEXT        IDC_EDIT_INPUTBOX,31,28,225,12,ES_AUTOHSCROLL
+    DEFPUSHBUTTON   "확인",IDOK,130,46,58,13
+    PUSHBUTTON      "취소",IDCANCEL,197,46,58,13
+    LTEXT           "이름 : ",IDC_STATIC_INPUTBOX,31,12,225,12,SS_CENTERIMAGE
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_DIM_MAIN, DIALOG
+    BEGIN
+        BOTTOMMARGIN, 341
+    END
+
+    IDD_D_LAYER_SELECT, DIALOG
+    BEGIN
+        LEFTMARGIN, 3
+        RIGHTMARGIN, 89
+        TOPMARGIN, 3
+    END
+
+    IDD_DRS_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 376
+        TOPMARGIN, 3
+    END
+
+    IDD_MODULE_DIM_CALC_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 92
+        TOPMARGIN, 7
+    END
+
+    IDD_MODULE_SETUP_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 195
+        TOPMARGIN, 7
+    END
+
+    IDD_BUBBLE_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 221
+        TOPMARGIN, 7
+    END
+
+    IDD_DIALOG_INPUTBOX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 239
+        TOPMARGIN, 7
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_MET11               BITMAP                  "res\\met11.bmp"
+IDB_MET12               BITMAP                  "res\\met12.bmp"
+IDB_MET13               BITMAP                  "res\\met13.bmp"
+IDB_MET14               BITMAP                  "res\\met14.bmp"
+IDB_MET15               BITMAP                  "res\\met15.bmp"
+IDB_MET16               BITMAP                  "res\\met16.bmp"
+IDB_MET17               BITMAP                  "res\\met17.bmp"
+IDB_MET21               BITMAP                  "res\\met18.bmp"
+IDB_MET22               BITMAP                  "res\\met22.bmp"
+IDB_MET23               BITMAP                  "res\\met23.bmp"
+IDB_MET24               BITMAP                  "res\\met24.bmp"
+IDB_MET25               BITMAP                  "res\\met25.bmp"
+IDB_MET26               BITMAP                  "res\\met26.bmp"
+IDB_MET27               BITMAP                  "res\\met27.bmp"
+IDB_ARROW1              BITMAP                  "res\\arrow1.bmp"
+IDB_ARROW2              BITMAP                  "res\\arrow2.bmp"
+IDB_ARROW3              BITMAP                  "res\\arrow3.bmp"
+IDB_ARROW4              BITMAP                  "res\\arrow4.bmp"
+IDB_STATEICONS          BITMAP                  "res\\stateicon0.bmp"
+IDB_ENTITY_SELECT       BITMAP                  "res\\EntSel.bmp"
+IDB_ENTITY_SELECT_ALL   BITMAP                  "res\\entselAll.bmp"
+IDB_ENTITY_UNSELECT     BITMAP                  "res\\EntUnSel.bmp"
+IDB_ENTITY_UNSELECT_ALL BITMAP                  "res\\entunSelAll.bmp"
+IDB_HOUSE               BITMAP                  "res\\house.bmp"
+IDB_OFFICE              BITMAP                  "res\\office.bmp"
+IDB_MCASSIST            BITMAP                  "res\\mcassist.bmp"
+IDB_INFORMATION         BITMAP                  "res\\information.bmp"
+IDB_DRS_SETUP           BITMAP                  "res\\drssetup.bmp"
+IDB_COMMENT             BITMAP                  "res\\comment.bmp"
+IDB_MET18               BITMAP                  "res\\bmp00001.bmp"
+IDB_MET28               BITMAP                  "res\\met28.bmp"
+IDB_BUBBLE              BITMAP                  "res\\bubble.bmp"
+IDB_DRS_SETUP1          BITMAP                  "res\\drs_setup.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog Info
+//
+
+IDD_DRS_DIALOG DLGINIT
+BEGIN
+    IDC_TOP_SYM_COMBO, 0x403, 9, 0
+0x3158, 0x582c, 0x2c32, 0x3358, "\000" 
+    IDC_TOP_SYM_COMBO, 0x403, 9, 0
+0x3358, 0x582c, 0x2c32, 0x3158, "\000" 
+    IDC_TOP_SYM_COMBO, 0x403, 9, 0
+0x3159, 0x592c, 0x2c32, 0x3359, "\000" 
+    IDC_TOP_SYM_COMBO, 0x403, 9, 0
+0x3359, 0x592c, 0x2c32, 0x3159, "\000" 
+    IDC_TOP_SYM_COMBO, 0x403, 6, 0
+0x2c31, 0x2c32, 0x0033, 
+    IDC_TOP_SYM_COMBO, 0x403, 6, 0
+0x2c33, 0x2c32, 0x0031, 
+    IDC_TOP_SYM_COMBO, 0x403, 6, 0
+0x2c41, 0x2c42, 0x0043, 
+    IDC_TOP_SYM_COMBO, 0x403, 6, 0
+0x2c43, 0x2c42, 0x0041, 
+    IDC_BTM_SYM_COMBO, 0x403, 9, 0
+0x3158, 0x582c, 0x2c32, 0x3358, "\000" 
+    IDC_BTM_SYM_COMBO, 0x403, 9, 0
+0x3358, 0x582c, 0x2c32, 0x3158, "\000" 
+    IDC_BTM_SYM_COMBO, 0x403, 9, 0
+0x3159, 0x592c, 0x2c32, 0x3359, "\000" 
+    IDC_BTM_SYM_COMBO, 0x403, 9, 0
+0x3359, 0x592c, 0x2c32, 0x3159, "\000" 
+    IDC_BTM_SYM_COMBO, 0x403, 6, 0
+0x2c31, 0x2c32, 0x0033, 
+    IDC_BTM_SYM_COMBO, 0x403, 6, 0
+0x2c33, 0x2c32, 0x0031, 
+    IDC_BTM_SYM_COMBO, 0x403, 6, 0
+0x2c41, 0x2c42, 0x0043, 
+    IDC_BTM_SYM_COMBO, 0x403, 6, 0
+0x2c43, 0x2c42, 0x0041, 
+    IDC_LT_SYM_COMBO, 0x403, 9, 0
+0x3158, 0x582c, 0x2c32, 0x3358, "\000" 
+    IDC_LT_SYM_COMBO, 0x403, 9, 0
+0x3358, 0x582c, 0x2c32, 0x3158, "\000" 
+    IDC_LT_SYM_COMBO, 0x403, 9, 0
+0x3159, 0x592c, 0x2c32, 0x3359, "\000" 
+    IDC_LT_SYM_COMBO, 0x403, 9, 0
+0x3359, 0x592c, 0x2c32, 0x3159, "\000" 
+    IDC_LT_SYM_COMBO, 0x403, 6, 0
+0x2c31, 0x2c32, 0x0033, 
+    IDC_LT_SYM_COMBO, 0x403, 6, 0
+0x2c33, 0x2c32, 0x0031, 
+    IDC_LT_SYM_COMBO, 0x403, 6, 0
+0x2c41, 0x2c42, 0x0043, 
+    IDC_LT_SYM_COMBO, 0x403, 6, 0
+0x2c43, 0x2c42, 0x0041, 
+    IDC_RT_SYM_COMBO, 0x403, 9, 0
+0x3158, 0x582c, 0x2c32, 0x3358, "\000" 
+    IDC_RT_SYM_COMBO, 0x403, 9, 0
+0x3358, 0x582c, 0x2c32, 0x3158, "\000" 
+    IDC_RT_SYM_COMBO, 0x403, 9, 0
+0x3159, 0x592c, 0x2c32, 0x3359, "\000" 
+    IDC_RT_SYM_COMBO, 0x403, 9, 0
+0x3359, 0x592c, 0x2c32, 0x3159, "\000" 
+    IDC_RT_SYM_COMBO, 0x403, 6, 0
+0x2c31, 0x2c32, 0x0033, 
+    IDC_RT_SYM_COMBO, 0x403, 6, 0
+0x2c33, 0x2c32, 0x0031, 
+    IDC_RT_SYM_COMBO, 0x403, 6, 0
+0x2c41, 0x2c42, 0x0043, 
+    IDC_RT_SYM_COMBO, 0x403, 6, 0
+0x2c43, 0x2c42, 0x0041, 
+    0
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+Z_NONE                  ICON                    "res\\Z_NONE.ico"
+Z_DOT                   ICON                    "res\\Z_DOT.ico"
+Z_TICK                  ICON                    "res\\Z_TICK.ico"
+Z_ARROW                 ICON                    "res\\Z_ARROW.ico"
+CLOSEDFILLED            ICON                    "res\\ClosedFilled.ico"
+CLOSEDBLANK             ICON                    "res\\ClosedBlank.ico"
+CLOSED                  ICON                    "res\\Closed.ico"
+DOT                     ICON                    "res\\Dot.ico"
+ARCHTICK                ICON                    "res\\ArchTick.ico"
+OBLIQUE                 ICON                    "res\\Oblique.ico"
+OPEN                    ICON                    "res\\Open.ico"
+ORIGIN                  ICON                    "res\\Origin.ico"
+ORIGIN2                 ICON                    "res\\Origin2.ico"
+OPEN90                  ICON                    "res\\Open90.ico"
+OPEN30                  ICON                    "res\\Open30.ico"
+DOTSMALL                ICON                    "res\\DotSmall.ico"
+DOTBLANK                ICON                    "res\\DotBlank.ico"
+SMALL                   ICON                    "res\\Small.ico"
+BOXBLANK                ICON                    "res\\BoxBlank.ico"
+BOXFILLED               ICON                    "res\\BoxFilled.ico"
+DATUMBLANK              ICON                    "res\\DatumBlank.ico"
+DATUMFILLED             ICON                    "res\\DatumFilled.ico"
+INTEGRAL                ICON                    "res\\Integral.ico"
+NONE                    ICON                    "res\\None.ico"
+ETC                     ICON                    "res\\Etc.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDS_PROJNAME            "Dimension"
+END
+
+#endif    // 한국어 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#include "res\Dimension.rc2" // non-Microsoft Visual C++ edited resources
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

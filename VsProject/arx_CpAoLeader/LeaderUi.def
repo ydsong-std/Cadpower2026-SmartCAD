@@ -1,0 +1,12 @@
+
+LIBRARY      "CpAoLeaderUi"
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+
+	LeaderDraw2
+	LeaderEdit
+	LeaderArrowAdd
+	LeaderArrowRem
+	LeaderArrowMod

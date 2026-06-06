@@ -1,0 +1,13 @@
+
+LIBRARY      "CpBlockMgr"
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+
+	BlockMgr
+	ModifyAttribute
+	ModifyBlockText
+	EraseAttribute
+	BlockModify
+	BlockExplodeModify

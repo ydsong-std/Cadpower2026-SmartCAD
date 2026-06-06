@@ -1,0 +1,133 @@
+//----------------------------------------------------------------------------
+//
+//   DOORTYPE.DCL   Version 1.0
+//
+//   Copyright (C) 1995/3 by Keystone
+//
+//----------------------------------------------------------------------------
+
+dcl_settings : default_dcl_settings { audit_level = 0; }
+door_type : dialog{
+  label="DOOR TYPE SELECT";
+  key = "type_label";
+  :row{
+    :image_button{
+      key="1";
+      color=0;
+      width=16;
+      aspect_ratio=0.75;
+      fixed_width=true;
+      allow_accept=true;
+    }
+    :image_button{
+      key="2";
+      color=0;
+      width=16;
+      aspect_ratio=0.75;
+      fixed_width=true;
+      allow_accept=true;
+    }
+    :image_button{
+      key="3";
+      color=0;
+      width=16;
+      aspect_ratio=0.75;
+      fixed_width=true;
+      allow_accept=true;
+    }
+    :image_button{
+      key="4";
+      color=0;
+      width=16;
+      aspect_ratio=0.75;
+      fixed_width=true;
+      allow_accept=true;
+    }
+  }
+  :row{
+    :image_button{
+      key="5";
+      color=0;
+      width=16;
+      aspect_ratio=0.75;
+      fixed_width=true;
+      allow_accept=true;
+    }
+    :image_button{
+      key="6";
+      color=0;
+      width=16;
+      aspect_ratio=0.75;
+      fixed_width=true;
+      allow_accept=true;
+    }
+    :image_button{
+      key="7";
+      color=0;
+      width=16;
+      aspect_ratio=0.75;
+      fixed_width=true;
+      allow_accept=true;
+    }
+    :image_button{
+      key="8";
+      color=0;
+      width=16;
+      aspect_ratio=0.75;
+      fixed_width=true;
+      allow_accept=true;
+    }
+  }
+  :row{
+    :image_button{
+      key="9";
+      color=0;
+      width=16;
+      aspect_ratio=0.75;
+      fixed_width=true;
+      allow_accept=true;
+    }
+    :image_button{
+      key="10";
+      color=0;
+      width=16;
+      aspect_ratio=0.75;
+      fixed_width=true;
+      allow_accept=true;
+    }
+    :image_button{
+      key="11";
+      color=0;
+      width=16;
+      aspect_ratio=0.75;
+      fixed_width=true;
+      allow_accept=true;
+    }
+    :image_button{
+      key="12";
+      color=0;
+      width=16;
+      aspect_ratio=0.75;
+      fixed_width=true;
+      allow_accept=true;
+    }
+  }
+  :row{
+    :text {
+      label = "              ";
+    }
+    :radio_button{
+      label="Detail";
+      key="sub_detail";
+    }
+    :radio_button{
+      label="Simple";
+      key="sub_simple";
+    }
+    :text {
+      label = "              ";
+    }
+  }
+  spacer_1;
+  ok_cancel;
+}

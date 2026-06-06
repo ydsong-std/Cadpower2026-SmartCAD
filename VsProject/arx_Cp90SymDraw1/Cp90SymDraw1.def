@@ -1,0 +1,14 @@
+; Cp90SymDraw1.def : Declares the module parameters for the DLL.
+
+LIBRARY      "Cp90SymDraw1"
+;DESCRIPTION  'Cp90SymDraw1 Windows Dynamic Link Library'
+
+EXPORTS
+    ; Explicit exports can go here
+	acrxEntryPoint
+	;_SetacrxPtp
+	acrxGetApiVersion
+	TagSymbolDraw
+	StructMarkDraw
+	WaterRibLineDraw
+

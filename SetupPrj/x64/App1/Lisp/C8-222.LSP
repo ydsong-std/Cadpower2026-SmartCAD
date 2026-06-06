@@ -1,0 +1,23 @@
+;; Automatic UCS change
+
+(defun c:3d_us ( / inp ux uy)
+   (cadpl)
+   (lisp_init)
+   (print ">> Automatic UCS change")
+   (setvar "cmdecho" 0)
+   (initget "P F B L R  ")
+   (if (not @us) (setq @us "P"))
+   (setq inp (getkword (strcat "\nPlan/Front/Back/Left/Right <" @us ">? : ")))
+   (if inp (setq @us inp))
+   (cond
+      ((= @us "P") (setq ux "1,0,0"  uy "0,1,0"))
+      ((= @us "F") (setq ux "1,0,0"  uy "0,0,1"))
+      ((= @us "B") (setq ux "-1,0,0" uy "0,0,1"))
+      ((= @us "L") (setq ux "0,-1,0" uy "0,0,1"))
+      ((= @us "R") (setq ux "0,1,0"  uy "0,0,1"))
+   )
+   (command "ucs" "w")
+   (command "ucs" "3" "0,0,0" ux uy)
+   (lisp_reco)
+   (princ)
+)

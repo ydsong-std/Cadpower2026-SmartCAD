@@ -1,0 +1,37 @@
+#ifdef _LT
+	//이전 환경 설정값 기억
+	AcDbObjectId oldlayerid;
+	int osmode;
+	oldlayerid = acdbCurDwg()->clayer(); //현재 레이어 기억....
+
+	struct resbuf rb;
+	ads_getvar("OSMODE", &rb);
+	osmode = rb.resval.rint;
+	rb.resval.rint = 0;
+	ads_setvar("OSMODE", &rb);//Osnap 모드 삭제
+
+	//setlayer("C29");
+	char buf[40];
+	strcpy(buf, LayerName);
+	Make_Clayer(buf);
+
+	ads_point ipt;
+	ads_point_set(asDblArray(InsertPt), ipt);
+	int rt = ads_command(RTSTR, "_insert", 
+		RTSTR, DwgPath, 
+		RTPOINT, ipt,
+		RTREAL, Scale,
+		RTREAL, Scale,
+		RTREAL, 0.0,
+		RTNONE);
+
+	//환경 설정 값 복원
+	acdbCurDwg()->setClayer(oldlayerid); //레이어 복원....
+	rb.resval.rint = osmode;
+	ads_setvar("OSMODE", &rb);//Osnap 모드 복원
+	rb.resval.rint = 1;
+
+	return (rt == RTNORM ? true : false);
+#else
+
+#endif

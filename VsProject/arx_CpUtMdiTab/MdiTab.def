@@ -1,0 +1,8 @@
+
+LIBRARY      "CpUtMdiTab"
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+
+	MDITab

@@ -1,0 +1,41 @@
+﻿  StdAfx.cpp
+  >> _ACR23 defined...
+  >> _CP2023X defined...
+  >> Automatically include library header & link with ../../@Bin/CpVersion/x64_Release_R22/CpVersion.lib
+  >> Automatically include library header & link with ../../@Bin/Common/x64_Release_R22/Common.lib
+  >> _CPARX defined...
+D:\02.Source\WorkSource\CadPower\2023\CP2023_SRC_CADIAN\VsProject\AcadStdafx.h(17,1): warning C4005: 'ads_command': 매크로 재정의
+C:\cadian\api-CADian2023\icarx\inc\adsmigr.h(25): message : 'ads_command'의 이전 정의를 참조하십시오.
+D:\02.Source\WorkSource\CadPower\2023\CP2023_SRC_CADIAN\VsProject\AcadStdafx.h(18,1): warning C4005: 'ads_cmd': 매크로 재정의
+C:\cadian\api-CADian2023\icarx\inc\adsmigr.h(26): message : 'ads_cmd'의 이전 정의를 참조하십시오.
+  >> Automatically include All Arx library header & link with AcadStdafx.h
+D:\02.Source\WorkSource\CadPower\2023\CP2023_SRC_CADIAN\VsProject\lib_CommonArx\common.h(193,2): warning C4091: 'typedef ': 변수를 선언하지 않으면 'CHK_SECTION_MODE' 왼쪽은 무시됩니다.
+  >> Automatically include library header & link with ../../@Bin/CommonArx/x64_Release_R22/CommonArx.lib
+  Cp90Hatch.cpp
+  FileRenameFunc.cpp
+D:\02.Source\WorkSource\CadPower\2023\CP2023_SRC_CADIAN\VsProject\arx_Cp90Hatch\FileRenameFunc.cpp(132,10): warning C4244: '초기화 중': 'INT_PTR'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\02.Source\WorkSource\CadPower\2023\CP2023_SRC_CADIAN\VsProject\arx_Cp90Hatch\FileRenameFunc.cpp(158,10): warning C4244: '초기화 중': 'INT_PTR'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  Had.cpp
+D:\02.Source\WorkSource\CadPower\2023\CP2023_SRC_CADIAN\VsProject\arx_Cp90Hatch\Had.cpp(600,11): warning C4101: 'temp' :참조되지 않은 지역 변수입니다.
+D:\02.Source\WorkSource\CadPower\2023\CP2023_SRC_CADIAN\VsProject\arx_Cp90Hatch\Had.cpp(1364,20): warning C4477: '_swprintf' : 서식 문자열 '%s'에 'wchar_t *' 형식의 인수가 필요하지만 variadic 인수 1의 형식이 'CString'입니다.
+  rxdebug.cpp
+  Wall.cpp
+  Wall_sub.cpp
+  코드를 생성하고 있습니다...
+Cp90Hatch.obj : warning LNK4197: 'acrxGetApiVersion' 내보내기가 여러 번 지정되었습니다. 첫째 사양을 사용합니다.
+FileRenameFunc.obj : warning LNK4197: 'acrxGetApiVersion' 내보내기가 여러 번 지정되었습니다. 첫째 사양을 사용합니다.
+Had.obj : warning LNK4197: 'acrxGetApiVersion' 내보내기가 여러 번 지정되었습니다. 첫째 사양을 사용합니다.
+rxdebug.obj : warning LNK4197: 'acrxGetApiVersion' 내보내기가 여러 번 지정되었습니다. 첫째 사양을 사용합니다.
+StdAfx.obj : warning LNK4197: 'acrxGetApiVersion' 내보내기가 여러 번 지정되었습니다. 첫째 사양을 사용합니다.
+Wall.obj : warning LNK4197: 'acrxGetApiVersion' 내보내기가 여러 번 지정되었습니다. 첫째 사양을 사용합니다.
+Wall_sub.obj : warning LNK4197: 'acrxGetApiVersion' 내보내기가 여러 번 지정되었습니다. 첫째 사양을 사용합니다.
+CommonArx.lib(Common.obj) : warning LNK4197: 'acrxGetApiVersion' 내보내기가 여러 번 지정되었습니다. 첫째 사양을 사용합니다.
+CommonArx.lib(CVar.obj) : warning LNK4197: 'acrxGetApiVersion' 내보내기가 여러 번 지정되었습니다. 첫째 사양을 사용합니다.
+CommonArx.lib(IsActiveCmd.obj) : warning LNK4197: 'acrxGetApiVersion' 내보내기가 여러 번 지정되었습니다. 첫째 사양을 사용합니다.
+CommonArx.lib(layer.obj) : warning LNK4197: 'acrxGetApiVersion' 내보내기가 여러 번 지정되었습니다. 첫째 사양을 사용합니다.
+CommonArx.lib(Tcs.obj) : warning LNK4197: 'acrxGetApiVersion' 내보내기가 여러 번 지정되었습니다. 첫째 사양을 사용합니다.
+CommonArx.lib(StdAfx.obj) : warning LNK4197: 'acrxGetApiVersion' 내보내기가 여러 번 지정되었습니다. 첫째 사양을 사용합니다.
+     D:\02.Source\WorkSource\CadPower\2023\CP2023_SRC_CADIAN\VsProject\@Bin\Cp90Hatch\x64_Release_R22_MT\Cp90Hatch.lib 라이브러리 및 D:\02.Source\WorkSource\CadPower\2023\CP2023_SRC_CADIAN\VsProject\@Bin\Cp90Hatch\x64_Release_R22_MT\Cp90Hatch.exp 개체를 생성하고 있습니다.
+Cp90Hatch.exp : warning LNK4070: /OUT: .EXP의 Cp90Hatch.dll 지시문이 'D:\02.Source\WorkSource\CadPower\2023\CP2023_SRC_CADIAN\VsProject\@Bin\Cp90Hatch\x64_Release_R22_MT\Cp90Hatch.arx' 출력 파일 이름과 다릅니다. 지시문이 무시됩니다.
+  Cp90Hatch.vcxproj -> D:\02.Source\WorkSource\CadPower\2023\CP2023_SRC_CADIAN\VsProject\@Bin\Cp90Hatch\x64_Release_R22_MT\Cp90Hatch.arx
+          1개 파일이 복사되었습니다.

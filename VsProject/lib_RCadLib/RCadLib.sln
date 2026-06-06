@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 9.00
+# Visual Studio 2005
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "RCadLib", "RCadLib\RCadLib.vcproj", "{853855D5-62B6-4E10-93AB-8F1B623A2602}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Release_R15|Win32 = Release_R15|Win32
+		Release_R15|x64 = Release_R15|x64
+		Release_R16|Win32 = Release_R16|Win32
+		Release_R16|x64 = Release_R16|x64
+		Release_R17|Win32 = Release_R17|Win32
+		Release_R17|x64 = Release_R17|x64
+		Release|Win32 = Release|Win32
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{853855D5-62B6-4E10-93AB-8F1B623A2602}.Release_R15|Win32.ActiveCfg = Release_R15|Win32
+		{853855D5-62B6-4E10-93AB-8F1B623A2602}.Release_R15|Win32.Build.0 = Release_R15|Win32
+		{853855D5-62B6-4E10-93AB-8F1B623A2602}.Release_R15|x64.ActiveCfg = Release_R15|Win32
+		{853855D5-62B6-4E10-93AB-8F1B623A2602}.Release_R16|Win32.ActiveCfg = Release_R16|Win32
+		{853855D5-62B6-4E10-93AB-8F1B623A2602}.Release_R16|Win32.Build.0 = Release_R16|Win32
+		{853855D5-62B6-4E10-93AB-8F1B623A2602}.Release_R16|x64.ActiveCfg = Release_R16|Win32
+		{853855D5-62B6-4E10-93AB-8F1B623A2602}.Release_R17|Win32.ActiveCfg = Release_R17|Win32
+		{853855D5-62B6-4E10-93AB-8F1B623A2602}.Release_R17|Win32.Build.0 = Release_R17|Win32
+		{853855D5-62B6-4E10-93AB-8F1B623A2602}.Release_R17|x64.ActiveCfg = Release_R17|Win32
+		{853855D5-62B6-4E10-93AB-8F1B623A2602}.Release|Win32.ActiveCfg = Release_R17|Win32
+		{853855D5-62B6-4E10-93AB-8F1B623A2602}.Release|Win32.Build.0 = Release_R17|Win32
+		{853855D5-62B6-4E10-93AB-8F1B623A2602}.Release|x64.ActiveCfg = Release_R15|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

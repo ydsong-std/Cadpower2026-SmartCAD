@@ -1,0 +1,299 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Korean resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 18, 1\r\n"
+    "#pragma code_page(949)\r\n"
+    "#endif //_WIN32\r\n"
+    "#include ""res\\UpdateFunc.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""l.kor\\afxres.rc""          // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\UpdateFunc.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ABOUTBOX DIALOG  0, 0, 235, 55
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "UpdateFunc 정보"
+FONT 9, "굴림"
+BEGIN
+    ICON            IDR_MAINFRAME,IDC_STATIC,11,17,20,20
+    LTEXT           "UpdateFunc 버전 1.0",IDC_STATIC,40,10,119,8,SS_NOPREFIX
+    LTEXT           "Copyright (C) 2004",IDC_STATIC,40,25,119,8
+    DEFPUSHBUTTON   "확인",IDOK,178,7,50,14,WS_GROUP
+END
+
+IDD_UPDATEFUNC_DIALOG DIALOGEX 0, 0, 271, 228
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_APPWINDOW
+CAPTION "라이브 업데이트 유틸리티"
+FONT 9, "굴림", 400, 0, 0x0
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,114,199,49,16
+    PUSHBUTTON      "취소",IDCANCEL,178,199,49,16
+    CONTROL         "라이브 업데이트 기능 활성화",IDC_CHK_ACTIVE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,93,137,108,12
+    EDITTEXT        IDC_EDT_FREQ,200,155,22,12,ES_AUTOHSCROLL
+    LTEXT           "최신 업데이트 확인 간격 : ",IDC_STATIC,106,155,88,12,SS_CENTERIMAGE
+    LTEXT           "일 마다",IDC_STATIC,228,155,27,12,SS_CENTERIMAGE
+    GROUPBOX        "환경 설정",IDC_STATIC,82,118,182,75
+    EDITTEXT        IDC_EDIT,82,62,182,47,ES_AUTOHSCROLL | ES_READONLY
+    LTEXT           "라이브 업데이트는 제품을 항상 최신의 상태로",IDC_STATIC,82,9,182,12,SS_CENTERIMAGE
+    LTEXT           "유지시켜 드리는 유틸리티 입니다.",IDC_STATIC,82,23,182,12,SS_CENTERIMAGE
+    LTEXT           "(※ 7 ~ 30 사이의 값을 입력하여 주세요)",IDC_STATIC,105,172,137,12,SS_CENTERIMAGE
+    LTEXT           "자동으로 실행되며, 단독실행시 환경설정만 가능합니다.",IDC_STATIC,82,42,182,12,SS_CENTERIMAGE
+    CONTROL         209,IDC_STATIC,"Static",SS_BITMAP,7,5,66,207
+END
+
+IDD_PROPPAGE1 DIALOGEX 0, 0, 266, 162
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "1"
+FONT 9, "굴림", 400, 0, 0x0
+BEGIN
+    LTEXT           "제품의 업데이트를 시작합니다.",IDC_STATIC,123,53,120,8,SS_CENTERIMAGE
+    LTEXT           "진행하려면 다음을 눌러주세요",IDC_STATIC,145,95,98,8,SS_CENTERIMAGE
+    LTEXT           "반드시, 실행중인 모든 프로그램을",IDC_STATIC,123,67,120,8,SS_CENTERIMAGE
+    LTEXT           "종료한후 진행해야 합니다.",IDC_STATIC,123,81,120,8,SS_CENTERIMAGE
+END
+
+IDD_PROPPAGE2 DIALOGEX 0, 0, 265, 152
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "2"
+FONT 9, "굴림", 400, 0, 0x0
+BEGIN
+    CONTROL         "동 의",IDC_RADIO_ACCEPT,"Button",BS_AUTORADIOBUTTON | WS_GROUP | WS_TABSTOP,42,119,117,11
+    CONTROL         "동 의  안 함",IDC_RADIO_DECLINE,"Button",BS_AUTORADIOBUTTON | WS_TABSTOP,42,133,89,11
+    EDITTEXT        IDC_EDIT_AGREEMENT,28,9,224,84,ES_MULTILINE | ES_READONLY | WS_VSCROLL
+    LTEXT           "※ 상기 약관에 동의 하여야만 진행이 가능합니다.",IDC_STATIC,35,102,166,16,SS_CENTERIMAGE
+END
+
+IDD_PROPPAGE3 DIALOGEX 0, 0, 271, 159
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "3"
+FONT 9, "굴림", 400, 0, 0x0
+BEGIN
+    CONTROL         "업데이트 내용보기",IDC_CHK_VIEWINFO,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,136,136,101,11
+    CONTROL         "Progress1",IDC_PRG_UPDATE,"msctls_progress32",WS_BORDER,136,105,114,9
+    CONTROL         "",IDC_CHK_PROC1,"Button",BS_AUTOCHECKBOX | BS_FLAT | WS_DISABLED,136,32,11,11
+    CONTROL         "",IDC_CHK_PROC2,"Button",BS_AUTOCHECKBOX | BS_FLAT | WS_DISABLED,136,48,11,11
+    CONTROL         "",IDC_CHK_PROC3,"Button",BS_AUTOCHECKBOX | BS_FLAT | WS_DISABLED,136,64,11,11
+    CONTROL         "",IDC_CHK_PROC4,"Button",BS_AUTOCHECKBOX | BS_FLAT | WS_DISABLED,136,80,11,11
+    LTEXT           "업데이트 대상 검토",IDC_STATIC,148,33,76,10,SS_CENTERIMAGE
+    LTEXT           "업데이트 파일 다운로드",IDC_STATIC,148,49,76,10,SS_CENTERIMAGE
+    LTEXT           "업데이트 파일 패치",IDC_STATIC,148,65,76,10,SS_CENTERIMAGE
+    LTEXT           "업데이트 완료",IDC_STATIC,148,81,76,10,SS_CENTERIMAGE
+END
+
+IDD_PROPPAGE4 DIALOGEX 0, 0, 233, 142
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "4"
+FONT 9, "굴림", 400, 0, 0x0
+BEGIN
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041204b0"
+        BEGIN
+            VALUE "CompanyName", "NCP co.,Ltd"
+            VALUE "FileDescription", "LiveUpd Application"
+            VALUE "FileVersion", "1, 0, 0, 1"
+            VALUE "InternalName", "LiveUpd"
+            VALUE "LegalCopyright", "Copyright(C) 2020 NCP.,Ltd. All Rights Reserved."
+            VALUE "OriginalFilename", "LiveUpd.dll"
+            VALUE "ProductName", "LiveUpd"
+            VALUE "ProductVersion", "1, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x412, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_ABOUTBOX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 228
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 48
+    END
+
+    IDD_UPDATEFUNC_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 264
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 221
+    END
+
+    IDD_PROPPAGE1, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 258
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 152
+    END
+
+    IDD_PROPPAGE2, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 252
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 144
+    END
+
+    IDD_PROPPAGE3, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 265
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 154
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_BITMAP1             BITMAP                  "res\\bitmap1.bmp"
+IDB_BITMAP2             BITMAP                  "res\\bitmap2.bmp"
+IDB_BITMAP3             BITMAP                  "res\\bitmap3.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDS_ABOUTBOX            "LiveUpdate 정보(&A)..."
+    IDS_PROPSHT_CAPTION     "Wizard"
+    IDS_HEADER_TITLE        " "
+    IDS_HEADER_SUB_TITLE    " "
+    IDS_CAPTION             "자동 업데이트 마법사"
+END
+
+STRINGTABLE 
+BEGIN
+    AFX_IDS_APP_TITLE       "자동 업데이트 마법사"
+END
+
+#endif    // Korean resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE 18, 1
+#pragma code_page(949)
+#endif //_WIN32
+#include "res\UpdateFunc.rc2"  // non-Microsoft Visual C++ edited resources
+#include "l.kor\afxres.rc"          // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

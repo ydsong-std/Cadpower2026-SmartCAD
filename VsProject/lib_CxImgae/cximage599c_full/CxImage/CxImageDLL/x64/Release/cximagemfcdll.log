@@ -1,0 +1,2 @@
+﻿  StdAfx.cpp
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\cximagedll\stdafx.cpp : fatal error C1041: 프로그램 데이터베이스 'C:\CADDEV\WORK_SOURCE\CP2019_SRC_LT_WORK\VsProject\lib_CxImgae\cximage599c_full\CxImage\CxImageDLL\Release\vc141.pdb'을(를) 열 수 없습니다. 여러 CL.EXE에서 동일한 .PDB 파일에 쓰는 경우 /FS를 사용하십시오.

@@ -1,0 +1,21 @@
+; Cp90Modify1.def : Declares the module parameters for the DLL.
+
+LIBRARY      "Cp90Modify1"
+;DESCRIPTION  'Cp90Modify1 Windows Dynamic Link Library'
+
+EXPORTS
+    ; Explicit exports can go here
+	acrxEntryPoint
+	;_SetacrxPtp
+	acrxGetApiVersion
+	ModifyTools
+	ModifyTools1
+	ModifyTools2
+	ModifyTools3
+	RecoverEntityTools
+	CenterLineExtend
+	CenterLineFillet
+	BoxCuttingEraseMove
+	ReferenceRotate
+
+

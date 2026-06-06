@@ -1,0 +1,241 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{90bda07b-37ec-43e4-8ecd-243ca44aa6e1}</UniqueIdentifier>
+      <Extensions>cpp;c;cxx;rc;def;r;odl;idl;hpj;bat</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{eafbd5f7-042e-4831-87cf-4570a088e46d}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{9c401768-b3b6-4c03-8a31-6423b5caf0ee}</UniqueIdentifier>
+      <Extensions>ico;cur;bmp;dlg;rc2;rct;bin;cnt;rtf;gif;jpg;jpeg;jpe</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\arxmfctmpl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CpLayerMgr.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\DocReactor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\GfxCategoryManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\GfxColumnManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\GfxHeaderCtrl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\GfxInCombo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\GfxInComboEdit.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\GfxInComboList.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\GfxInComboStatic.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\GfxInEdit.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\GfxListCtrl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\GfxListTip.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\GfxPopupMenu.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\LayerFunc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\LayerListDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\LayerMgrDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\LayerReactor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\LayerSelDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ListCtrlEX.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ResizingDialog.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\StdAfx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\CpLayerMgr.def">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\res\CpLayerMgr.rc2">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\delete.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\EntSel.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\entselAll.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\EntUnSel.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\entunSelAll.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\insert.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\layerchange.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\LayerCur.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\LayerCurr.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\layercurrent.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\LayerFreeze.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\layerfrozen.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\LayerImage.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\layerLock.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\LayerLock.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\layeroff.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\LayerOff.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\layeroffset.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\LayerOn.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\LayerOn.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\LayerThow.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\LayerUnLock.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\listmenu.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\offset.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stateicon0.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\toolbar1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="..\CpLayerMgr.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\DocReactor.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\GfxCategoryManager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\GfxColumnManager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\GfxHeaderCtrl.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\GfxInCombo.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\GfxInComboEdit.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\GfxInComboList.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\GfxInComboStatic.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\GfxInEdit.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\GfxListCtrl.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\GfxListTip.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\GfxPopupMenu.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\LayerFunc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\LayerListDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\LayerMgrDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\LayerReactor.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\LayerSelDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ListCtrlEX.H">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ResizingDialog.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\StdAfx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

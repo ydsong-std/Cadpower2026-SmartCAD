@@ -1,0 +1,251 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Korean resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#pragma code_page(1252)\r\n"
+    "#endif\r\n"
+    "#include ""res\\Default.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""afxres.rc""         // Standard components\r\n"
+    "#endif\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_SCALECHECKER DIALOGEX 0, 0, 230, 183
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "스케일 검사"
+FONT 9, "굴림"
+BEGIN
+    DEFPUSHBUTTON   "닫기",IDOK,167,153,50,14
+    CONTROL         "용지",IDC_PAPER_SET_R1,"Button",BS_AUTORADIOBUTTON | 
+                    WS_GROUP,119,21,29,10
+    COMBOBOX        IDC_PAGE_COMBO,150,19,67,69,CBS_DROPDOWNLIST | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "사용자 정의",IDC_PAPER_SET_R2,"Button",
+                    BS_AUTORADIOBUTTON,119,41,50,10
+    PUSHBUTTON      "<<",IDC_PICK,203,41,14,11
+    EDITTEXT        IDC_HSIZE2,132,54,24,12,ES_CENTER | ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    EDITTEXT        IDC_VSIZE2,168,54,24,12,ES_CENTER | ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    CONTROL         "가로",IDC_PAPER_DIR_R1,"Button",BS_AUTORADIOBUTTON | 
+                    WS_GROUP,130,101,29,10
+    CONTROL         "세로",IDC_PAPER_DIR_R2,"Button",BS_AUTORADIOBUTTON,179,
+                    101,29,10
+    EDITTEXT        IDC_HSIZE,49,136,24,12,ES_CENTER | ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    EDITTEXT        IDC_VSIZE,85,136,24,12,ES_CENTER | ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    EDITTEXT        IDC_SCALE_VALUE,85,155,24,12,ES_CENTER | ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    PUSHBUTTON      "",IDC_SCALE_LIST_B,110,154,13,13,BS_BITMAP,
+                    WS_EX_STATICEDGE
+    CONTROL         "",IDC_DRAW,"Button",BS_OWNERDRAW,12,13,90,90,
+                    WS_EX_STATICEDGE
+    LTEXT           "스케일",IDC_STATIC,12,156,26,12
+    LTEXT           "1   /",IDC_STATIC,54,155,19,13,SS_CENTERIMAGE
+    LTEXT           "건물 크기",IDC_STATIC,12,135,33,14,SS_CENTERIMAGE
+    LTEXT           "x",IDC_STATIC,77,138,8,8
+    LTEXT           "m",IDC_STATIC,112,139,8,8
+    LTEXT           "용지선",IDC_STATIC,12,108,23,8
+    LTEXT           "건물선",IDC_STATIC,58,108,24,8
+    CONTROL         "",IDC_PAPER_LINE,"Button",BS_OWNERDRAW,35,109,17,6
+    CONTROL         "",IDC_BUILDING_LINE,"Button",BS_OWNERDRAW,83,109,17,6
+    GROUPBOX        "용지 설정",IDC_STATIC,113,3,109,75
+    LTEXT           "x",IDC_STATIC,160,56,8,8
+    LTEXT           "mm",IDC_STATIC,196,57,14,8
+    GROUPBOX        "용지 방향",IDC_STATIC,113,83,109,39
+    GROUPBOX        "미리보기",IDC_STATIC,7,3,101,119
+    GROUPBOX        "",IDC_STATIC,7,123,216,51
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog Info
+//
+
+IDD_SCALECHECKER DLGINIT
+BEGIN
+    IDC_PAGE_COMBO, 0x403, 15, 0
+0x3041, 0x3828, 0x3134, 0x3178, 0x3831, 0x6d39, 0x296d, "\000" 
+    IDC_PAGE_COMBO, 0x403, 14, 0
+0x3141, 0x3528, 0x3439, 0x3878, 0x3134, 0x6d6d, 0x0029, 
+    IDC_PAGE_COMBO, 0x403, 14, 0
+0x3241, 0x3428, 0x3032, 0x3578, 0x3439, 0x6d6d, 0x0029, 
+    IDC_PAGE_COMBO, 0x403, 14, 0
+0x3341, 0x3228, 0x3739, 0x3478, 0x3032, 0x6d6d, 0x0029, 
+    IDC_PAGE_COMBO, 0x403, 14, 0
+0x3441, 0x3228, 0x3031, 0x3278, 0x3739, 0x6d6d, 0x0029, 
+    0
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO DISCARDABLE 
+BEGIN
+    IDD_SCALECHECKER, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 223
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 174
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_LIST                BITMAP  DISCARDABLE     "res\\list.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_SCALE_MENU MENU DISCARDABLE 
+BEGIN
+    POPUP "_POPUP_"
+    BEGIN
+        MENUITEM "10",                          IDM_10
+        MENUITEM "50",                          IDM_50
+        MENUITEM "100",                         IDM_100
+        MENUITEM "150",                         IDM_150
+        MENUITEM "200",                         IDM_200
+        MENUITEM "250",                         IDM_250
+    END
+END
+
+
+#ifndef _MAC
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 9,6,0,15
+ PRODUCTVERSION 10,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "Comments", "by Lado\0"
+            VALUE "CompanyName", "NCP co.\0"
+            VALUE "FileDescription", "ScaleChecker ARX\0"
+            VALUE "FileVersion", "9, 6, 0, 15\0"
+            VALUE "InternalName", "ScaleChecker\0"
+            VALUE "LegalCopyright", "Copyright (C) 1998\0"
+            VALUE "LegalTrademarks", "\0"
+            VALUE "OriginalFilename", "ScaleChecker.irx\0"
+            VALUE "PrivateBuild", "\0"
+            VALUE "ProductName", "CP\0"
+            VALUE "ProductVersion", "10, 0, 0, 1\0"
+            VALUE "SpecialBuild", "\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+#endif    // !_MAC
+
+#endif    // Korean resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE 9, 1
+#pragma code_page(1252)
+#endif
+#include "res\Default.rc2"  // non-Microsoft Visual C++ edited resources
+#include "afxres.rc"         // Standard components
+#endif
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

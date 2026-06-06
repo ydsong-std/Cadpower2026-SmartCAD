@@ -1,0 +1,9 @@
+C:\Dev\NewCadPower2016\VsProject\lib_LTX\lib_LTX\LTX SDK 4.7.3.3\LTSetup\LTSetup\Debug
+C:\Dev\NewCadPower2016\VsProject\lib_LTX\lib_LTX\LTX SDK 4.7.3.3\LTSetup\LTSetup.x64\Debug
+C:\Dev\NewCadPower2016\VsProject\lib_LTX\lib_LTX\LTX SDK 4.7.3.3\LTSetup\LTUninstall\Debug
+C:\Dev\NewCadPower2016\VsProject\lib_LTX\lib_LTX\LTX SDK 4.7.3.3\LTSetup\LTUninstall.x64\Debug
+C:\Dev\NewCadPower2016\VsProject\lib_LTX\lib_LTX\LTX SDK 4.8.3.2\Debug
+C:\Dev\NewCadPower2016\VsProject\lib_LTX\lib_LTX\LTX SDK 4.8.3.2\LTSetup\LTSetup\Debug
+C:\Dev\NewCadPower2016\VsProject\lib_LTX\lib_LTX\LTX SDK 4.8.3.2\LTSetup\LTUninstall\Debug
+C:\Dev\NewCadPower2016\VsProject\lib_LTX\LTX SDK 4.9.4.1\Debug
+C:\Dev\NewCadPower2016\VsProject\lib_LTX\LTX SDK 4.9.4.1\LTSetup\LTSetup\Debug

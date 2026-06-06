@@ -1,0 +1,21 @@
+
+LIBRARY      "CpStructure"
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+
+	FootListDraw
+	PileFootListDraw
+	ColumnListDraw
+	BeamGirderListDraw
+	SlabListDraw
+	WallListDraw
+	StairSymbolDraw
+	LevelDraw
+	FlatSlabDraw
+	HallDraw
+	RCStruct
+	RCStruct2
+	SlabLevelDraw
+	SymbolSelect

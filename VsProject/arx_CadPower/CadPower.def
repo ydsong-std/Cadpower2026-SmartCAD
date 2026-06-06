@@ -1,0 +1,7 @@
+
+LIBRARY      "CadPower"
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+

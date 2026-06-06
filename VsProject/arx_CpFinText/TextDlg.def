@@ -1,0 +1,12 @@
+; TextDlg.def : Declares the module parameters for the DLL.
+
+LIBRARY      "CpFinText"
+;DESCRIPTION  'CpFinText Windows Dynamic Link Library'
+
+EXPORTS
+    acrxEntryPoint
+    ;_SetacrxPtp
+    acrxGetApiVersion
+
+	FinText
+	FinTextStretch

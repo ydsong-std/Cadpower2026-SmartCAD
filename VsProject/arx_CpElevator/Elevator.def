@@ -1,0 +1,7 @@
+
+LIBRARY      "CpElevator"
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+	ElevatorDraw

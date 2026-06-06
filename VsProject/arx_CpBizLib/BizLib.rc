@@ -1,0 +1,182 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Korean resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#include ""res\\BizLib.rc2"" // non-Microsoft Visual C++ edited resources\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,15
+ PRODUCTVERSION 10,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "Comments", "by Lado"
+            VALUE "CompanyName", "주식회사 엔씨피"
+            VALUE "FileDescription", "BizLib ObjectARX application"
+            VALUE "FileVersion", "1, 0, 0, 15"
+            VALUE "InternalName", "BizLib"
+            VALUE "LegalCopyright", "Copyright 2003"
+            VALUE "OriginalFilename", "CpBizLib.irx"
+            VALUE "ProductName", "Cadpower 2026"
+            VALUE "ProductVersion", "10, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_DIALOG_BIZLIB DIALOGEX 0, 0, 511, 303
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "CP 상용 라이브러리"
+FONT 9, "굴림", 0, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,134,282,121,14
+    PUSHBUTTON      "취소",IDCANCEL,257,282,121,14
+    PUSHBUTTON      "기본 경로 바꾸기",IDC_BUTTON_PATH,7,6,122,14,0,WS_EX_CLIENTEDGE
+    CONTROL         "Tree1",IDC_TREE_DIR,"SysTreeView32",TVS_HASBUTTONS | TVS_HASLINES | TVS_DISABLEDRAGDROP | TVS_SHOWSELALWAYS | WS_BORDER | WS_TABSTOP,7,26,122,251
+    CONTROL         "",IDC_FRAME,"Static",SS_BLACKFRAME | NOT WS_VISIBLE,136,7,240,250
+    LTEXT           "",IDC_STATIC,136,255,240,17,0,WS_EX_STATICEDGE
+    CONTROL         "간단히",IDC_RADIO_LISTMODE1,"Button",BS_AUTORADIOBUTTON | BS_PUSHLIKE | WS_GROUP,137,258,120,14,WS_EX_STATICEDGE
+    CONTROL         "자세히",IDC_RADIO_LISTMODE2,"Button",BS_AUTORADIOBUTTON | BS_PUSHLIKE,256,258,120,14,WS_EX_STATICEDGE
+    COMBOBOX        IDC_COMBO_LAYER,418,160,81,104,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "ByLayer",IDC_BUTTON_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,418,180,80,13
+    EDITTEXT        IDC_EDIT_SCALEX,418,201,33,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_SCALEY,465,201,33,12,ES_AUTOHSCROLL
+    CONTROL         "회전각 ",IDC_CHECK_DIRECT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,391,220,33,12
+    EDITTEXT        IDC_EDIT_ANGLE,426,220,25,12,ES_AUTOHSCROLL
+    CONTROL         "벽속 삽입",IDC_CHECK_INTOWALL,"Button",BS_AUTOCHECKBOX | NOT WS_VISIBLE | WS_TABSTOP,457,220,41,12
+    EDITTEXT        IDC_EDIT_TONAME,437,240,61,12,ES_AUTOHSCROLL
+    CONTROL         "좌표점 입력",IDC_CHECK_RELPOINT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,390,260,93,12
+    EDITTEXT        IDC_EDIT_RELPOINT,390,275,108,12,ES_AUTOHSCROLL
+    LTEXT           "삽입후 블록명",IDC_STATIC,389,240,45,12,SS_CENTERIMAGE
+    GROUPBOX        "삽입 옵션",IDC_STATIC,382,146,123,150
+    LTEXT           "배   율 ",IDC_STATIC,392,200,22,14,SS_CENTERIMAGE
+    LTEXT           "도면층",IDC_STATIC,392,160,22,14,SS_CENTERIMAGE
+    LTEXT           "색   상",IDC_STATIC,392,180,22,14,SS_CENTERIMAGE
+    CONTROL         "List1",IDC_LIST_XRECORD,"SysListView32",LVS_REPORT | NOT WS_VISIBLE | WS_DISABLED | WS_BORDER | WS_TABSTOP,382,1,122,134
+    CTEXT           "X",IDC_STATIC,452,200,10,14,SS_CENTERIMAGE
+    CTEXT           "도면 상세 정보가 없습니다.",IDC_STATIC_NOREG,398,72,93,15,SS_CENTERIMAGE | NOT WS_VISIBLE
+    CONTROL         130,IDC_STATIC_PREVIEW,"Static",SS_BITMAP | SS_CENTERIMAGE | SS_REALSIZEIMAGE | WS_BORDER,387,10,113,128
+    CTEXT           "",IDC_STATIC_HPLINK,13,283,114,14,SS_CENTERIMAGE
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_BITMAP1             BITMAP                  "res\\bitmap1.bmp"
+NONE                    BITMAP                  "res\\none.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_DIALOG_BIZLIB, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 504
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 296
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDS_PROJNAME            "BizLib"
+END
+
+#endif    // Korean resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#include "res\BizLib.rc2" // non-Microsoft Visual C++ edited resources
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

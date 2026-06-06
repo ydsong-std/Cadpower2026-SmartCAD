@@ -1,0 +1,18 @@
+// Microsoft Visual C++ generated Help ID include file.
+// Used by UtilityTools.rc
+//
+#define HIDC_OSS_CHK_APP                0x80890423    // IDD_OSS_DIALOG
+#define HIDC_OSS_CHK_CEN                0x8089041b    // IDD_OSS_DIALOG
+#define HIDC_OSS_CHK_END                0x80890419    // IDD_OSS_DIALOG
+#define HIDC_OSS_CHK_EXT                0x8089042b    // IDD_OSS_DIALOG
+#define HIDC_OSS_CHK_INS                0x8089041f    // IDD_OSS_DIALOG
+#define HIDC_OSS_CHK_INT                0x8089041e    // IDD_OSS_DIALOG
+#define HIDC_OSS_CHK_MID                0x8089041a    // IDD_OSS_DIALOG
+#define HIDC_OSS_CHK_NEA                0x80890422    // IDD_OSS_DIALOG
+#define HIDC_OSS_CHK_NOD                0x8089041c    // IDD_OSS_DIALOG
+#define HIDC_OSS_CHK_PAR                0x80890424    // IDD_OSS_DIALOG
+#define HIDC_OSS_CHK_PER                0x80890420    // IDD_OSS_DIALOG
+#define HIDC_OSS_CHK_QUA                0x8089041d    // IDD_OSS_DIALOG
+#define HIDC_OSS_CHK_TAN                0x80890421    // IDD_OSS_DIALOG
+#define HIDC_OSS_SELALL                 0x8089042c    // IDD_OSS_DIALOG
+#define HIDC_OSS_UNSELALL               0x8089042d    // IDD_OSS_DIALOG

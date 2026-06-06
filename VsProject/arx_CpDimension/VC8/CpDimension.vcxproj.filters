@@ -1,0 +1,424 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{19c316be-f7f2-45ee-97a2-706b3ecdb216}</UniqueIdentifier>
+      <Extensions>cpp;c;cxx;rc;def;r;odl;idl;hpj;bat</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{bbc2316c-6d0a-4657-bae3-41f9d4ad88e0}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{ed737524-337b-4ee6-88c9-b306d610be08}</UniqueIdentifier>
+      <Extensions>ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\BUBBLE.CPP">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\BubbleDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CallMMD.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CommonFunc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CpDimensionFunc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\DimBlk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Dimension.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\DimensionCommands.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\DimMainDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\DimMake.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\DimMod.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\DIMPLIST.CPP">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\DimstyleFunc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\DLayerSelDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Dlg_InputBox1.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\DocData.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Drs.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\DrsDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Ed.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EditEx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\IconComboBox.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\IMD.CPP">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\IMDDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ImportFunc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\LayerComboBox.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Ld.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ListCtrlEX.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\maacXdata.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ModuleSetupDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Pd.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\RXDEBUG.CPP">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Sd.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\StdAfx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\textstyle.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\TitleTip.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Wd.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\Dimension.def">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\RES\ArchTick.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\ARROW1.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\ARROW2.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\ARROW3.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\ARROW4.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\bmp00001.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\BoxBlank.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\BoxFilled.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\bubble.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\Closed.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\ClosedBlank.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\ClosedFilled.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\Comment.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\DatumBlank.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\DatumFilled.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\Dimension.rc2">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\Dot.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\DotBlank.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\DotSmall.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\drs_setup.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\drssetup.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\EntSel.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\entselAll.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\EntUnSel.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\entunSelAll.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\Etc.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\house.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\information.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\Integral.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\mcassist.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\MET11.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\MET12.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\MET13.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\MET14.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\MET15.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\MET16.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\MET17.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\MET18.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\MET22.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\MET23.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\MET24.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\MET25.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\met26.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\MET27.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\met28.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\None.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\Oblique.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\office.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\Open.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\Open30.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\Open90.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\Origin.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\Origin2.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\Small.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\stateicon0.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\Z_ARROW.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\Z_DOT.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\Z_NONE.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\Z_TICK.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="..\Dimension.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\AdskDMgr.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\BUBBLE.H">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\BubbleDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CommonFunc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CpDimensionFunc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\DimBlk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\DimMainDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\DimMake.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\DimMod.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\DIMPLIST.H">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\DimstyleFunc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\DLayerSelDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Dlg_InputBox1.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\DocData.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Drs.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\DrsDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Ed.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EditEx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\IconComboBox.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\IMD.H">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\IMDDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ImportFunc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\LayerComboBox.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Ld.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ListCtrlEX.H">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\maacXdata.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ModuleSetupDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\PD.H">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\RXDEBUG.H">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Sd.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\StdAfx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\StdArx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\textstyle.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\TitleTip.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Wd.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

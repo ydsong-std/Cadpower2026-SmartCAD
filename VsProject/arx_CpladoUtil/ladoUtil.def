@@ -1,0 +1,7 @@
+
+LIBRARY      "CpladoUtil"
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+

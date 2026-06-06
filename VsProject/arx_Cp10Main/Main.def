@@ -1,0 +1,6 @@
+
+LIBRARY      "Cp10Main"
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE

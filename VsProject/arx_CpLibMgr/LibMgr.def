@@ -1,0 +1,14 @@
+
+LIBRARY      "CpLibMgr"
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+
+	LibMgr
+	DwgForm
+	LibraryBlockChange
+;	BlockChangeTo3D
+	DetailToSimple
+	SimpleToDetail
+	Library

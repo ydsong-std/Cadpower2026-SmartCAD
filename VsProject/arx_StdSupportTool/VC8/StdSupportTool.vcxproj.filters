@@ -1,0 +1,615 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{e2ee60fb-83f1-43a7-b6d8-45038262bc93}</UniqueIdentifier>
+      <Extensions>cpp;c;cxx;rc;def;r;odl;idl;hpj;bat</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{8909454e-8536-4cec-a0bf-cddcf053a118}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{96369064-32e6-4339-9a93-bf94ee4f7405}</UniqueIdentifier>
+      <Extensions>ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe</Extensions>
+    </Filter>
+    <Filter Include="04_StdLayerExchange">
+      <UniqueIdentifier>{96fd5a5f-8e82-46d8-87f9-3932b2e771c3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02_Global">
+      <UniqueIdentifier>{3f100632-0758-4f3d-a7d5-30ce58c11c6b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03_StdLayerMan">
+      <UniqueIdentifier>{34cfe0d4-67ef-415b-a99e-dfb1eb032442}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="06_StdInspection">
+      <UniqueIdentifier>{b4e1662c-12ce-4c67-833f-838a2507d500}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="07_Signs">
+      <UniqueIdentifier>{e55a07c0-a278-4bad-8ca4-d3802caa336a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="08_Tools">
+      <UniqueIdentifier>{9802ffac-4fae-4a12-adf5-8893fb88424a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="09_WorkPalette">
+      <UniqueIdentifier>{b285ec4a-ae7d-49e7-b15b-9889d2a21c15}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="05_StdLayerEtc">
+      <UniqueIdentifier>{9c278d48-6549-41ed-8208-3cfab2424ff3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="10_Legality">
+      <UniqueIdentifier>{4a50ad82-9b14-4b8d-bbba-78939b62a53f}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\DefaultArxApp.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\DefaultArxAppCommands.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\DocData.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\DocReactor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\LayerReactor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\rxdebug.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\StdAfx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\DNChangeDlg.cpp">
+      <Filter>04_StdLayerExchange</Filter>
+    </ClCompile>
+    <ClCompile Include="..\LayerExchangeDlg.cpp">
+      <Filter>04_StdLayerExchange</Filter>
+    </ClCompile>
+    <ClCompile Include="..\StepDlg1.cpp">
+      <Filter>04_StdLayerExchange</Filter>
+    </ClCompile>
+    <ClCompile Include="..\StepDlg2.cpp">
+      <Filter>04_StdLayerExchange</Filter>
+    </ClCompile>
+    <ClCompile Include="..\StepDlg3.cpp">
+      <Filter>04_StdLayerExchange</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AcadColor.cpp">
+      <Filter>02_Global</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ReportCtrl.cpp">
+      <Filter>02_Global</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SplitterControl.cpp">
+      <Filter>02_Global</Filter>
+    </ClCompile>
+    <ClCompile Include="..\LayerManDlg.cpp">
+      <Filter>03_StdLayerMan</Filter>
+    </ClCompile>
+    <ClCompile Include="..\LayerManPropDlg.cpp">
+      <Filter>03_StdLayerMan</Filter>
+    </ClCompile>
+    <ClCompile Include="..\StandardInspectionDlg.cpp">
+      <Filter>06_StdInspection</Filter>
+    </ClCompile>
+    <ClCompile Include="..\DwgNameDlg.cpp">
+      <Filter>07_Signs</Filter>
+    </ClCompile>
+    <ClCompile Include="..\PsedDlg.cpp">
+      <Filter>07_Signs</Filter>
+    </ClCompile>
+    <ClCompile Include="..\RoomNameDlg.cpp">
+      <Filter>07_Signs</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SignDraw.cpp">
+      <Filter>07_Signs</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SignsMan.cpp">
+      <Filter>07_Signs</Filter>
+    </ClCompile>
+    <ClCompile Include="..\TypeDlg.cpp">
+      <Filter>07_Signs</Filter>
+    </ClCompile>
+    <ClCompile Include="..\WindowSignDlg.cpp">
+      <Filter>07_Signs</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AreaScheduleKindRoomDlg.cpp">
+      <Filter>08_Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CloudeDlg.cpp">
+      <Filter>08_Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ToolsDraw.cpp">
+      <Filter>08_Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ToolsMan.cpp">
+      <Filter>08_Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="..\LineTypeDlg.cpp">
+      <Filter>09_WorkPalette</Filter>
+    </ClCompile>
+    <ClCompile Include="..\LineWeightDlg.cpp">
+      <Filter>09_WorkPalette</Filter>
+    </ClCompile>
+    <ClCompile Include="..\UnStdLayerPropDlg.cpp">
+      <Filter>09_WorkPalette</Filter>
+    </ClCompile>
+    <ClCompile Include="..\WorkHistoryDlg.cpp">
+      <Filter>09_WorkPalette</Filter>
+    </ClCompile>
+    <ClCompile Include="..\WorkLayerDlg.cpp">
+      <Filter>09_WorkPalette</Filter>
+    </ClCompile>
+    <ClCompile Include="..\WorkPalette.cpp">
+      <Filter>09_WorkPalette</Filter>
+    </ClCompile>
+    <ClCompile Include="..\WorkPaletteMan.cpp">
+      <Filter>09_WorkPalette</Filter>
+    </ClCompile>
+    <ClCompile Include="..\WorkPaletteSet.cpp">
+      <Filter>09_WorkPalette</Filter>
+    </ClCompile>
+    <ClCompile Include="..\WorkSelectDlg.cpp">
+      <Filter>09_WorkPalette</Filter>
+    </ClCompile>
+    <ClCompile Include="..\LayerSelDlg.cpp">
+      <Filter>05_StdLayerEtc</Filter>
+    </ClCompile>
+    <ClCompile Include="..\AreaPropDlg.cpp">
+      <Filter>10_Legality</Filter>
+    </ClCompile>
+    <ClCompile Include="..\InspectDlg.cpp">
+      <Filter>10_Legality</Filter>
+    </ClCompile>
+    <ClCompile Include="..\LayerDisabler.cpp">
+      <Filter>10_Legality</Filter>
+    </ClCompile>
+    <ClCompile Include="..\LegalDrawMaster.cpp">
+      <Filter>10_Legality</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Legality.cpp">
+      <Filter>10_Legality</Filter>
+    </ClCompile>
+    <ClCompile Include="..\LegalityData.cpp">
+      <Filter>10_Legality</Filter>
+    </ClCompile>
+    <ClCompile Include="..\LegalityManager.cpp">
+      <Filter>10_Legality</Filter>
+    </ClCompile>
+    <ClCompile Include="..\LegalSheetDlg.cpp">
+      <Filter>10_Legality</Filter>
+    </ClCompile>
+    <ClCompile Include="..\LegalSheetPage1.cpp">
+      <Filter>10_Legality</Filter>
+    </ClCompile>
+    <ClCompile Include="..\LegalSheetPage2.cpp">
+      <Filter>10_Legality</Filter>
+    </ClCompile>
+    <ClCompile Include="..\LegalSheetProp.cpp">
+      <Filter>10_Legality</Filter>
+    </ClCompile>
+    <ClCompile Include="..\LegalPaletteDlg.cpp">
+      <Filter>09_WorkPalette</Filter>
+    </ClCompile>
+    <ClCompile Include="..\DwgStatic.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\StdReactorAtt.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\DefaultArxApp.def">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\res\add.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\area_sch.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\bitmap1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\bitmap_u.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\bmp00001.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\bmp00002.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\bmp00003.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\cadpower2010_btn_add.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\cadpower2010_btn_add.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\cadpower2010_btn_delete.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\cadpower2010_btn_delete.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\cadpower2010_btn_insertion.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\cadpower2010_btn_insertion.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\cadpower2010_btn_open.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\cadpower2010_btn_open.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\cadpower2010_btn_repair.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\cadpower2010_btn_repair.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\cancel.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\color.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\DefaultArxApp.rc2">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\del.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\down.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\down.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\edit.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\gridImage.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\hand.cur">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\insert.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\layercur.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\layerfreeze.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\LayerImage.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\layerlock.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\layeroff.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\layerprop.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\llayer_p.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\ok.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\open.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\treeimage.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\type_cloude_1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\type_cloude_2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\type_development_a1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\type_development_a2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\type_development_a3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\type_development_a4.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\type_development_b1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\type_development_b2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\type_development_b3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\type_development_b4.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\type_elevation_a.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\type_elevation_b.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\type_name_a.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\type_name_b.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\type_plan_a.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\type_plan_b.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\type_room_a.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\type_room_b.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\type_room_c.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\type_room_d.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\type_room_e.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\type_room_f.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\type_section_a.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\type_section_b.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\type_win_a.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\type_win_b.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\up.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\up.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\wastebasket.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\wastebasket_old.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\..\..\..\..\..\%40프로젝트\01_AutoCAD\009_cadpower 2013\VsProject\arx_StdSupportTool\res\room_name.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\..\..\..\..\..\%40프로젝트\01_AutoCAD\009_cadpower 2013\VsProject\arx_StdSupportTool\res\stdsupport_v_a3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\..\..\..\..\..\%40프로젝트\01_AutoCAD\009_cadpower 2013\VsProject\arx_StdSupportTool\res\stdsupport_h_a3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\..\..\..\..\..\%40프로젝트\01_AutoCAD\009_cadpower 2013\VsProject\arx_StdSupportTool\res\checkNG.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\..\..\..\..\..\%40프로젝트\01_AutoCAD\009_cadpower 2013\VsProject\arx_StdSupportTool\res\checkGood.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="..\DefaultArxApp.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\AdskDMgr.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\DocData.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\DocReactor.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\LayerReactor.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\rxdebug.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\StdAfx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\StdArx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\DNChangeDlg.h">
+      <Filter>04_StdLayerExchange</Filter>
+    </ClInclude>
+    <ClInclude Include="..\LayerExchangeDlg.h">
+      <Filter>04_StdLayerExchange</Filter>
+    </ClInclude>
+    <ClInclude Include="..\StepDlg1.h">
+      <Filter>04_StdLayerExchange</Filter>
+    </ClInclude>
+    <ClInclude Include="..\StepDlg2.h">
+      <Filter>04_StdLayerExchange</Filter>
+    </ClInclude>
+    <ClInclude Include="..\StepDlg3.h">
+      <Filter>04_StdLayerExchange</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AcadColor.h">
+      <Filter>02_Global</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ReportCtrl.h">
+      <Filter>02_Global</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SplitterControl.h">
+      <Filter>02_Global</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Std_LayerDB.h">
+      <Filter>02_Global</Filter>
+    </ClInclude>
+    <ClInclude Include="..\LayerManDlg.h">
+      <Filter>03_StdLayerMan</Filter>
+    </ClInclude>
+    <ClInclude Include="..\LayerManPropDlg.h">
+      <Filter>03_StdLayerMan</Filter>
+    </ClInclude>
+    <ClInclude Include="..\StandardInspectionDlg.h">
+      <Filter>06_StdInspection</Filter>
+    </ClInclude>
+    <ClInclude Include="..\DwgNameDlg.h">
+      <Filter>07_Signs</Filter>
+    </ClInclude>
+    <ClInclude Include="..\PsedDlg.h">
+      <Filter>07_Signs</Filter>
+    </ClInclude>
+    <ClInclude Include="..\RoomNameDlg.h">
+      <Filter>07_Signs</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SignDraw.h">
+      <Filter>07_Signs</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SignsMan.h">
+      <Filter>07_Signs</Filter>
+    </ClInclude>
+    <ClInclude Include="..\TypeDlg.h">
+      <Filter>07_Signs</Filter>
+    </ClInclude>
+    <ClInclude Include="..\WindowSignDlg.h">
+      <Filter>07_Signs</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AreaScheduleKindRoomDlg.h">
+      <Filter>08_Tools</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CloudeDlg.h">
+      <Filter>08_Tools</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ToolsDraw.h">
+      <Filter>08_Tools</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ToolsMan.h">
+      <Filter>08_Tools</Filter>
+    </ClInclude>
+    <ClInclude Include="..\LineTypeDlg.h">
+      <Filter>09_WorkPalette</Filter>
+    </ClInclude>
+    <ClInclude Include="..\LineWeightDlg.h">
+      <Filter>09_WorkPalette</Filter>
+    </ClInclude>
+    <ClInclude Include="..\UnStdLayerPropDlg.h">
+      <Filter>09_WorkPalette</Filter>
+    </ClInclude>
+    <ClInclude Include="..\WorkHistoryDlg.h">
+      <Filter>09_WorkPalette</Filter>
+    </ClInclude>
+    <ClInclude Include="..\WorkLayerDlg.h">
+      <Filter>09_WorkPalette</Filter>
+    </ClInclude>
+    <ClInclude Include="..\WorkPalette.h">
+      <Filter>09_WorkPalette</Filter>
+    </ClInclude>
+    <ClInclude Include="..\WorkPaletteMan.h">
+      <Filter>09_WorkPalette</Filter>
+    </ClInclude>
+    <ClInclude Include="..\WorkPaletteSet.h">
+      <Filter>09_WorkPalette</Filter>
+    </ClInclude>
+    <ClInclude Include="..\WorkSelectDlg.h">
+      <Filter>09_WorkPalette</Filter>
+    </ClInclude>
+    <ClInclude Include="..\LayerSelDlg.h">
+      <Filter>05_StdLayerEtc</Filter>
+    </ClInclude>
+    <ClInclude Include="..\AreaPropDlg.h">
+      <Filter>10_Legality</Filter>
+    </ClInclude>
+    <ClInclude Include="..\InspectDlg.h">
+      <Filter>10_Legality</Filter>
+    </ClInclude>
+    <ClInclude Include="..\LayerDisabler.h">
+      <Filter>10_Legality</Filter>
+    </ClInclude>
+    <ClInclude Include="..\LegalDrawMaster.h">
+      <Filter>10_Legality</Filter>
+    </ClInclude>
+    <ClInclude Include="..\LegalityData.h">
+      <Filter>10_Legality</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Legality.h">
+      <Filter>10_Legality</Filter>
+    </ClInclude>
+    <ClInclude Include="..\LegalityManager.h">
+      <Filter>10_Legality</Filter>
+    </ClInclude>
+    <ClInclude Include="..\LegalSheetProp.h">
+      <Filter>10_Legality</Filter>
+    </ClInclude>
+    <ClInclude Include="..\LegalSheetDlg.h">
+      <Filter>10_Legality</Filter>
+    </ClInclude>
+    <ClInclude Include="..\LegalSheetPage1.h">
+      <Filter>10_Legality</Filter>
+    </ClInclude>
+    <ClInclude Include="..\LegalSheetPage2.h">
+      <Filter>10_Legality</Filter>
+    </ClInclude>
+    <ClInclude Include="..\LegalPaletteDlg.h">
+      <Filter>09_WorkPalette</Filter>
+    </ClInclude>
+    <ClInclude Include="..\DwgStatic.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\StdReactorAtt.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="..\res\room_name.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="..\res\stdsupport_v_a3.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="..\res\stdsupport_h_a3.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="..\res\checkNG.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="..\res\checkGood.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+  </ItemGroup>
+</Project>

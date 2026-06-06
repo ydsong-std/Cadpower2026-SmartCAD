@@ -1,0 +1,629 @@
+#include "stdafx.h"
+#include "registfunc.h"
+#include "RegistryEx.h"
+#include "ProfileFunc.h"
+
+
+// SHDeleteKey
+#include "shlwapi.h"
+#pragma comment(lib, "shlwapi.lib")
+
+//////////////////////////////////////////////////////////////////////////
+// 
+//					ppntloader.arx ->	powerpaint.arx
+// cadpower.arx ->	ppntloader.arx ->	powerpaint.arx
+// ppntloader.arx -> dat 같은경로의 dat 로딩... 
+
+// 버전별
+// common 하부.. R15, R16, R17, R18
+// 버전별 키 생성... r15, r16, r17, R18
+// 폴더가 구분되어야 함... arx 중복됨.
+// ltx = cadpower.arx
+// loader = 
+// main = 
+// Cximage.dll 도 숨길것..
+
+
+void RegistAllAcadAclt(BOOL bInstall)
+{
+	CStringArray arr;
+	if (!AcSupportProductList(arr))		return;
+
+	int nCount = arr.GetSize();		//-- by iknow... 2005.8.9 --//
+	for (int i=0;i<nCount;i++)
+	{
+
+		CString key = arr[i];
+		CpAcInfo ac(key);
+		if ( CPX::eACLT==ac.AcMgroup() )
+		{
+			RegistAclt(key, bInstall);
+		}
+		else
+		{
+			RegistAcad(key, bInstall);
+		}
+	}
+}
+
+void RegistAcadAclt(LPCTSTR lpszKey, BOOL bInstall)
+{
+	CpAcInfo ac(lpszKey);
+
+	// 이미지 관련 모듈이 로드되지 않을경우. 
+	// 일부 버전 이미지 관련 일부함수 사용시 다운... 
+	// ISM 항상로드로 설정...
+	CRegistryEx reg;
+	reg.Open(HKEY_LOCAL_MACHINE, ac.Key() + _T("\\Applications\\ISM"));
+	reg.Write(_T("LOADCTRLS"), 0x02);
+	reg.Close();
+
+	if ( CPX::eACLT==ac.AcMgroup() )
+	{
+		RegistAclt(lpszKey, bInstall);
+	}
+	else
+	{
+		RegistAcad(lpszKey, bInstall);
+	}
+}
+
+
+
+
+BOOL RegistAcad(LPCTSTR lpszKey, BOOL bInstall)
+{
+	//RegistPowerTools2ACAD(lpszKey);	// PowerTools.arx 무조건 등록....
+
+	// SOFTWARE\Autodesk\AutoCAD\R16.2\ACAD-4004:409\Applications\CadPower
+	CpAcInfo ac(lpszKey);
+	if (CPX::eACAD!=ac.AcMgroup())	return FALSE;
+
+	CRegistryEx regAc, reg;
+	CString path = GetArxModulePath(lpszKey) + _T("\\");
+	CString strAcReg = CString(lpszKey) + _T("\\Applications\\") + STRING_PRODUCT;
+	if ( !regAc.CreateKey(HKEY_LOCAL_MACHINE, strAcReg) )	return FALSE; 
+
+	if (CPX::v2004 > ac.AcVersion())	// 2002 까지의 등록방법..
+	{
+		CString strAppRegKey = acpxProductKey() + _T("\\Application\\R15\\") + STRING_PRODUCT;
+		regAc.Write(_T("REGPATH"), CString(_T("\\\\HKEY_LOCAL_MACHINE\\")) + strAppRegKey); // 무조건 덮어쓴다!!
+		regAc.Write(_T("LOADCTRLS"), bInstall ? 0x02 : 0x10);
+
+		// R15 버전 까지는 연결 키 설정..
+		// \\HKEY_LOCAL_MACHINE\SOFTWARE\COSPEC\CadPower\R10.0\CpApp\R15\CadPower 
+		// HKEY_LOCAL_MACHINE\SOFTWARE\COSPEC\Cadpower\R10.0\CpApp\R15\CadPower
+		// loader -> MODULE -> D:\CadPower 2004\R15\CadPower.arx
+		// Name ->	CadPower -> CadPower
+		//AddCPApp(selection, AppName, ModulePath);
+		reg.CreateKey(HKEY_LOCAL_MACHINE, strAppRegKey);
+		reg.Close();
+		reg.CreateKey(HKEY_LOCAL_MACHINE, strAppRegKey + _T("\\loader"));
+		reg.Write(_T("MODULE"), path + STRING_MODULE_LOADER);
+		reg.Close();
+		reg.CreateKey(HKEY_LOCAL_MACHINE, strAppRegKey + _T("\\Name"));
+		reg.Write(STRING_PRODUCT, STRING_PRODUCT);
+		reg.Close();
+	}
+	else
+	{
+		regAc.Write(_T("DESCRIPTION"), STRING_APP_REG_DESC);
+		regAc.Write(_T("LOADCTRLS"), bInstall ? 0x02 : 0x10);
+		regAc.Write(_T("LOADER"), path + STRING_MODULE_LOADER); // 무조건 덮어쓴다!!		
+	}
+
+	regAc.Close();
+	return TRUE;
+}
+
+
+BOOL RegistAclt(LPCTSTR lpszKey, BOOL bInstall)
+{
+	CpAcInfo ac(lpszKey);
+	if (CPX::eACLT!=ac.AcMgroup())	return FALSE;
+
+	RegKey reg;
+	reg.Open(ac.Key(), HKEY_CURRENT_USER, FALSE);
+
+	if (!(HKEY)reg){
+		return FALSE;
+	}
+
+	if (bInstall)
+	{
+		CString strRelease = acpxGetArxPathString(ac.AcRelease());
+		CString strArxFilePath = acpxDataLocation() + strRelease + _T("\\") + STRING_MODULE_LOADER;
+		reg.SetValue(STRING_PRODUCT, strArxFilePath);
+	}
+	else
+		reg.RemoveValue(STRING_PRODUCT);
+
+	return TRUE;
+}
+
+//-- by iknow... 2006.2.21 --//  임시 함수...
+CString GetArxModulePath(LPCTSTR lpszKey)
+{
+	CpAcInfo ac(lpszKey);
+	CPX::AcRel rel = ac.AcRelease();
+	if ( CPX::r15==rel )
+		return (acpxDataLocation() + _T("\\R15"));
+	else if ( CPX::r16==rel )
+		return (acpxDataLocation() + _T("\\R16"));
+	else if ( CPX::r17==rel )
+		return (acpxDataLocation() + _T("\\R17"));
+	else if ( CPX::r18==rel )
+		return (acpxDataLocation() + _T("\\R18"));
+	else
+		return (acpxDataLocation());
+
+}
+
+// 경로검출	
+// 경로로 버전 찾기..
+// 버전에 따라 arx 경로 찾기..
+
+CString GetCpltArxPath(CString& rStrPath, CPX::AcRel rel)
+{
+	CString buf;
+	switch(GetTroubleCpltVersion(rStrPath)) 
+	{
+		case 1: 
+			{
+				if (CPX::r15==rel)
+				{
+					buf = rStrPath + _T("\\R2000");
+				}
+			}
+			break;
+		case 2: 
+			{
+				if (CPX::r15==rel)
+				{
+					buf = rStrPath + _T("\\R2000");
+				}
+				else if (CPX::r16==rel)
+				{
+					buf = rStrPath + _T("\\R9");
+				}
+			}
+			break;
+		case 3: 
+			{
+				if (CPX::r15==rel)
+				{
+					buf = rStrPath + _T("\\R2000");
+				}
+				else if (CPX::r16==rel)
+				{
+					buf = rStrPath + _T("\\R9");
+				}
+			}
+			break;
+		default:	buf = rStrPath + _T("\\R9");
+	}
+    return buf;
+}
+
+int GetTroubleCpltVersion(const CString& rStrVer)
+{
+	CRegistryEx reg;
+	CString val;
+	CFileFind ff;
+	if ( reg.Open(HKEY_LOCAL_MACHINE, _T("SOFTWARE\\NCP\\CPLT\\R3.0")) )
+	{
+		reg.Read(_T("Location"), val);
+		if (rStrVer.CompareNoCase(val)==0)	
+			return 3;
+	}
+
+	if ( reg.Open(HKEY_LOCAL_MACHINE, _T("SOFTWARE\\NCP\\CPLT\\R2.0")) ) 
+	{
+		reg.Read(_T("Location"), val);
+		if (rStrVer.CompareNoCase(val)==0)	
+			return 2;
+	}
+
+	// lt2002 및 lt21 은 아래키 사용됨...
+	if ( reg.Open(HKEY_LOCAL_MACHINE, _T("SOFTWARE\\NCP\\CP21s LT")) ) 
+	{
+		reg.Read(_T("Location"), val);
+		if (rStrVer.CompareNoCase(val)==0)	
+			return 1;
+	}
+	return 0;
+}
+
+CString GetTroubleCpltPath()
+{
+    CRegistryEx reg;
+	CString val;
+	CFileFind ff;
+	if ( reg.Open(HKEY_LOCAL_MACHINE, _T("SOFTWARE\\NCP\\CPLT\\R3.0")) ) {
+		reg.Read(_T("Location"), val);
+		if (!val.IsEmpty())
+		{
+			if ( ff.FindFile(val + _T("\\cplt.exe")) )
+				return val;
+		}
+	}
+
+	if ( reg.Open(HKEY_LOCAL_MACHINE, _T("SOFTWARE\\NCP\\CPLT\\R2.0")) ) {
+		reg.Read(_T("Location"), val);
+		if (!val.IsEmpty())
+		{
+			if ( ff.FindFile(val + _T("\\cplt.exe")) )
+				return val;
+		}
+	}
+
+	// lt2002 및 lt21 은 아래키 사용됨...
+	if ( reg.Open(HKEY_LOCAL_MACHINE, _T("SOFTWARE\\NCP\\CP21s LT")) ) {
+		reg.Read(_T("Location"), val);
+		if (!val.IsEmpty())
+		{
+			if ( ff.FindFile(val + _T("\\2000\\cplt.exe")) )
+				return val;
+		}
+	}
+	return val;
+}
+
+bool FindString(const CStringArray& arr, LPCTSTR pszString)
+{
+   bool bFound = false;
+   const int nSize = arr.GetSize();
+   for(int nIndex = 0; nIndex < nSize; nIndex++)
+   {
+      if(!arr[nIndex].Compare(pszString))
+      {
+         bFound = true;
+         break;
+      }
+   }
+   return bFound;
+}
+
+//////////////////////////////////////////////////////////////////////////
+
+BOOL AcProductList(CStringArray& rKeyArr)
+{
+	// 2007.1 x64 Migration
+	CStringArray arr1, arr2;
+	RegKey reg1, reg2, reg3;
+	CString keyroot, key1, key2, val;
+	CFileFind ff;
+
+	//CString s;
+	//s.Format(_T("rKeyArr size=%d"), rKeyArr.GetSize());
+	//AfxMessageBox(s);
+	keyroot = REG_KEY_ACAD;	 // "SOFTWARE\Autodesk\AutoCAD"
+	//-- by iknow... 2007.3.13 --// Open...FALSE for SetValue, else TRUE
+	reg1.Open(keyroot,HKEY_LOCAL_MACHINE, TRUE);
+	if (HKEY(reg1))
+	{
+		CString ver1 = reg1.GetNextKey(TRUE);   // R14.0....
+		while(!ver1.IsEmpty()) {	 
+			key1 = keyroot + _T("\\") + ver1;   // "SOFTWARE\Autodesk\AutoCAD\R14.0"
+			//-- by iknow... 2007.3.13 --// Open...FALSE for SetValue, else TRUE
+			reg2.Open(key1,HKEY_LOCAL_MACHINE, TRUE);
+			if (HKEY(reg2)) 
+			{
+				CString ver2 = reg2.GetNextKey(TRUE);
+				while (!ver2.IsEmpty()) 
+				{
+					key2 = key1+ _T("\\") + ver2;  // "SOFTWARE\Autodesk\AutoCAD\R14.0\ACAD-2452745:37139983"
+					//-- by iknow... 2007.3.13 --// Open...FALSE for SetValue, else TRUE
+					reg3.Open(key2,HKEY_LOCAL_MACHINE, TRUE);
+					if (HKEY(reg3)) {
+						val.Empty();	
+						val = reg3.GetString(_T("Location"));
+						if (val.IsEmpty())
+							val = reg3.GetString(_T("AcadLocation"));
+						if (val.IsEmpty()==false){
+							if ( ff.FindFile(val + _T("\\acad.exe")) ){							
+								if(FindString(rKeyArr, key2)==false) rKeyArr.Add(key2);		// 2015-01-18 같은 키가 중복되어 추가되는 경우 발생 - 일단 find로 해결 gslee
+							}
+						}
+					}
+
+					ver2 = reg2.GetNextKey(FALSE);
+				}
+			}
+
+			ver1 = reg1.GetNextKey(FALSE);
+
+		}
+	}
+
+	reg1.Close();
+	reg2.Close();
+	reg3.Close();
+
+
+	keyroot = REG_KEY_ACLT;	 // "SOFTWARE\Autodesk\AutoCAD LT"
+	//-- by iknow... 2007.3.13 --// Open...FALSE for SetValue, else TRUE
+	reg1.Open(keyroot,HKEY_LOCAL_MACHINE, TRUE);
+	if (HKEY(reg1))
+	{
+		CString ver1 = reg1.GetNextKey(TRUE);   // R14.0....
+		while(!ver1.IsEmpty()) {
+			
+			key1 = keyroot + _T("\\") + ver1;   // "SOFTWARE\Autodesk\AutoCAD\R21, SOFTWARE\Autodesk\AutoCAD\R22"
+		
+			
+			//-- by iknow... 2007.3.13 --// Open...FALSE for SetValue, else TRUE
+			reg2.Open(key1,HKEY_LOCAL_MACHINE, TRUE);
+			if (HKEY(reg2)) 
+			{
+				CString ver2 = reg2.GetNextKey(TRUE);
+				while (!ver2.IsEmpty()) 
+				{
+					
+					key2 = key1+ _T("\\") + ver2;  // "SOFTWARE\Autodesk\AutoCAD\R14.0\ACAD-2452745:37139983"
+					//AfxMessageBox(key2);
+					//-- by iknow... 2007.3.13 --// Open...FALSE for SetValue, else TRUE
+					reg3.Open(key2,HKEY_LOCAL_MACHINE, TRUE);
+					if (HKEY(reg3)) {
+						val.Empty();	
+						val = reg3.GetString(_T("Location"));
+						if (val.IsEmpty()==false){
+							if ( ff.FindFile(val + _T("\\aclt.exe")) || ff.FindFile(val + _T("\\acadlt.exe")) ){	
+								if(FindString(rKeyArr, key2)==false) rKeyArr.Add(key2);		// 2015-01-18 같은 키가 중복되어 추가되는 경우 발생 - 일단 find로 해결 gslee		
+							}
+						}
+					}
+
+					ver2 = reg2.GetNextKey(FALSE);
+				}
+			}
+			ver1 = reg1.GetNextKey(FALSE);
+		}
+	}
+
+	if(rKeyArr.GetSize()==0)	return FALSE;
+	return TRUE;
+}
+
+BOOL AcSupportProductList(CStringArray& rKeyArr)
+{
+	
+	int nMgr, nPrd, nVer, nRel;
+	bool bOk = acpxProductFilterVal(nMgr, nPrd, nVer, nRel);
+	if (!bOk)
+	{
+		AfxMessageBox(_T("Filter check error !!!"));
+		return FALSE;
+	}
+	return AcSupportProductList(rKeyArr, nMgr, nPrd, nVer, nRel);
+}
+
+BOOL AcSupportProductList(CStringArray& rKeyArr, UINT unFilterAcMgr, UINT unFilterAcPrd, UINT unFilterAcVer, UINT unFilterAcRel)
+{
+
+	if (!AcProductList(rKeyArr))		
+		return FALSE;
+
+
+	for (int i=0;i<rKeyArr.GetSize();i++)
+	{
+		CpAcInfo ac(rKeyArr[i]);
+		
+		if (   (unFilterAcMgr & ac.AcMgroup())
+			|| (unFilterAcPrd & ac.AcProduct())
+			|| (unFilterAcVer & ac.AcVersion())
+			|| (unFilterAcRel & ac.AcRelease()) )
+		{
+			rKeyArr.RemoveAt(i);
+			--i;
+			continue;
+		}
+	}
+	if (rKeyArr.GetSize()==0)	
+		return FALSE;
+
+	SortAutoCADInfo(rKeyArr);
+	return TRUE;
+}
+
+void SortAutoCADInfo(CStringArray& array)
+{
+	int nCount = array.GetSize();
+	if (nCount<2)	return;
+
+	for (int i=0;i<nCount-1;i++)
+	{
+		for (int j=i+1;j<nCount;j++)
+		{
+			CpAcInfo ac1(array[i]);
+			CpAcInfo ac2(array[j]);
+
+			if ( (ac1.AcMgroup()==ac2.AcMgroup()) &&
+				((int)ac1.AcVersion() < (int)ac2.AcVersion()) ) {
+				CString tmp = array[i];
+				array[i] = array[j];
+				array[j] = tmp;
+			}
+		}		
+	}
+}
+
+BOOL IsExcept(CStringArray& arrExcept, LPCTSTR lpszAppkey)
+{
+	int nLen = arrExcept.GetSize();
+	for (int i=0;i<nLen;i++)
+	{
+		if (arrExcept[i].CompareNoCase(lpszAppkey)==0)
+			return TRUE;
+	}
+	return FALSE;
+}
+
+void SetExcept(CStringArray& arrExcept, LPCTSTR lpszAppkey, BOOL bExcept)
+{
+	int nLen = arrExcept.GetSize();
+	BOOL bFound = FALSE;
+
+	int i;	//-- by iknow... 2006.5.22 --// vc8 for scope 변경...
+	for (i=0;i<nLen;i++)
+	{
+		if (arrExcept[i].CompareNoCase(lpszAppkey)==0)
+		{
+			bFound = TRUE;
+			break;
+		}
+	}
+
+	if (bExcept) // 제외 목록에 추가..
+	{
+		if(!bFound)
+			arrExcept.Add(lpszAppkey);
+	}
+	else		// 제외 목록에서 제거
+	{
+		if(bFound)
+			arrExcept.RemoveAt(i);
+	}
+}
+
+void UpdateExceptList(CStringArray& arrExcept, BOOL bGet)
+{
+	//-- by iknow... 2007.3.13 --// Open...FALSE for SetValue, else TRUE
+	RegKey reg(acpxProductKey(), HKEY_CURRENT_USER, FALSE);
+	if (!reg)	return;	
+
+	CString strExceptTag = _T("ExceptAc");
+	CString strKey;
+	int nLen, i;
+	if (bGet)
+	{
+		arrExcept.RemoveAll();
+
+		nLen = (int)reg.GetDword(strExceptTag);
+		for (i=0;i<nLen;i++)
+		{
+			strKey.Format(_T("%s%02d"), strExceptTag, i);
+			CString strTmp = reg.GetString(strKey);
+			if (!strTmp.IsEmpty())
+				arrExcept.Add(strTmp);
+		}
+	}
+	else
+	{	
+		nLen = (int)reg.GetDword(strExceptTag);
+		reg.RemoveValue(strExceptTag);
+		for (i=0;i<nLen;i++)
+		{
+			strKey.Format(_T("%s%02d"), strExceptTag, i);
+			reg.RemoveValue(strKey);
+		}
+
+		nLen = arrExcept.GetSize();
+		if(1 > nLen)	return;
+		reg.SetValue(strExceptTag, (DWORD)nLen);
+		for (i=0;i<nLen;i++)
+		{			
+			strKey.Format(_T("%s%02d"), strExceptTag, i);
+			reg.SetValue(strKey, arrExcept[i]);
+		}
+	}
+}
+
+//-- by iknow... 2007.4.18 --//
+// .dwg 확장자를 연결하는 기능....
+// UAC 지원을 위한.. HKEY_CLASSES_ROOT 대체키... HKEY_CURRENT_USER 사용..
+BOOL IsEnableDwgDDE()
+{
+	DWORD dVal = GetRegDword(acpxProductKey(), _T("EnableDwgDDE"), HKEY_CURRENT_USER, TRUE);
+	return (dVal==1);
+}
+
+void SetEnableDwgDDE(BOOL bEnable)
+{
+	SetRegDword(acpxProductKey(), _T("EnableDwgDDE"), (DWORD)bEnable, HKEY_CURRENT_USER, FALSE);
+}
+
+BOOL SetDwgDDE(BOOL bSet)
+{
+	//nt가 아닐경우 clsass root 로 연결할 필요가 있는지 테스트 해봐야....
+	CString strClasses(_T("Software\\Classes\\"));
+	HKEY hkey = HKEY_CURRENT_USER;
+	CString strMainExe = acpxIsLT()?FILE_PRODUCT_LT_EXE:FILE_PRODUCT_EXE;
+	RegKey reg;
+	if (bSet)	// 본 프로그램으로 연결.
+	{
+		CString strTag(FILE_DDE_NAME);
+		strTag = strClasses + strTag;
+
+		// ex, CADPOWER.DWG 키 생성
+		reg.Open(strTag, hkey, FALSE);
+		reg.SetValue(_T(""), CString(FILE_DDE_NAME) + _T(" 파일"));
+		BYTE arrVal[4];
+		memset(arrVal, 0, sizeof(arrVal));
+		reg.SetBinary(_T("EditFlags"), arrVal, sizeof(arrVal));
+		reg.Close();
+
+		reg.Open(strTag + _T("\\DefaultIcon"), hkey, FALSE);
+		reg.SetValue(_T(""), acpxLocation(2) + _T("\\DWG_DDE_ICON.ICO"));  
+		reg.Close();
+
+		reg.Open(strTag + _T("\\shell"), hkey, FALSE);
+		reg.Close();
+
+		reg.Open(strTag + _T("\\shell\\open"), hkey, FALSE);
+		reg.SetValue(_T(""), acpxProductName() + _T(" 으로 열기(&O)"));  
+		reg.Close();
+
+		reg.Open(strTag + _T("\\shell\\open\\command"), hkey, FALSE);
+		CString strCommand;
+		strCommand.Format(_T("\"%s\\%s\" \"%%1\""), acpxLocation(), strMainExe);  
+		reg.SetValue(_T(""), strCommand);  
+		reg.Close();
+
+		//reg.Open(strTag + _T("\\shell\\open\\ddeexec"), hkey, FALSE);  
+		//reg.SetValue(_T(""), _T("[open(%1)]"));  
+		//reg.Close();
+
+		// .dwg 와 연결...
+		reg.Open(strClasses + _T(".DWG"), hkey, FALSE);
+		reg.SetValue(_T(""), FILE_DDE_NAME);  
+		reg.Close();
+
+		return TRUE;
+	}
+	else	// AutoCAD 로 복원...
+	{
+		CStringArray strArrKey;
+		if (!AcProductList(strArrKey))	return FALSE;
+
+		int nCount = strArrKey.GetSize();
+		if (nCount==0)	return FALSE;
+		CpAcInfo ac(strArrKey.GetAt(nCount-1));
+
+		CString str1, str2, strVal;
+		str1 = (ac.AcMgroup()==CPX::eACAD)?_T("AutoCAD"):_T("AutoCADLT");
+		if (ac.AcRelease()==CPX::r15)
+			str2 = _T("15");
+		else if (ac.AcRelease()==CPX::r16)
+			str2 = _T("16");
+		else if (ac.AcRelease()==CPX::r17)	//-- by iknow... 2006.7.6 --// ac2007 추가 지원..
+			str2 = _T("17");
+		else if (ac.AcRelease()==CPX::r18)	//-- by iknow... 2006.7.6 --// ac2007 추가 지원..
+			str2 = _T("18");
+		else
+		{
+			AfxMessageBox(_T("지원되지 않는 버전 입니다.")); 
+			return FALSE;
+		}
+		strVal.Format(_T("%s.Drawing.%s"), str1, str2);
+
+		reg.Open(strClasses + _T(".DWG"), hkey, FALSE);
+		reg.SetValue(_T(""), strVal); 
+		reg.Close();
+	}
+	return TRUE;
+}
+
+
+
+

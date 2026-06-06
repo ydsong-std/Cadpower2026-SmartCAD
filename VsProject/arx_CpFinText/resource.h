@@ -1,0 +1,127 @@
+//{{NO_DEPENDENCIES}}
+// Microsoft Developer Studio generated include file.
+// Used by TextDlg.rc
+//
+#define IDD_DIALOG_MAIN                 120
+#define IDR_TOOLBAR1                    130
+#define IDD_DIALOG1                     140
+#define IDD_DIALOG_REGEN                141
+#define IDD_DIALOG_CONFIG               142
+#define IDD_DIALOG_SAMPLE               143
+#define IDB_ARROW1                      150
+#define IDB_ARROW3                      151
+#define IDB_ARROW2                      152
+#define IDB_ARROW4                      153
+#define IDB_BOX0                        154
+#define IDB_BOX1                        155
+#define IDB_BOX2                        156
+#define IDB_BOX3                        157
+#define IDB_BOX4                        158
+#define IDB_BOX5                        159
+#define IDC_LIST                        1001
+#define IDC_LIST1                       1002
+#define IDC_COMBO_TEXT_UNIFONT          1003
+#define IDC_COMBO_TEXT_BIGFONT          1005
+#define IDC_COMBO_TEXTLAYER             1006
+#define IDC_TEXT_HEIGHT                 1007
+#define IDC_TEXT_WIDTH                  1008
+#define IDC_TEXT_HEIGHT_SPIN            1009
+#define IDC_TEXT_WIDTH_SPIN             1010
+#define IDC_TEXT_COLOR                  1011
+#define IDC_STATIC_TEXT                 1012
+#define IDC_TEXT_PENNO                  1013
+#define IDC_TEXT_PENWIDTH               1014
+#define IDC_COMBO_ARROWLAYER            1015
+#define IDC_ARROW_COLOR                 1017
+#define IDC_ARROW_SIZE                  1018
+#define IDC_ARROW_SPIN_SIZE             1019
+#define IDC_ARROW_PENNO                 1020
+#define IDC_ARROW_PENWIDTH              1021
+#define IDC_STATIC_ARROW                1022
+#define IDC_COMBO_ROOM_UNIFONT          1023
+#define IDC_COMBO_ROOM_BIGFONT          1024
+#define IDC_COMBO_ROOMLAYER             1025
+#define IDC_ROOM_COLOR                  1027
+#define IDC_ROOM_PENWIDTH               1028
+#define IDC_ROOM_PENNO                  1030
+#define IDC_STATIC_ROOM                 1031
+#define IDC_EDIT_ROOMTEXTH              1032
+#define IDC_SPIN_ROOMTH                 1033
+#define IDC_EDIT_ROOMTEXTW              1034
+#define IDC_SPIN_ROOMTW                 1035
+#define IDC_EDIT_BOXHEIGHT              1036
+#define IDC_SPIN_BOXHEIGHT              1037
+#define IDC_EDIT_DIGITNO                1038
+#define IDC_SPIN_AREADIGIT              1039
+#define IDC_EDIT_FLOOR1                 1040
+#define IDC_EDIT_FLOOR2                 1041
+#define IDC_EDIT_BASE                   1042
+#define IDC_EDIT_WALLEXT                1043
+#define IDC_EDIT_WALLINT                1044
+#define IDC_EDIT_WALLFIN                1045
+#define IDC_EDIT_CEILING1               1046
+#define IDC_EDIT_CEILING2               1047
+#define IDC_EDIT_REMARK                 1048
+#define IDC_EDIT_HEIGHT                 1049
+#define IDC_EDIT_AREA                   1050
+#define IDC_EDIT_ROOMNO                 1051
+#define IDC_EDIT_ROOMNAME               1052
+#define IDC_BUTTON_ADD                  1054
+#define IDC_BUTTON_DELETE               1056
+#define IDC_BUTTON_REGEN                1057
+#define IDC_BUTTON_STRETCH              1058
+#define IDC_BUTTON_REMOVE               1059
+#define IDC_BUTTON_DIRUP                1060
+#define IDC_BUTTON_FLOOR                1061
+#define IDC_BUTTON_BASE                 1062
+#define IDC_BUTTON_WALLEXT              1063
+#define IDC_BUTTON_WALLINT              1064
+#define IDC_BUTTON_CEILING              1065
+#define IDC_BUTTON_ROOMNAME             1066
+#define IDC_BUTTON_FINISH               1067
+#define IDC_BUTTON_PRINT                1068
+#define IDC_BUTTON_CONFIG               1069
+#define IDC_BUTTON_INFO                 1070
+#define IDC_POP_ROOMNAME                1072
+#define IDC_POP_FLOOR1                  1073
+#define IDC_POP_FLOOR2                  1074
+#define IDC_POP_BASE                    1075
+#define IDC_POP_WALLEXT                 1076
+#define IDC_POP_WALLINT                 1077
+#define IDC_POP_WALLFIN                 1078
+#define IDC_POP_CEILING1                1079
+#define IDC_POP_CEILING2                1080
+#define IDC_POP_REMARK                  1081
+#define IDC_COMBO_PROJECT               1083
+#define IDC_COMBO_DRIVE                 1084
+#define IDC_STATIC_CURPROJ              1085
+#define IDC_RADIO_ARROW1                1086
+#define IDC_RADIO_ARROW2                1087
+#define IDC_RADIO_ARROW3                1088
+#define IDC_RADIO_ARROW4                1089
+#define IDC_LIST_REGEN                  1090
+#define IDC_LIST_FOLDER                 1091
+#define IDC_STATIC_TITLE                1092
+#define IDC_BOX0                        1093
+#define IDC_BOX1                        1094
+#define IDC_BOX2                        1095
+#define IDC_BOX3                        1096
+#define IDC_BOX4                        1097
+#define IDC_BOX5                        1098
+#define IDC_STATIC_FOLDER               1099
+#define IDC_DWGTHUMBNAILCTRL            1100
+#define ID_ARROW1                       32771
+#define ID_ARROW2                       32772
+#define ID_ARROW3                       32773
+#define ID_ARROW4                       32774
+
+// Next default values for new objects
+// 
+#ifdef APSTUDIO_INVOKED
+#ifndef APSTUDIO_READONLY_SYMBOLS
+#define _APS_NEXT_RESOURCE_VALUE        161
+#define _APS_NEXT_COMMAND_VALUE         32775
+#define _APS_NEXT_CONTROL_VALUE         1120
+#define _APS_NEXT_SYMED_VALUE           101
+#endif
+#endif

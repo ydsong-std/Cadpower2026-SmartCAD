@@ -1,0 +1,10 @@
+
+LIBRARY      "Cp90Util"
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+	FontUtility
+	PlotManager
+	BlockMakeTools
+	UserMacroEdit

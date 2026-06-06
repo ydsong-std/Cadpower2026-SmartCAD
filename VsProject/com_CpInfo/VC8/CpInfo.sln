@@ -1,0 +1,26 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 9.00
+# Visual Studio 2005
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CpInfo", "CpInfo.vcproj", "{991FE94A-2E5F-4C55-82F6-871270DE8B74}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release_D|Win32 = Release_D|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{991FE94A-2E5F-4C55-82F6-871270DE8B74}.Debug|Win32.ActiveCfg = Debug|Win32
+		{991FE94A-2E5F-4C55-82F6-871270DE8B74}.Debug|Win32.Build.0 = Debug|Win32
+		{991FE94A-2E5F-4C55-82F6-871270DE8B74}.Release_D|Win32.ActiveCfg = Release_D|Win32
+		{991FE94A-2E5F-4C55-82F6-871270DE8B74}.Release_D|Win32.Build.0 = Release_D|Win32
+		{991FE94A-2E5F-4C55-82F6-871270DE8B74}.Release|Win32.ActiveCfg = Release|Win32
+		{991FE94A-2E5F-4C55-82F6-871270DE8B74}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		VCBuildHookUseVC7Paths = True
+	EndGlobalSection
+EndGlobal

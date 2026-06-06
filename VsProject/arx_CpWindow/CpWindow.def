@@ -1,0 +1,10 @@
+; CpWindow.def : Declares the module parameters for the DLL.
+
+LIBRARY      "CpWindow"
+;DESCRIPTION  'CpWindow Windows Dynamic Link Library'
+
+EXPORTS
+    acrxEntryPoint
+    ;_SetacrxPtp
+    acrxGetApiVersion
+	WindowPlanDraw

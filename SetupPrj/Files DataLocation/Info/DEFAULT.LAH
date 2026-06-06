@@ -1,0 +1,29 @@
+C01중심선,축선                      CEN            1           CEN
+C02기둥,기초,보,철골,철근등         COL            2           CONTINUOUS
+C03콘크리트 벽체(구조물),건물외곽선 COL            2           CONTINUOUS
+C04내력벽,신.증축건물,단면선등      COL            2           CONTINUOUS
+C05비내력벽,공간벽                  WAL            3           CONTINUOUS
+C06경략칸막이                       WAL            3           CONTINUOUS
+C07문,받침                          WID            4           CONTINUOUS
+C08창문                             WID            4           CONTINUOUS
+C09문,창문틀(단면선)                WID            4           CONTINUOUS
+C10가구(실내,부엌등),각종시설물     FUR            4           CONTINUOUS
+C11화장실,각종설비시설물            FUR            4           CONTINUOUS
+C12마감선,등고선                    FIN            5           CONTINUOUS
+C13해치,단열재등                    HAT            5           CONTINUOUS
+C14타일,외부재료마감,외부액서서리등 HAT            5           CONTINUOUS
+C15계단,엘리베이터                  COR            4           CONTINUOUS
+C16쓰레기 투입구,발코니,OPEN표시    COR            4           CONTINUOUS
+C17문자,숫자                        TEX            3           CONTINUOUS
+C18실명,축열번호등                  TIT            2           CONTINUOUS
+C19도면타이틀등                     TIT            2           CONTINUOUS
+C20각종 건축심볼,구조심볼,기호등    SYM            7           CONTINUOUS
+C21치수선                           DIM            7           CONTINUOUS
+C22치수선 숫자                      DIM            7           CONTINUOUS
+C23KEY PLAN,주차장                  SIT            7           CONTINUOUS
+C24도로,대지경계선,하수처리계통표시 SIT            7           CONTINUOUS
+C25조경시설물                       LAN            1           CONTINUOUS
+C26지적도,안내도,구적도등           SIT            7           CONTINUOUS
+C27실명박스등                       SYM            7           CONTINUOUS
+C28기타,범례등                      ETC            6           CONTINUOUS
+C29도면 양식                        FOR            4           CONTINUOUS

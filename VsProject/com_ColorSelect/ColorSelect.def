@@ -1,0 +1,8 @@
+; ColorSelect.def : Declares the module parameters for the DLL.
+
+LIBRARY      "ColorSelect"
+;DESCRIPTION  'ColorSelect Windows Dynamic Link Library'
+
+EXPORTS
+    ; Explicit exports can go here
+	ColorSelect @ 1

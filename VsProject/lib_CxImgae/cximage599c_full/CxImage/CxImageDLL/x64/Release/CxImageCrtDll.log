@@ -1,0 +1,363 @@
+﻿  CxImageCrtDll.cpp
+  tif_xfile.cpp
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\xiofile.h(24): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\tif_xfile.cpp(21): warning C4267: 'return': 'size_t'에서 'tsize_t'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\tif_xfile.cpp(27): warning C4267: 'return': 'size_t'에서 'tsize_t'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\tif_xfile.cpp(92): warning C4312: '형식 캐스트': 'int'에서 더 큰 'thandle_t'(으)로의 변환입니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\tif_xfile.cpp(102): warning C4311: '형식 캐스트': 'CxFile *'에서 'int'(으)로 포인터가 잘립니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\tif_xfile.cpp(102): warning C4302: '형식 캐스트': 'CxFile *'에서 'int'(으)로 잘립니다.
+  ximabmp.cpp
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\xiofile.h(24): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximabmp.cpp(186): warning C4311: '형식 캐스트': 'BYTE *'에서 'DWORD'(으)로 포인터가 잘립니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximabmp.cpp(186): warning C4302: '형식 캐스트': 'BYTE *'에서 'DWORD'(으)로 잘립니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximabmp.cpp(193): warning C4311: '형식 캐스트': 'BYTE *'에서 'DWORD'(으)로 포인터가 잘립니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximabmp.cpp(193): warning C4302: '형식 캐스트': 'BYTE *'에서 'DWORD'(으)로 잘립니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximabmp.cpp(210): warning C4311: '형식 캐스트': 'BYTE *'에서 'DWORD'(으)로 포인터가 잘립니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximabmp.cpp(210): warning C4302: '형식 캐스트': 'BYTE *'에서 'DWORD'(으)로 잘립니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximabmp.cpp(215): warning C4311: '형식 캐스트': 'BYTE *'에서 'DWORD'(으)로 포인터가 잘립니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximabmp.cpp(215): warning C4302: '형식 캐스트': 'BYTE *'에서 'DWORD'(으)로 잘립니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximabmp.cpp(294): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(337): note: 'strncpy' 선언을 참조하십시오.
+  ximadsp.cpp
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\xiofile.h(24): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+  ximaenc.cpp
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\xiofile.h(24): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximapng.h(66): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(337): note: 'strncpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximajas.h(65): warning C4267: 'return': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximajas.h(67): warning C4267: 'return': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(70): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(75): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(106): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(152): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(184): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(196): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(208): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(220): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(232): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(244): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(268): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(280): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(292): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(304): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(356): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(362): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(397): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(409): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(414): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(430): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(496): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(505): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(488): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(500): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(634): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(782): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(795): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(809): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(823): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(836): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(850): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(877): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(890): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(903): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(916): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(971): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaenc.cpp(977): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+  ximaexif.cpp
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\xiofile.h(24): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaexif.cpp(55): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaexif.cpp(71): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaexif.cpp(84): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaexif.cpp(92): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaexif.cpp(101): warning C4267: '=': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaexif.cpp(103): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaexif.cpp(123): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaexif.cpp(127): warning C4267: '=': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaexif.cpp(129): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaexif.cpp(216): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaexif.cpp(227): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaexif.cpp(234): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaexif.cpp(391): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaexif.cpp(412): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaexif.cpp(424): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaexif.cpp(556): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaexif.cpp(649): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaexif.cpp(672): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaexif.cpp(445): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(337): note: 'strncpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaexif.cpp(449): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(337): note: 'strncpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaexif.cpp(453): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(337): note: 'strncpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaexif.cpp(457): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(337): note: 'strncpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaexif.cpp(478): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(337): note: 'strncpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaexif.cpp(484): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(337): note: 'strncpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaexif.cpp(758): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaexif.cpp(801): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+  ximage.cpp
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\xiofile.h(24): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximage.cpp(156): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximage.cpp(168): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximage.cpp(202): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+  ximagif.cpp
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\xiofile.h(24): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximagif.cpp(122): warning C4244: '=': 'LONG_PTR'에서 'long'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximagif.cpp(313): warning C4267: '=': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximagif.cpp(440): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(337): note: 'strncpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximagif.cpp(516): warning C4244: '인수': 'LONG_PTR'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximagif.cpp(517): warning C4244: '인수': 'LONG_PTR'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximagif.cpp(806): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximagif.cpp(1262): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(337): note: 'strncpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximagif.cpp(1265): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(337): note: 'strncpy' 선언을 참조하십시오.
+  ximahist.cpp
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\xiofile.h(24): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+  ximaico.cpp
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\xiofile.h(24): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaico.cpp(18): warning C4244: '초기화 중': 'LONG_PTR'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaico.cpp(203): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaico.cpp(229): warning C4838: 'int'에서 'DWORD'(으)로의 변환에는 축소 변환이 필요합니다.
+  ximainfo.cpp
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\xiofile.h(24): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximainfo.cpp(23): warning C4244: 'return': 'const LONG_PTR'에서 'long'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximainfo.cpp(74): warning C4244: 'return': 'const LONG_PTR'에서 'long'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximainfo.cpp(82): warning C4244: 'return': 'const LONG_PTR'에서 'long'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximainfo.cpp(232): warning C4244: '=': 'LONG_PTR'에서 'long'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximainfo.cpp(233): warning C4244: '=': 'LONG_PTR'에서 'long'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximainfo.cpp(281): warning C4244: 'return': 'const LONG_PTR'에서 'long'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximainfo.cpp(290): warning C4244: 'return': 'const LONG_PTR'에서 'long'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximainfo.cpp(345): warning C4244: 'return': 'const LONG_PTR'에서 'long'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximainfo.cpp(353): warning C4244: 'return': 'const LONG_PTR'에서 'long'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  ximaint.cpp
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\xiofile.h(24): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximaint.cpp(660): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  ximaj2k.cpp
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\xiofile.h(24): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+  ximajas.cpp
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\xiofile.h(24): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximajas.h(65): warning C4267: 'return': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximajas.h(67): warning C4267: 'return': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximajas.cpp(116): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(337): note: 'strncpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximajas.cpp(137): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximajas.cpp(222): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximajas.cpp(225): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximajas.cpp(228): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximajas.cpp(231): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximajas.cpp(235): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximajas.cpp(242): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(1772): note: 'sprintf' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximajas.cpp(250): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(337): note: 'strncpy' 선언을 참조하십시오.
+  ximajbg.cpp
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\xiofile.h(24): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+  ximajpg.cpp
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\xiofile.h(24): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximajpg.cpp(271): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximajpg.cpp(317): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+  ximalpha.cpp
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\xiofile.h(24): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+  ximalyr.cpp
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\xiofile.h(24): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximalyr.cpp(24): warning C4244: 'return': 'const LONG_PTR'에서 'long'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximalyr.cpp(32): warning C4244: '=': 'LONG_PTR'에서 'long'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximalyr.cpp(66): warning C4244: '=': 'LONG_PTR'에서 'long'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximalyr.cpp(101): warning C4244: '=': 'LONG_PTR'에서 'long'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  ximamng.cpp
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\xiofile.h(24): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+  ximapal.cpp
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\xiofile.h(24): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+  코드를 생성하고 있습니다...
+  컴파일하고 있습니다...
+  ximapcx.cpp
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\xiofile.h(24): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximapcx.cpp(143): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(337): note: 'strncpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximapcx.cpp(292): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(337): note: 'strncpy' 선언을 참조하십시오.
+  ximapng.cpp
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\xiofile.h(24): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximapng.h(66): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(337): note: 'strncpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximapng.cpp(17): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximapng.cpp(260): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(337): note: 'strncpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximapng.cpp(498): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(337): note: 'strncpy' 선언을 참조하십시오.
+  ximasel.cpp
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\xiofile.h(24): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+  ximatga.cpp
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\xiofile.h(24): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximatga.cpp(106): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(337): note: 'strncpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximatga.cpp(119): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+  ximath.cpp
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\xiofile.h(24): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+  ximatif.cpp
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\xiofile.h(24): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximatif.cpp(422): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(337): note: 'strncpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximatif.cpp(451): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(337): note: 'strncpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximatif.cpp(483): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(337): note: 'strncpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximatif.cpp(590): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(1772): note: 'sprintf' 선언을 참조하십시오.
+  ximatran.cpp
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\xiofile.h(24): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximatran.cpp(2286): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+  ximawbmp.cpp
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\xiofile.h(24): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximawbmp.cpp(45): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(337): note: 'strncpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximawbmp.cpp(59): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+  ximawmf.cpp
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\xiofile.h(24): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximawmf.cpp(106): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximawmf.cpp(117): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximawmf.cpp(123): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximawmf.cpp(164): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximawmf.cpp(192): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximawmf.cpp(282): warning C4267: '=': 'size_t'에서 'long'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximawmf.cpp(314): warning C4267: '=': 'size_t'에서 'long'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximawmf.cpp(329): warning C4267: '=': 'size_t'에서 'long'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximawmf.cpp(397): warning C4267: '초기화 중': 'size_t'에서 'long'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximawmf.cpp(430): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+  ximawnd.cpp
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximawnd.cpp : warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\xiofile.h(24): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(207): note: 'fopen' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximawnd.cpp(60): warning C4244: '초기화 중': 'SIZE_T'에서 'DWORD'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximawnd.cpp(209): warning C4311: '형식 캐스트': 'BYTE *'에서 'DWORD'(으)로 포인터가 잘립니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximawnd.cpp(209): warning C4302: '형식 캐스트': 'BYTE *'에서 'DWORD'(으)로 잘립니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximawnd.cpp(216): warning C4311: '형식 캐스트': 'BYTE *'에서 'DWORD'(으)로 포인터가 잘립니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximawnd.cpp(216): warning C4302: '형식 캐스트': 'BYTE *'에서 'DWORD'(으)로 잘립니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximawnd.cpp(233): warning C4311: '형식 캐스트': 'BYTE *'에서 'DWORD'(으)로 포인터가 잘립니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximawnd.cpp(233): warning C4302: '형식 캐스트': 'BYTE *'에서 'DWORD'(으)로 잘립니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximawnd.cpp(238): warning C4311: '형식 캐스트': 'BYTE *'에서 'DWORD'(으)로 포인터가 잘립니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximawnd.cpp(238): warning C4302: '형식 캐스트': 'BYTE *'에서 'DWORD'(으)로 잘립니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximawnd.cpp(385): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\string.h(132): note: 'strcpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximawnd.cpp(850): warning C4996: '_tcsncpy': This function or variable may be unsafe. Consider using _tcsncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\tchar.h(1551): note: '_tcsncpy' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximawnd.cpp(1092): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(1772): note: 'sprintf' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\cximage\ximawnd.cpp(1104): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(1772): note: 'sprintf' 선언을 참조하십시오.
+  xmemfile.cpp
+  코드를 생성하고 있습니다...
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Professional\Common7\IDE\VC\VCTargets\Microsoft.CppBuild.targets(1202,5): warning MSB8012: TargetPath(C:\CADDEV\WORK_SOURCE\CP2019_SRC_LT_WORK\VsProject\lib_CxImgae\cximage599c_full\x64\Release\CxImageCrtDll.dll)이(가) Linker의 OutputFile 속성 값(C:\CADDEV\WORK_SOURCE\CP2019_SRC_LT_WORK\VsProject\lib_CxImgae\cximage599c_full\bin\cximagecrt.dll)과 일치하지 않습니다. 이로 인해 프로젝트가 잘못 빌드될 수 있습니다. 이를 수정하려면 $(OutDir), $(TargetName) 및 $(TargetExt) 속성 값이 %(Link.OutputFile)에 지정된 값과 일치해야 합니다.
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Professional\Common7\IDE\VC\VCTargets\Microsoft.CppBuild.targets(1204,5): warning MSB8012: TargetName(CxImageCrtDll)이(가) Linker의 OutputFile 속성 값(cximagecrt)과 일치하지 않습니다. 이로 인해 프로젝트가 잘못 빌드될 수 있습니다. 이를 수정하려면 $(OutDir), $(TargetName) 및 $(TargetExt) 속성 값이 %(Link.OutputFile)에 지정된 값과 일치해야 합니다.
+     .\Release\cximagecrt.lib 라이브러리 및 .\Release\cximagecrt.exp 개체를 생성하고 있습니다.
+  CxImageCrtDll.vcxproj -> C:\CADDEV\WORK_SOURCE\CP2019_SRC_LT_WORK\VsProject\lib_CxImgae\cximage599c_full\x64\Release\CxImageCrtDll.dll

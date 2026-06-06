@@ -1,0 +1,502 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Korean resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#pragma code_page(1252)\r\n"
+    "#endif\r\n"
+    "#include ""res\\Cp90SymDraw2.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""afxres.rc""         // Standard components\r\n"
+    "#endif\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ELEVATION_SYMBOL_DRAW_DLG DIALOGEX 0, 0, 278, 267
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_TOOLWINDOW
+CAPTION "입면 부호 그리기"
+FONT 9, "굴림"
+BEGIN
+    DEFPUSHBUTTON   "확  인",IDOK,87,246,50,14
+    PUSHBUTTON      "취  소",IDCANCEL,140,246,50,14
+    CONTROL         "",IDC_ESD_SYMBOL1,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE | WS_GROUP,13,18,82,56
+    CONTROL         "",IDC_ESD_SYMBOL2,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,98,18,82,56
+    CONTROL         "",IDC_ESD_SYMBOL3,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,183,18,82,56
+    CONTROL         "",IDC_ESD_SYMBOL4,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,13,76,82,56
+    GROUPBOX        "이미지",IDC_STATIC,7,7,264,130,WS_GROUP
+    CONTROL         "내부 채우기",IDC_ESD_FILL,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,15,150,60,10
+    EDITTEXT        IDC_ESD_DIAMETER,60,164,40,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_ESD_TEXT_HEIGHT,60,197,40,14,ES_AUTOHSCROLL
+    COMBOBOX        IDC_ESD_TEXT_STYLE,60,214,72,56,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_ESD_SYM_LAYER,174,152,64,56,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_ESD_SYM_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    174,168,34,14
+    COMBOBOX        IDC_ESD_TXT_LAYER,174,185,64,56,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_ESD_TXT_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    174,201,34,14
+    GROUPBOX        "문자 유형",IDC_STATIC,7,187,130,46
+    LTEXT           "문자 높이:",IDC_STATIC,15,197,41,14,SS_CENTERIMAGE
+    LTEXT           "문자 유형:",IDC_STATIC,15,214,41,14,SS_CENTERIMAGE
+    GROUPBOX        "설정값",IDC_STATIC,7,140,130,43
+    LTEXT           "원의 직경:",IDC_STATIC,15,164,41,14,SS_CENTERIMAGE
+    GROUPBOX        "레이어 및 색상",IDC_STATIC,141,139,130,94
+    LTEXT           "심볼:",IDC_STATIC,147,152,25,14,SS_CENTERIMAGE
+    LTEXT           "문자:",IDC_STATIC,148,185,25,14,SS_CENTERIMAGE
+    LTEXT           "BYLAYER",IDC_ESD_SYM_COLOR_TEXT,212,168,50,14,
+                    SS_CENTERIMAGE
+    LTEXT           "BYLAYER",IDC_ESD_TXT_COLOR_TEXT,212,201,50,14,
+                    SS_CENTERIMAGE
+END
+
+IDD_LINE_SYMBOL_DRAW_DLG DIALOGEX 0, 0, 293, 217
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_TOOLWINDOW
+CAPTION "우수,오수,동선 그리기"
+FONT 9, "굴림"
+BEGIN
+    DEFPUSHBUTTON   "확  인",IDOK,95,196,50,14
+    PUSHBUTTON      "취  소",IDCANCEL,148,196,50,14
+    CONTROL         "",IDC_LSD_IMAGE1,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE | WS_GROUP,12,17,87,54
+    CONTROL         "",IDC_LSD_IMAGE2,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,103,17,87,54
+    CONTROL         "",IDC_LSD_IMAGE3,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,194,18,87,54
+    CONTROL         "",IDC_LSD_IMAGE4,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,12,74,87,54
+    CONTROL         "",IDC_LSD_IMAGE5,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,103,74,87,54
+    EDITTEXT        IDC_LSD_DIST_A,49,146,32,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_LSD_DIST_B,125,146,32,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_LSD_DIST_C,49,163,32,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_LSD_DIST_D,125,163,32,14,ES_AUTOHSCROLL
+    COMBOBOX        IDC_LSD_LAYER,206,146,76,64,CBS_DROPDOWNLIST | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_LSD_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,206,
+                    163,28,14
+    GROUPBOX        "이미지",IDC_STATIC,7,7,279,125
+    GROUPBOX        "간격",IDC_STATIC,7,136,156,47
+    LTEXT           "간격(A):",IDC_STATIC,14,146,33,14,SS_CENTERIMAGE
+    LTEXT           "높이(C):",IDC_STATIC,14,163,33,14,SS_CENTERIMAGE
+    LTEXT           "간격(B):",IDC_STATIC,90,146,33,14,SS_CENTERIMAGE
+    LTEXT           "높이(D):",IDC_STATIC,90,163,33,14,SS_CENTERIMAGE
+    GROUPBOX        "레이어 및 색상",IDC_STATIC,171,136,115,47
+    LTEXT           "심볼:",IDC_STATIC,178,146,21,12,SS_CENTERIMAGE
+    LTEXT           "BYLAYER",IDC_LSD_COLOR_TEXT,238,163,41,14,
+                    SS_CENTERIMAGE
+END
+
+IDD_SECTION_SYMBOL_DRAW_DLG DIALOGEX 0, 0, 342, 247
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_TOOLWINDOW
+CAPTION "단면 부호 그리기"
+FONT 9, "굴림"
+BEGIN
+    DEFPUSHBUTTON   "확  인",IDOK,231,226,50,14
+    PUSHBUTTON      "취  소",IDCANCEL,285,226,50,14
+    CONTROL         "",IDC_SED_SYMBOL1,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE | WS_GROUP,12,18,77,56
+    CONTROL         "",IDC_SED_SYMBOL2,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,92,18,77,56
+    CONTROL         "",IDC_SED_SYMBOL3,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,172,18,77,56
+    CONTROL         "",IDC_SED_SYMBOL4,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,252,18,77,56
+    CONTROL         "",IDC_SED_SYMBOL5,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,12,77,77,56
+    CONTROL         "",IDC_SED_SYMBOL6,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,92,77,77,56
+    CONTROL         "",IDC_SED_SYMBOL7,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,172,77,77,56
+    CONTROL         "",IDC_SED_SYMBOL8,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,252,77,77,56
+    GROUPBOX        "이미지",IDC_STATIC,7,7,328,131,WS_GROUP
+    EDITTEXT        IDC_SED_TEXT_HEIGHT,66,152,40,14,ES_AUTOHSCROLL
+    COMBOBOX        IDC_SED_TEXT_STYLE,66,169,72,64,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_SED_SYM_LAYER,48,202,57,56,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_SED_SYM_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    110,201,32,15
+    COMBOBOX        IDC_SED_TXT_LAYER,48,219,57,56,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_SED_TXT_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    110,219,32,15
+    EDITTEXT        IDC_SED_NUM,257,152,43,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_SED_CODE,257,171,43,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_SED_NO,257,191,43,14,ES_AUTOHSCROLL
+    GROUPBOX        "설정값",IDC_STATIC,200,141,135,71
+    GROUPBOX        "문자",IDC_STATIC,7,142,187,46
+    LTEXT           "단면 갯수:",IDC_STATIC,206,152,41,14,SS_CENTERIMAGE
+    LTEXT           "단면 코드:",IDC_STATIC,206,171,41,14,SS_CENTERIMAGE
+    LTEXT           "단면 번호:",IDC_STATIC,206,191,41,14,SS_CENTERIMAGE
+    LTEXT           "문자 높이:",IDC_STATIC,15,152,41,14,SS_CENTERIMAGE
+    LTEXT           "문자 유형:",IDC_STATIC,15,169,41,14,SS_CENTERIMAGE
+    GROUPBOX        "레이어 및 색상",IDC_STATIC,7,192,187,47
+    LTEXT           "심볼(A):",IDC_STATIC,12,202,33,12,SS_CENTERIMAGE
+    LTEXT           "BYLAYER",IDC_SED_SYM_COLOR_TEXT,147,201,46,15,
+                    SS_CENTERIMAGE
+    LTEXT           "문자(B):",IDC_STATIC,12,219,33,12,SS_CENTERIMAGE
+    LTEXT           "BYLAYER",IDC_SED_TXT_COLOR_TEXT,147,219,46,15,
+                    SS_CENTERIMAGE
+END
+
+IDD_STRUCTURE_MARK_DRAW_DLG DIALOGEX 0, 0, 294, 313
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_TOOLWINDOW
+CAPTION "구조 부호 그리기"
+FONT 9, "굴림"
+BEGIN
+    DEFPUSHBUTTON   "확  인",IDOK,95,292,50,14
+    PUSHBUTTON      "취  소",IDCANCEL,148,292,50,14
+    CONTROL         "",IDC_SMS_SYMBOL1,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE | WS_GROUP,13,19,88,57
+    CONTROL         "",IDC_SMS_SYMBOL2,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,103,19,88,57
+    CONTROL         "",IDC_SMS_SYMBOL3,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,193,19,88,57
+    CONTROL         "",IDC_SMS_SYMBOL4,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,13,79,88,57
+    CONTROL         "",IDC_SMS_SYMBOL5,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,103,79,88,57
+    CONTROL         "",IDC_SMS_SYMBOL6,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,193,79,88,57
+    GROUPBOX        "이미지",IDC_STATIC,7,7,280,135,WS_GROUP
+    CONTROL         "그룹 번호 지정",IDC_SMS_GROUP,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,14,158,72,10
+    EDITTEXT        IDC_SMS_TEXT_HEIGHT,61,189,40,14,ES_AUTOHSCROLL
+    COMBOBOX        IDC_SMS_TEXT_STYLE,61,207,75,64,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_SMS_SYM_LAYER,41,243,50,64,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_SMS_SYM_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    94,243,29,14
+    COMBOBOX        IDC_SMS_TXT_LAYER,41,260,50,64,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_SMS_TXT_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    94,260,29,14
+    CONTROL         "",IDC_SMS_SUB_SYMBOL1,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE | WS_GROUP,181,157,49,36
+    CONTROL         "",IDC_SMS_SUB_SYMBOL2,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,234,157,49,36
+    CONTROL         "",IDC_SMS_SUB_SYMBOL3,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,181,197,49,36
+    CONTROL         "",IDC_SMS_SUB_SYMBOL4,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,234,197,49,36
+    CONTROL         "",IDC_SMS_SUB_SYMBOL5,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,181,237,49,36
+    CONTROL         "",IDC_SMS_SUB_SYMBOL6,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,234,237,49,36
+    GROUPBOX        "심볼 유형",IDC_STATIC,176,146,111,133,WS_GROUP
+    GROUPBOX        "설정값",IDC_STATIC,7,146,165,29
+    GROUPBOX        "문자 유형",IDC_STATIC,7,179,165,47
+    LTEXT           "문자 높이:",IDC_STATIC,14,189,41,14,SS_CENTERIMAGE
+    LTEXT           "문자 유형:",IDC_STATIC,14,207,41,14,SS_CENTERIMAGE
+    GROUPBOX        "레이어 및 색상",IDC_STATIC,7,230,165,49
+    LTEXT           "심 볼:",IDC_STATIC,14,243,24,14,SS_CENTERIMAGE
+    LTEXT           "BYLAYER",IDC_SMS_SYM_COLOR_TEXT,128,243,39,14,
+                    SS_CENTERIMAGE
+    LTEXT           "문 자:",IDC_STATIC,14,260,24,14,SS_CENTERIMAGE
+    LTEXT           "BYLAYER",IDC_SMS_TXT_COLOR_TEXT,128,260,39,14,
+                    SS_CENTERIMAGE
+END
+
+IDD_TITLE_SYMBOL_DRAW_DLG DIALOGEX 0, 0, 290, 257
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_TOOLWINDOW
+CAPTION "도면 타이틀 부호 그리기"
+FONT 9, "굴림"
+BEGIN
+    DEFPUSHBUTTON   "확  인",IDOK,93,236,50,14
+    PUSHBUTTON      "취  소",IDCANCEL,146,236,50,14
+    GROUPBOX        "심볼 이미지",IDC_STATIC,7,7,276,83
+    GROUPBOX        "입력 데이타",IDC_STATIC,7,178,276,49
+    LTEXT           "도면 코드:",IDC_STATIC,13,190,41,14,SS_CENTERIMAGE
+    LTEXT           "도면 번호:",IDC_STATIC,131,190,41,14,SS_CENTERIMAGE
+    LTEXT           "도면명:",IDC_STATIC,13,208,29,14,SS_CENTERIMAGE
+    EDITTEXT        IDC_TIT_DRAWING_CODE,57,190,40,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_TIT_DRAWING_NUM,175,190,40,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_TIT_DRAWING_NAME,57,208,219,14,ES_AUTOHSCROLL
+    GROUPBOX        "문자",IDC_STATIC,7,94,122,47
+    LTEXT           "문자 유형:",IDC_STATIC,13,105,41,14,SS_CENTERIMAGE
+    LTEXT           "문자 높이:",IDC_STATIC,13,122,41,14,SS_CENTERIMAGE
+    EDITTEXT        IDC_TIT_TEXT_HEIGHT,58,122,40,14,ES_AUTOHSCROLL
+    COMBOBOX        IDC_TIT_STYLE_LIST,58,105,65,56,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    GROUPBOX        "설정값",IDC_STATIC,7,145,121,29
+    LTEXT           "원지름:",IDC_STATIC,13,155,29,14,SS_CENTERIMAGE
+    EDITTEXT        IDC_TIT_CIRCLE_DIAMETER,58,155,40,14,ES_AUTOHSCROLL
+    GROUPBOX        "레이어 및 색상",IDC_STATIC,134,94,149,81
+    LTEXT           "심볼(A):",IDC_STATIC,140,104,33,12,SS_CENTERIMAGE
+    LTEXT           "문자(B):",IDC_STATIC,141,139,33,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_TIT_SYMBOL_LAYER,188,104,73,48,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_TIT_TEXT_LAYER,188,139,72,48,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_TIT_SYMBOL_COLOR,"Button",BS_OWNERDRAW | 
+                    WS_TABSTOP,188,120,34,14
+    LTEXT           "BYLAYER",IDC_TIT_SYMBOL_COLOR_TEXT,227,120,50,12,
+                    SS_CENTERIMAGE
+    CONTROL         "",IDC_TIT_TEXT_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    188,155,34,14
+    LTEXT           "BYLAYER",IDC_TIT_TEXT_COLOR_TEXT,227,155,50,12,
+                    SS_CENTERIMAGE
+    CONTROL         "",IDC_TIT_SYMBOL1,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE | WS_GROUP,12,18,86,67
+    CONTROL         "",IDC_TIT_SYMBOL2,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,102,18,86,67
+    CONTROL         "",IDC_TIT_SYMBOL3,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,192,18,86,67
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_ESD_SYMBOL1         BITMAP  DISCARDABLE     "res\\esd_symb1.bmp"
+IDB_ESD_SYMBOL2         BITMAP  DISCARDABLE     "res\\esd_symb2.bmp"
+IDB_ESD_SYMBOL3         BITMAP  DISCARDABLE     "res\\esd_symb3.bmp"
+IDB_ESD_SYMBOL4         BITMAP  DISCARDABLE     "res\\esd_symb4.bmp"
+IDB_LSD_SYMBOL1         BITMAP  DISCARDABLE     "res\\lsd_symb1.bmp"
+IDB_LSD_SYMBOL2         BITMAP  DISCARDABLE     "res\\lsd_symb2.bmp"
+IDB_LSD_SYMBOL3         BITMAP  DISCARDABLE     "res\\lsd_symb3.bmp"
+IDB_LSD_SYMBOL4         BITMAP  DISCARDABLE     "res\\lsd_symb4.bmp"
+IDB_LSD_SYMBOL5         BITMAP  DISCARDABLE     "res\\lsd_symb5.bmp"
+IDB_SED_SYMBOL1         BITMAP  DISCARDABLE     "res\\sed_symb1.bmp"
+IDB_SED_SYMBOL2         BITMAP  DISCARDABLE     "res\\sed_symb2.bmp"
+IDB_SED_SYMBOL3         BITMAP  DISCARDABLE     "res\\sed_symb3.bmp"
+IDB_SED_SYMBOL4         BITMAP  DISCARDABLE     "res\\sed_symb4.bmp"
+IDB_SED_SYMBOL5         BITMAP  DISCARDABLE     "res\\sed_symb5.bmp"
+IDB_SED_SYMBOL6         BITMAP  DISCARDABLE     "res\\sed_symb6.bmp"
+IDB_SED_SYMBOL7         BITMAP  DISCARDABLE     "res\\sed_symb7.bmp"
+IDB_SED_SYMBOL8         BITMAP  DISCARDABLE     "res\\sed_symb8.bmp"
+IDB_SMS_B1              BITMAP  DISCARDABLE     "res\\sms_b1.bmp"
+IDB_SMS_B2              BITMAP  DISCARDABLE     "res\\sms_b2.bmp"
+IDB_SMS_B3              BITMAP  DISCARDABLE     "res\\sms_b3.bmp"
+IDB_SMS_B4              BITMAP  DISCARDABLE     "res\\sms_b4.bmp"
+IDB_SMS_B5              BITMAP  DISCARDABLE     "res\\sms_b5.bmp"
+IDB_SMS_B6              BITMAP  DISCARDABLE     "res\\sms_b6.bmp"
+IDB_SMS_C1              BITMAP  DISCARDABLE     "res\\sms_c1.bmp"
+IDB_SMS_C2              BITMAP  DISCARDABLE     "res\\sms_c2.bmp"
+IDB_SMS_C3              BITMAP  DISCARDABLE     "res\\sms_c3.bmp"
+IDB_SMS_C4              BITMAP  DISCARDABLE     "res\\sms_c4.bmp"
+IDB_SMS_C5              BITMAP  DISCARDABLE     "res\\sms_c5.bmp"
+IDB_SMS_C6              BITMAP  DISCARDABLE     "res\\sms_c6.bmp"
+IDB_SMS_F1              BITMAP  DISCARDABLE     "res\\sms_f1.bmp"
+IDB_SMS_F2              BITMAP  DISCARDABLE     "res\\sms_f2.bmp"
+IDB_SMS_F3              BITMAP  DISCARDABLE     "res\\sms_f3.bmp"
+IDB_SMS_F4              BITMAP  DISCARDABLE     "res\\sms_f4.bmp"
+IDB_SMS_F5              BITMAP  DISCARDABLE     "res\\sms_f5.bmp"
+IDB_SMS_F6              BITMAP  DISCARDABLE     "res\\sms_f6.bmp"
+IDB_SMS_G1              BITMAP  DISCARDABLE     "res\\sms_g1.bmp"
+IDB_SMS_G2              BITMAP  DISCARDABLE     "res\\sms_g2.bmp"
+IDB_SMS_G3              BITMAP  DISCARDABLE     "res\\sms_g3.bmp"
+IDB_SMS_G4              BITMAP  DISCARDABLE     "res\\sms_g4.bmp"
+IDB_SMS_G5              BITMAP  DISCARDABLE     "res\\sms_g5.bmp"
+IDB_SMS_G6              BITMAP  DISCARDABLE     "res\\sms_g6.bmp"
+IDB_SMS_S1              BITMAP  DISCARDABLE     "res\\sms_s1.bmp"
+IDB_SMS_S2              BITMAP  DISCARDABLE     "res\\sms_s2.bmp"
+IDB_SMS_S3              BITMAP  DISCARDABLE     "res\\sms_s3.bmp"
+IDB_SMS_S4              BITMAP  DISCARDABLE     "res\\sms_s4.bmp"
+IDB_SMS_S5              BITMAP  DISCARDABLE     "res\\sms_s5.bmp"
+IDB_SMS_S6              BITMAP  DISCARDABLE     "res\\sms_s6.bmp"
+IDB_SMS_SUB_SYMBOL1     BITMAP  DISCARDABLE     "res\\sms_sub1.bmp"
+IDB_SMS_SUB_SYMBOL2     BITMAP  DISCARDABLE     "res\\sms_sub2.bmp"
+IDB_SMS_SUB_SYMBOL3     BITMAP  DISCARDABLE     "res\\sms_sub3.bmp"
+IDB_SMS_SUB_SYMBOL4     BITMAP  DISCARDABLE     "res\\sms_sub4.bmp"
+IDB_SMS_SUB_SYMBOL5     BITMAP  DISCARDABLE     "res\\sms_sub5bmp.bmp"
+IDB_SMS_SUB_SYMBOL6     BITMAP  DISCARDABLE     "res\\sms_sub6.bmp"
+IDB_SMS_W1              BITMAP  DISCARDABLE     "res\\sms_w1.bmp"
+IDB_SMS_W2              BITMAP  DISCARDABLE     "res\\sms_w2.bmp"
+IDB_SMS_W3              BITMAP  DISCARDABLE     "res\\sms_w3.bmp"
+IDB_SMS_W4              BITMAP  DISCARDABLE     "res\\sms_w4.bmp"
+IDB_SMS_W5              BITMAP  DISCARDABLE     "res\\sms_w5.bmp"
+IDB_SMS_W6              BITMAP  DISCARDABLE     "res\\sms_w6.bmp"
+IDB_TIT_SYMBOL1         BITMAP  MOVEABLE PURE   "res\\tit_symb1.bmp"
+IDB_TIT_SYMBOL2         BITMAP  MOVEABLE PURE   "res\\tit_symb2.bmp"
+IDB_TIT_SYMBOL3         BITMAP  MOVEABLE PURE   "res\\tit_symb3.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO DISCARDABLE 
+BEGIN
+    IDD_ELEVATION_SYMBOL_DRAW_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 271
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 260
+    END
+
+    IDD_LINE_SYMBOL_DRAW_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 286
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 210
+    END
+
+    IDD_SECTION_SYMBOL_DRAW_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 335
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 240
+    END
+
+    IDD_STRUCTURE_MARK_DRAW_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 287
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 306
+    END
+
+    IDD_TITLE_SYMBOL_DRAW_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 283
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 250
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+#ifndef _MAC
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 9,0,0,15
+ PRODUCTVERSION 10,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "Comments", "iknow\0"
+            VALUE "CompanyName", "NCP\0"
+            VALUE "FileDescription", "Cp90SymDraw2 ARX\0"
+            VALUE "FileVersion", "9, 0, 0, 15\0"
+            VALUE "InternalName", "Cp90SymDraw2\0"
+            VALUE "LegalCopyright", "NCP Copyright (C) 2002\0"
+            VALUE "LegalTrademarks", "\0"
+            VALUE "OriginalFilename", "Cp90SymDraw2.irx\0"
+            VALUE "PrivateBuild", "\0"
+            VALUE "ProductName", "CP\0"
+            VALUE "ProductVersion", "10, 0, 0, 1\0"
+            VALUE "SpecialBuild", "\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+#endif    // !_MAC
+
+#endif    // Korean resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE 9, 1
+#pragma code_page(1252)
+#endif
+#include "res\Cp90SymDraw2.rc2"  // non-Microsoft Visual C++ edited resources
+#include "afxres.rc"         // Standard components
+#endif
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

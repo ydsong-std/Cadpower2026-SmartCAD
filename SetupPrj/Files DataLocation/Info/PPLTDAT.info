@@ -1,0 +1,26 @@
+[PLOTMAIN]
+LastDir=C:\
+[PLOTITEM]
+Device=Automation JPG.pc3
+Media=Sun Hi-Res (1600.00 x 1280.00 Pixels)
+CTBSTB=monochrome.ctb:monochrome.stb
+Rotation=0'
+ScaleToFit=Y
+Scale=
+LineWeight=Y
+TypeAll=¹üÀ§:
+Center=Y
+OffsetX=
+OffsetY=
+Copies=1
+[DBAPPLY]
+DelFilter=1
+DelGhost=1
+DelEmptyGroup=1
+Purge=1
+UpdateLimits=1
+ZoomExtents=1
+MakePreview=1
+InitUcs=0
+ConvertFormat=0
+FormatSelect=0

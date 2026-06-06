@@ -1,0 +1,40 @@
+﻿  tif_xfile.cpp
+  ximabmp.cpp
+  ximadsp.cpp
+  ximaenc.cpp
+  ximaexif.cpp
+  xImage.cpp
+  ximagif.cpp
+  ximahist.cpp
+  ximaico.cpp
+ximaico.cpp(229): warning C4838: 'int'에서 'DWORD'(으)로의 변환에는 축소 변환이 필요합니다.
+  ximainfo.cpp
+  ximaint.cpp
+ximaint.cpp(661): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  ximaj2k.cpp
+  ximajas.cpp
+  ximajbg.cpp
+  ximajpg.cpp
+  ximalpha.cpp
+  ximalyr.cpp
+  ximamng.cpp
+  ximapal.cpp
+  ximapcx.cpp
+  코드를 생성하고 있습니다...
+  컴파일하고 있습니다...
+  ximapng.cpp
+  ximasel.cpp
+  ximatga.cpp
+  ximath.cpp
+  ximatif.cpp
+  ximatran.cpp
+  ximawbmp.cpp
+  ximawmf.cpp
+  ximawnd.cpp
+ximawnd.cpp : warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  xmemfile.cpp
+  코드를 생성하고 있습니다...
+ximamng.obj : warning LNK4221: 이 개체 파일은 이전에 정의되지 않은 공용 기호를 정의하지 않으므로 이 라이브러리를 사용하는 어떠한 링크 작업에도 사용되지 않습니다.
+ximajbg.obj : warning LNK4221: 이 개체 파일은 이전에 정의되지 않은 공용 기호를 정의하지 않으므로 이 라이브러리를 사용하는 어떠한 링크 작업에도 사용되지 않습니다.
+ximaj2k.obj : warning LNK4221: 이 개체 파일은 이전에 정의되지 않은 공용 기호를 정의하지 않으므로 이 라이브러리를 사용하는 어떠한 링크 작업에도 사용되지 않습니다.
+  cximage.vcxproj -> F:\DEV\Source\CADPOWER\CP2018_SRC_FULL\VsProject\lib_CxImgae\cximage599c_full\cximage\Win32_Release\cximage.lib

@@ -1,0 +1,178 @@
+﻿SetupPrj.zip
+VsProject/com_LiveUpdateEXE/VC8/x64_Release_R22/LiveUpdateEXE.tlog
+VsProject/com_LiveUpdateEXE/VC8/x64_Release_R22
+VsProject/com_LiveUpdateDLL/VC8/x64_Release_R22/LiveUpdateDLL.tlog
+VsProject/com_LiveUpdateDLL/VC8/x64_Release_R22
+VsProject/com_CpUserInfo/VC8/x64_Release_R22
+VsProject/com_CpRename/VC8/x64_Release_R22
+VsProject/com_CpRegister/VC8/x64_Release_R22
+VsProject/com_CpRecover/VC8/x64_Release_R22
+VsProject/@Bin/SelLType/x64_Release_R22
+VsProject/@Bin/SelLayer/x64_Release_R22
+VsProject/@Bin/ScaleChecker/x64_Release_R22
+VsProject/@Bin/RCadLib/x64_Release_R22
+VsProject/@Bin/PropTree/x64_Release_R22
+VsProject/@Bin/LeaderUi/x64_Release_R22
+VsProject/@Bin/Leader/x64_Release_R22
+VsProject/@Bin/KcrxLib/x64_Release_R22
+VsProject/@Bin/GridDlg/x64_Release_R22
+VsProject/@Bin/CPXloader/x64_Release_R22
+VsProject/@Bin/CpWindow2/x64_Release_R22
+VsProject/@Bin/CpWindow/x64_Release_R22
+VsProject/@Bin/CpWallMod/x64_Release_R22
+VsProject/@Bin/CpWallHatch2/x64_Release_R22
+VsProject/@Bin/CpWall/x64_Release_R22
+VsProject/@Bin/CpVersion/x64_Release_R22_MT
+VsProject/@Bin/CpVersion/x64_Release_R22
+VsProject/@Bin/CpUtMdiTab/x64_Release_R22
+VsProject/@Bin/CpUtilityTools/x64_Release_R22
+VsProject/@Bin/CpTextTools/x64_Release_R22
+VsProject/@Bin/CpTextDlg/x64_Release_R22
+VsProject/@Bin/CpTextConv/x64_Release_R22
+VsProject/@Bin/CpTableDlg/x64_Release_R22
+VsProject/@Bin/CpStructure/x64_Release_R22
+VsProject/@Bin/CpStdSupportTool/x64_Release_R22
+VsProject/@Bin/CpStd/x64_Release_R22
+VsProject/@Bin/CpResource/x64_Release_R22
+VsProject/@Bin/CpRegInfo/x64_Release_R22
+VsProject/@Bin/CpRegBlock/x64_Release_R22
+VsProject/@Bin/CpPMSupport/x64_Release_R22
+VsProject/@Bin/CpOutSrc/x64_Release_R22
+VsProject/@Bin/CpOneKey/x64_Release_R22
+VsProject/@Bin/CpModifyTools/x64_Release_R22
+VsProject/@Bin/CpLtImage/x64_Release_R22
+VsProject/@Bin/CpLibMgr/x64_Release_R22
+VsProject/@Bin/CpLayerMgr/x64_Release_R22
+VsProject/@Bin/CpLayerControl/x64_Release_R22
+VsProject/@Bin/CpladoUtil/x64_Release_R22
+VsProject/@Bin/CpKeyMac/x64_Release_R22
+VsProject/@Bin/CpInfo/x64_Release_R22
+VsProject/@Bin/CpFinText/x64_Release_R22
+VsProject/@Bin/CpElevator2/x64_Release_R22
+VsProject/@Bin/CpElevator/x64_Release_R22
+VsProject/@Bin/CpDynBlkMgr/x64_Release_R22
+VsProject/@Bin/CpDsp/x64_Release_R22
+VsProject/@Bin/CpDoor2/x64_Release_R22
+VsProject/@Bin/CpDoor/x64_Release_R22
+VsProject/@Bin/CpDimension/x64_Release_R22
+VsProject/@Bin/CpDbLibrary/x64_Release_R22
+VsProject/@Bin/CpDataMgr/x64_Release_R22
+VsProject/@Bin/CpCompareTools/x64_Release_R22
+VsProject/@Bin/CpCalcTools/x64_Release_R22
+VsProject/@Bin/CpBlockMgr/x64_Release_R22
+VsProject/@Bin/CpBizLib/x64_Release_R22
+VsProject/@Bin/CpAreaCalc/x64_Release_R22
+VsProject/@Bin/Cp90WallDraw/x64_Release_R22
+VsProject/@Bin/Cp90Wall/x64_Release_R22
+VsProject/@Bin/Cp90Util/x64_Release_R22
+VsProject/@Bin/Cp90SymDraw2/x64_Release_R22
+VsProject/@Bin/Cp90SymDraw1/x64_Release_R22
+VsProject/@Bin/Cp90Open/x64_Release_R22
+VsProject/@Bin/Cp90Modify2/x64_Release_R22
+VsProject/@Bin/Cp90Modify1/x64_Release_R22
+VsProject/@Bin/Cp90Main/x64_Release_R22
+VsProject/@Bin/Cp90Lib/x64_Release_R22
+VsProject/@Bin/Cp90Hatch/x64_Release_R22
+VsProject/@Bin/Cp90Draw2/x64_Release_R22
+VsProject/@Bin/Cp90Draw1/x64_Release_R22
+VsProject/@Bin/Cp10Main/x64_Release_R22
+VsProject/@Bin/CommonArx/x64_Release_R22
+VsProject/@Bin/Common/x64_Release_R22
+VsProject/@Bin/Common/x64_Release_R22_MT
+VsProject/@Bin/ColorSelect/x64_Release_R22
+VsProject/@Bin/CmdCounter/x64_Release_R22
+VsProject/@Bin/ChPlot/x64_Release_R22
+VsProject/@Bin/CallCpHelp/x64_Release_R22
+VsProject/@Bin/CadPowerExe/x64_Release_R22
+VsProject/@Bin/CadPower/x64_Release_R22
+VsProject/@Bin/AttrDlg/x64_Release_R22
+VsProject/.vs/CP2027_VC143_GreenCAD/FileContentIndex
+VsProject/.vs/CP2027_VC143_GreenCAD/v17
+SetupPrj/- Bin/x64_Release_R22/
+SetupPrj/- MasterCD/x64/x64Setup
+VsProject/arx_CpOneKey/VC8/@Bin/CpOneKey/x64_Release_R22/CpOneKey.tlog
+VsProject/arx_CpOneKey/VC8/@Bin/CpOneKey/x64_Release_R22
+SetupPrj/x64/App1/Common/CpRegInfo.dll
+SetupPrj/x64/App1/Common/CpResource.dll
+SetupPrj/x64/App1/CadPower 2027 GreenCAD.exe
+SetupPrj/x64/App1 DataLocation/2027/AttrDlg.irx
+SetupPrj/x64/App1 DataLocation/2027/CadPower.irx
+SetupPrj/x64/App1 DataLocation/2027/ChPlot.irx
+SetupPrj/x64/App1 DataLocation/2027/CmdCounter.irx
+SetupPrj/x64/App1 DataLocation/2027/Cp10Main.irx
+SetupPrj/x64/App1 DataLocation/2027/Cp90Draw1.irx
+SetupPrj/x64/App1 DataLocation/2027/Cp90Draw2.irx
+SetupPrj/x64/App1 DataLocation/2027/Cp90Hatch.irx
+SetupPrj/x64/App1 DataLocation/2027/Cp90Lib.irx
+SetupPrj/x64/App1 DataLocation/2027/Cp90Main.irx
+SetupPrj/x64/App1 DataLocation/2027/Cp90Modify1.irx
+SetupPrj/x64/App1 DataLocation/2027/Cp90Modify2.irx
+SetupPrj/x64/App1 DataLocation/Common/CpRegInfo.dll
+SetupPrj/x64/Files/Common/ColorSelect.dll
+SetupPrj/x64/Files/Common/CpUserInfo.dll
+SetupPrj/x64/Files/CpRecover.exe
+SetupPrj/x64/Files/CpRegister.exe
+SetupPrj/x64/Files/CpRename.exe
+SetupPrj/x64/Files DataLocation/Common/CpInfo.dll
+SetupPrj/x64/Files DataLocation/LiveUpd.dl-
+SetupPrj/x64/Files DataLocation/LiveUpd.exe
+SetupPrj/x64/App1 DataLocation/2027/Cp90Open.irx
+SetupPrj/x64/App1 DataLocation/2027/Cp90SymDraw1.irx
+SetupPrj/x64/App1 DataLocation/2027/Cp90SymDraw2.irx
+SetupPrj/x64/App1 DataLocation/2027/Cp90Util.irx
+SetupPrj/x64/App1 DataLocation/2027/Cp90Wall.irx
+SetupPrj/x64/App1 DataLocation/2027/Cp90WallDraw.irx
+SetupPrj/x64/App1 DataLocation/2027/CpAoLeader.irx
+SetupPrj/x64/App1 DataLocation/2027/CpAoLeaderUi.irx
+SetupPrj/x64/App1 DataLocation/2027/CpAreaCalc.irx
+SetupPrj/x64/App1 DataLocation/2027/CpBizLib.irx
+SetupPrj/x64/App1 DataLocation/2027/CpBlockMgr.irx
+SetupPrj/x64/App1 DataLocation/2027/CpCalcTools.irx
+SetupPrj/x64/App1 DataLocation/2027/CpCompareTools.irx
+SetupPrj/x64/App1 DataLocation/2027/CpDataMgr.irx
+SetupPrj/x64/App1 DataLocation/2027/CpDbLibrary.irx
+SetupPrj/x64/App1 DataLocation/2027/CpDimension.irx
+SetupPrj/x64/App1 DataLocation/2027/CpDoor.irx
+SetupPrj/x64/App1 DataLocation/2027/CpDoor2.irx
+SetupPrj/x64/App1 DataLocation/2027/CpDsp.irx
+SetupPrj/x64/App1 DataLocation/2027/CpDynBlkMgr.irx
+SetupPrj/x64/App1 DataLocation/2027/CpElevator.irx
+SetupPrj/x64/App1 DataLocation/2027/CpElevator2.irx
+SetupPrj/x64/App1 DataLocation/2027/CpFinText.irx
+SetupPrj/x64/App1 DataLocation/2027/CpKeyMac.irx
+SetupPrj/x64/App1 DataLocation/2027/CpladoUtil.irx
+SetupPrj/x64/App1 DataLocation/2027/CpLayerControl.irx
+SetupPrj/x64/App1 DataLocation/2027/CpLayerMgr.irx
+SetupPrj/x64/App1 DataLocation/2027/CpLibMgr.irx
+SetupPrj/x64/App1 DataLocation/2027/CpLtImage.irx
+SetupPrj/x64/App1 DataLocation/2027/CpModifyTools.irx
+SetupPrj/x64/App1 DataLocation/2027/CpOneKey.irx
+SetupPrj/x64/App1 DataLocation/2027/CpOutSrc.irx
+SetupPrj/x64/App1 DataLocation/2027/CpPMSupport.irx
+SetupPrj/x64/App1 DataLocation/2027/CpRegBlock.irx
+SetupPrj/x64/App1 DataLocation/2027/CpStd.irx
+SetupPrj/x64/App1 DataLocation/2027/CpStdSupportTool.irx
+SetupPrj/x64/App1 DataLocation/2027/CpStructure.irx
+SetupPrj/x64/App1 DataLocation/2027/CpTableDlg.irx
+SetupPrj/x64/App1 DataLocation/2027/CpTextConv.irx
+SetupPrj/x64/App1 DataLocation/2027/CpTextDlg.irx
+SetupPrj/x64/App1 DataLocation/2027/CpTextTools.irx
+SetupPrj/x64/App1 DataLocation/2027/CpUtilityTools.irx
+SetupPrj/x64/App1 DataLocation/2027/CpUtMdiTab.irx
+SetupPrj/x64/App1 DataLocation/2027/CpWall.irx
+SetupPrj/x64/App1 DataLocation/2027/CpWallHatch2.irx
+SetupPrj/x64/App1 DataLocation/2027/CpWallMod.irx
+SetupPrj/x64/App1 DataLocation/2027/CpWindow.irx
+SetupPrj/x64/App1 DataLocation/2027/CpWindow2.irx
+SetupPrj/x64/App1 DataLocation/2027/CPXloader.irx
+SetupPrj/x64/App1 DataLocation/2027/GridDlg.irx
+SetupPrj/x64/App1 DataLocation/2027/ScaleChecker.irx
+SetupPrj/x64/App1 DataLocation/2027/SelLayer.irx
+SetupPrj/x64/App1 DataLocation/2027/SelLType.irx
+VsProject/arx_Cp10Main/VC8/@Bin/Cp10Main/x64_Release_R22/Cp10Main.tlog
+VsProject/arx_Cp10Main/VC8/@Bin/Cp10Main/x64_Release_R22
+VsProject/com_CpResource/VC8/@Bin/CpResource/x64_Release_R22/CpResource.tlog
+VsProject/com_CpResource/VC8/@Bin/CpResource/x64_Release_R22
+VsProject/.vs/
+*.ipch
+*.db

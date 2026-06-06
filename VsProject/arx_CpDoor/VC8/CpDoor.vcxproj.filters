@@ -1,0 +1,259 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{0dc72c78-5501-43a0-a945-03d085320d2f}</UniqueIdentifier>
+      <Extensions>cpp;c;cxx;rc;def;r;odl;idl;hpj;bat</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{c5fcb7e8-1c0e-44bf-ba61-7a0e051b205d}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{69385803-d177-46ba-83d9-d3e3d50448b7}</UniqueIdentifier>
+      <Extensions>ico;cur;bmp;dlg;rc2;rct;bin;cnt;rtf;gif;jpg;jpeg;jpe</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\arxmfctmpl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CadFunc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ComboBoxExt.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ComboEdit.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\DOD.CPP">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\DoorCFG.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\DoorConfigDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\DoorFunc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\DoorLayerDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\DoorPlanDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\DoorTypeDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\explodePolylineForWall.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\isEntLayer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\StdAfx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\WMOD.CPP">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\wmodClass.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\CpDoor.def">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\RES\CpDoor.rc2">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_detail1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_detail10.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_detail11.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_detail12.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_detail2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_detail3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_detail4.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_detail5.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_detail6.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_detail7.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_detail8.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_detail9.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_layer.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_setting.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_sframe1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_sframe2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_sframe3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_sframe4.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_sill1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_sill2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_sill3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_simple1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_simple10.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_simple11.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_simple12.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_simple2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_simple3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_simple4.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_simple5.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_simple6.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_simple7.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_simple8.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_simple9.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_wframe1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_wframe2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_wframe3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\door_wframe4.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\KIND_DET.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\KIND_SIM.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\trim_type1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\trim_type2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\trim_type3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\trim_type4.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="..\CpDoor.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\CadFunc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ComboBoxExt.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ComboEdit.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Dod.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\DoorCFG.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\DoorConfigDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\DoorFunc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\DoorLayerDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\DoorPlanDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\DoorTypeDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\explodePolylineForWall.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\isEntLayer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\RESOURCE.H">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\StdAfx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\WMOD.H">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\wmodClass.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

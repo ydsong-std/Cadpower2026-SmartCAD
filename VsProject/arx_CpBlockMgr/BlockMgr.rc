@@ -1,0 +1,304 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어(대한민국) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#include ""res\\BlockMgr.rc2"" // non-Microsoft Visual C++ edited resources\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,16
+ PRODUCTVERSION 10,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "Comments", "by Lado"
+            VALUE "CompanyName", "주식회사 엔씨피"
+            VALUE "FileDescription", "BlockMgr ObjectARX application"
+            VALUE "FileVersion", "1, 0, 0, 16"
+            VALUE "InternalName", "BlockMgr"
+            VALUE "LegalCopyright", "Copyright 2002"
+            VALUE "OriginalFilename", "CpBlockMgr.irx"
+            VALUE "ProductName", "Cadpower 2026"
+            VALUE "ProductVersion", "10, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_DIALOG_MAIN DIALOGEX 0, 0, 306, 214
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Block Manager"
+FONT 9, "굴림", 0, 0, 0x1
+BEGIN
+    PUSHBUTTON      "닫  기",IDCANCEL,163,193,119,13
+    CONTROL         "List1",IDC_LIST_BLOCK,"SysListView32",LVS_SHOWSELALWAYS | WS_BORDER | WS_TABSTOP,8,6,125,187
+    LTEXT           "",IDC_STATIC,8,192,125,14,SS_SUNKEN | NOT WS_GROUP
+    CONTROL         "Radio3",IDC_RADIO_LISTATTR1,"Button",BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE | WS_GROUP,65,193,14,12
+    CONTROL         "Radio4",IDC_RADIO_LISTATTR2,"Button",BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE,79,193,14,12
+    PUSHBUTTON      "갱신",IDC_BUTTON_REFRESH,108,193,24,12
+    PUSHBUTTON      "블록 참조 생성",IDC_BUTTON_INSERT,156,39,59,13
+    PUSHBUTTON      "블록 소거",IDC_BUTTON_PURGE,221,39,59,13
+    PUSHBUTTON      "블록 가져오기",IDC_BUTTON_IMPORT,156,25,59,13
+    PUSHBUTTON      "블록 삭제",IDC_BUTTON_DELETE,221,25,59,13
+    GROUPBOX        " 블록 교체 ",IDC_STATIC_EXCHANGE,149,60,139,52
+    GROUPBOX        " 블록 참조 변경 ",IDC_STATIC_MODIFY,149,125,139,52
+    CONTROL         "교체될 블록",IDC_RADIO_RPLFROM,"Button",BS_AUTORADIOBUTTON | WS_GROUP,158,74,56,11
+    CONTROL         "교체할 블록",IDC_RADIO_RPLTO,"Button",BS_AUTORADIOBUTTON,158,88,56,11
+    CONTROL         "변경할 블록",IDC_RADIO_CHGTO,"Button",BS_AUTORADIOBUTTON,158,154,56,11
+    EDITTEXT        IDC_EDIT_RPLFROM,219,74,48,12,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_EDIT_RPLTO,219,88,36,12,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_EDIT_CHGTO,219,153,36,12,ES_AUTOHSCROLL | WS_DISABLED
+    PUSHBUTTON      ">>",IDC_BUTTON_PICKFROM,267,74,13,11,0,WS_EX_STATICEDGE
+    PUSHBUTTON      ">>",IDC_BUTTON_PICKTO,267,88,13,11,0,WS_EX_STATICEDGE
+    PUSHBUTTON      ">>",IDC_BUTTON_PICK3,267,153,13,11,0,WS_EX_STATICEDGE
+    PUSHBUTTON      "블록 참조 선택 >>",IDC_BUTTON_SELBR,159,138,75,11
+    RTEXT           "0",IDC_STATIC_SELCNT,236,138,16,11,SS_CENTERIMAGE
+    PUSHBUTTON      "교 체",IDC_BUTTON_REPLACE,174,105,87,13
+    PUSHBUTTON      "변 경",IDC_BUTTON_CHANGE,174,171,87,13
+    CTEXT           "개 선택",IDC_STATIC_SELCNTTEXT,253,138,29,11,SS_CENTERIMAGE
+    COMBOBOX        IDC_COMBO_STYTLE_TEXT,204,100,76,96,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDIT_HEIGHT_TEXT,204,114,76,13,ES_AUTOHSCROLL
+    COMBOBOX        IDC_COMBO_LAYER_TEXT,204,130,76,96,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "ByLayer",IDC_BUTTON_COLOR_TEXT,"Button",BS_OWNERDRAW | WS_TABSTOP,204,146,76,12
+    LTEXT           "문자 도면층",IDC_STATIC_LAYER_TEXT,158,130,41,13,SS_CENTERIMAGE
+    LTEXT           "문자 색상",IDC_STATIC_COLOR_TEXT,158,146,36,13,SS_CENTERIMAGE
+    LTEXT           "문자 유형 ",IDC_STATIC_STYLE_TEXT,158,100,36,14,SS_CENTERIMAGE
+    LTEXT           "문자 높이 ",IDC_STATIC_HEIGHT_TEXT,158,114,36,14,SS_CENTERIMAGE
+    GROUPBOX        " 설 정 ",IDC_STATIC_TEXT,149,58,139,106
+    PUSHBUTTON      "작 성",IDC_BUTTON_DRAWTABLE,176,171,87,13
+    PUSHBUTTON      ">",IDC_BUTTON_PICKTOEX,255,88,13,11,BS_BITMAP,WS_EX_STATICEDGE
+    PUSHBUTTON      ">",IDC_BUTTON_PICK3EX,255,153,13,11,BS_BITMAP,WS_EX_STATICEDGE
+    CONTROL         "Tab3",IDC_TAB_UTIL,"SysTabControl32",0x0,137,6,162,187
+    CONTROL         "선택한 블록만",IDC_RADIO_SELECTION,"Button",BS_AUTORADIOBUTTON | BS_PUSHLIKE | WS_GROUP,154,26,59,13
+    CONTROL         "모든 블록",IDC_RADIO_ALL,"Button",BS_AUTORADIOBUTTON | BS_PUSHLIKE,221,26,59,13
+    CONTROL         "내포된 블록 포함하여 수량 산정",IDC_CHECK_NESTED,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,154,43,128,13
+    PUSHBUTTON      "E",IDC_BUTTON_SELEXCEPT,37,193,14,12,BS_BITMAP
+    PUSHBUTTON      "U",IDC_BUTTON_UNSELALL,23,193,14,12,BS_BITMAP
+    PUSHBUTTON      "A",IDC_BUTTON_SELALL,9,193,14,12,BS_BITMAP
+    LTEXT           "선 색상",IDC_STATIC_COLOR_LINE,158,84,36,13,SS_CENTERIMAGE
+    LTEXT           "선 도면층",IDC_STATIC_LAYER_LINE,158,68,41,13,SS_CENTERIMAGE
+    CONTROL         "ByLayer",IDC_BUTTON_COLOR_LINE,"Button",BS_OWNERDRAW | WS_TABSTOP,204,84,76,12
+    COMBOBOX        IDC_COMBO_LAYER_LINE,204,68,76,96,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_DIALOG_ATTR DIALOG 0, 0, 250, 125
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "문자 수정"
+FONT 9, "굴림"
+BEGIN
+    DEFPUSHBUTTON   "확  인",IDOK,52,105,64,13
+    PUSHBUTTON      "취  소",IDCANCEL,133,105,64,13
+    CTEXT           "문자 내용",IDC_STATIC,6,11,44,12,SS_CENTERIMAGE
+    CTEXT           "문자 유형",IDC_STATIC,6,30,44,12,SS_CENTERIMAGE
+    CTEXT           "문자 크기",IDC_STATIC,136,30,44,12,SS_CENTERIMAGE
+    EDITTEXT        IDC_EDIT_STRING,52,10,188,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_HEIGHT,183,29,57,13,ES_AUTOHSCROLL
+    CTEXT           "도면층",IDC_STATIC,6,85,44,12,SS_CENTERIMAGE
+    CTEXT           "색상",IDC_STATIC,136,85,27,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_COMBO_STYLE,52,29,80,78,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_LAYER,52,85,80,78,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_BUTTON_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,183,85,57,13
+    CTEXT           "문자 정렬",IDC_STATIC,6,48,44,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_COMBO_JUSTIFY,52,48,80,91,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    CTEXT           "회전 각도",IDC_STATIC,136,48,44,12,SS_CENTERIMAGE
+    EDITTEXT        IDC_EDIT_ROTATION,183,48,57,13,ES_AUTOHSCROLL
+    CTEXT           "폭 요인",IDC_STATIC,6,67,44,12,SS_CENTERIMAGE
+    EDITTEXT        IDC_EDIT_WIDTHFACTOR,52,67,57,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_OBLIQUE,183,67,57,13,ES_AUTOHSCROLL
+    CTEXT           "기울기 각도",IDC_STATIC,133,67,44,12,SS_CENTERIMAGE
+END
+
+IDD_DIALOG_FILEDIA DIALOGEX 0, 0, 340, 139
+STYLE DS_SETFONT | DS_3DLOOK | DS_NOFAILCREATE | DS_CONTROL | WS_CHILD | WS_VISIBLE | WS_CLIPSIBLINGS
+FONT 9, "굴림", 0, 0, 0x0
+BEGIN
+    PUSHBUTTON      "",IDC_DWG_PREVIEW,6,15,137,118,BS_BITMAP | BS_FLAT | NOT WS_TABSTOP
+    LTEXT           "",stc32,0,0,340,7,NOT WS_VISIBLE
+    CONTROL         "List1",IDC_LIST_FILEBLOCK,"SysListView32",LVS_SHOWSELALWAYS | WS_BORDER | WS_TABSTOP,155,17,170,98
+    EDITTEXT        IDC_EDIT_TONAME,232,119,93,12,ES_AUTOHSCROLL
+    LTEXT           "삽입 후의 블록명 :",IDC_STATIC,157,119,72,12,SS_CENTERIMAGE
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO
+BEGIN
+    IDD_DIALOG_MAIN, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 255
+        TOPMARGIN, 7
+    END
+
+    IDD_DIALOG_ATTR, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 208
+        TOPMARGIN, 7
+    END
+
+    IDD_DIALOG_FILEDIA, DIALOG
+    BEGIN
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_LARGEICON           BITMAP                  "res\\largeico.bmp"
+IDB_LIST                BITMAP                  "res\\list.bmp"
+IDB_EXPLORER            BITMAP                  "res\\EXPLORER.BMP"
+IDB_SELALL              BITMAP                  "res\\entselAll.bmp"
+IDB_UNSELALL            BITMAP                  "res\\entunSelAll.bmp"
+IDB_SELEXCEPT           BITMAP                  "res\\selexcep.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog Info
+//
+
+IDD_DIALOG_ATTR DLGINIT
+BEGIN
+    IDC_COMBO_JUSTIFY, 0x403, 5, 0
+0x654c, 0x7466, "\000" 
+    IDC_COMBO_JUSTIFY, 0x403, 6, 0
+0x6c41, 0x6769, 0x006e, 
+    IDC_COMBO_JUSTIFY, 0x403, 4, 0
+0x6946, 0x0074, 
+    IDC_COMBO_JUSTIFY, 0x403, 7, 0
+0x6543, 0x746e, 0x7265, "\000" 
+    IDC_COMBO_JUSTIFY, 0x403, 7, 0
+0x694d, 0x6464, 0x656c, "\000" 
+    IDC_COMBO_JUSTIFY, 0x403, 6, 0
+0x6952, 0x6867, 0x0074, 
+    IDC_COMBO_JUSTIFY, 0x403, 9, 0
+0x6f54, 0x2070, 0x654c, 0x7466, "\000" 
+    IDC_COMBO_JUSTIFY, 0x403, 11, 0
+0x6f54, 0x2070, 0x6543, 0x746e, 0x7265, "\000" 
+    IDC_COMBO_JUSTIFY, 0x403, 10, 0
+0x6f54, 0x2070, 0x6952, 0x6867, 0x0074, 
+    IDC_COMBO_JUSTIFY, 0x403, 12, 0
+0x694d, 0x6464, 0x656c, 0x4c20, 0x6665, 0x0074, 
+    IDC_COMBO_JUSTIFY, 0x403, 14, 0
+0x694d, 0x6464, 0x656c, 0x4320, 0x6e65, 0x6574, 0x0072, 
+    IDC_COMBO_JUSTIFY, 0x403, 13, 0
+0x694d, 0x6464, 0x656c, 0x5220, 0x6769, 0x7468, "\000" 
+    IDC_COMBO_JUSTIFY, 0x403, 12, 0
+0x6f42, 0x7474, 0x6d6f, 0x4c20, 0x6665, 0x0074, 
+    IDC_COMBO_JUSTIFY, 0x403, 14, 0
+0x6f42, 0x7474, 0x6d6f, 0x4320, 0x6e65, 0x6574, 0x0072, 
+    IDC_COMBO_JUSTIFY, 0x403, 13, 0
+0x6f42, 0x7474, 0x6d6f, 0x5220, 0x6769, 0x7468, "\000" 
+    0
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDI_ICON1               ICON                    "res\\ico219.ico"
+IDI_EMPTY               ICON                    "res\\ico00001.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE
+BEGIN
+    IDS_PROJNAME            "BlockMgr"
+END
+
+#endif    // 한국어(대한민국) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#include "res\BlockMgr.rc2" // non-Microsoft Visual C++ edited resources
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

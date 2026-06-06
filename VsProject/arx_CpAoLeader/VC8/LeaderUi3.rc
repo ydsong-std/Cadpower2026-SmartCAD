@@ -1,0 +1,210 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource4.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Korean resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource4.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_DIALOG_LED DIALOGEX 0, 0, 398, 228
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "CP 지시선 그리기"
+FONT 9, "굴림", 400, 0, 0x0
+BEGIN
+    PUSHBUTTON      "확인",IDOK,276,208,52,12
+    PUSHBUTTON      "취소",IDCANCEL,331,208,52,12
+    EDITTEXT        IDC_ANNOT_EDIT,56,150,147,69,ES_MULTILINE | ES_AUTOVSCROLL | ES_AUTOHSCROLL | ES_WANTRETURN | WS_VSCROLL
+    PUSHBUTTON      "...",IDC_DIMTXSTY_BUTN,362,152,15,12
+    PUSHBUTTON      "...",IDC_DIMSTYLE_BUTN,338,22,23,12
+    PUSHBUTTON      "화살 편집",IDC_MODARROW_BUTN,330,117,48,14,WS_GROUP
+    COMBOBOX        IDC_DIMLDRBLK_CMBO,273,100,106,120,CBS_DROPDOWNLIST | CBS_OWNERDRAWVARIABLE | CBS_HASSTRINGS | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_DIMSTYLE_CMBO,214,22,123,86,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_DIMCLRD_CMBO,277,56,110,144,CBS_DROPDOWNLIST | CBS_OWNERDRAWVARIABLE | CBS_SORT | CBS_HASSTRINGS | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_DIMCLRT_CMBO,269,168,110,102,CBS_DROPDOWNLIST | CBS_OWNERDRAWVARIABLE | CBS_SORT | CBS_HASSTRINGS | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_DIMTXSTY_CMBO,269,152,93,124,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_DIMSCALE_EDIT,277,41,110,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_DIMGAP_EDIT,351,185,28,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_DIMASZ_EDIT,273,117,51,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_DIMTXT_EDIT,269,185,28,12,ES_AUTOHSCROLL
+    LTEXT           "문자 유형",IDC_STATIC,223,152,42,12,SS_CENTERIMAGE
+    LTEXT           "문 자 색",IDC_STATIC,223,168,41,12,SS_CENTERIMAGE
+    LTEXT           "문자 크기",IDC_STATIC,223,184,42,12,SS_CENTERIMAGE
+    LTEXT           "축 척",IDC_STATIC,223,41,28,12,SS_CENTERIMAGE
+    LTEXT           "화살 크기",IDC_STATIC,223,117,42,12,SS_CENTERIMAGE
+    LTEXT           "문자 간격",IDC_STATIC,310,185,38,12,SS_CENTERIMAGE
+    LTEXT           "화살 종류",IDC_STATIC,223,101,42,12,SS_CENTERIMAGE
+    LTEXT           "지시선 색",IDC_STATIC,223,56,38,12,SS_CENTERIMAGE
+    GROUPBOX        "화살 설정",IDC_STATIC,213,88,176,47
+    PUSHBUTTON      "삭   제",IDC_REMITEM_BUTN,10,205,40,14,0,WS_EX_STATICEDGE
+    PUSHBUTTON      "추   가",IDC_ADDITEM_BUTN,10,189,40,14,0,WS_EX_STATICEDGE
+    COMBOBOX        IDC_ANNOTITEM_CMBO,10,133,192,196,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "▲ 위   로",IDC_ITEMUP_BUTN,10,150,40,14,0,WS_EX_STATICEDGE
+    PUSHBUTTON      "▼ 아래로",IDC_ITEMDOWN_BUTN,10,167,40,14,0,WS_EX_STATICEDGE
+    PUSHBUTTON      "적용",IDC_APPLY_BUTN,218,208,52,12
+    PUSHBUTTON      "추가",IDC_DIMSTYLE_ADD,338,9,23,12
+    PUSHBUTTON      "삭제",IDC_DIMSTYLE_DEL,362,9,23,12
+    PUSHBUTTON      "개명",IDC_DIMSTYLE_REN,362,22,23,12
+    LTEXT           "도 면 층",IDC_STATIC,223,70,38,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_LAYER_CMBO,277,70,110,86,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    GROUPBOX        "문자 설정",IDC_STATIC,213,141,176,61
+    CTEXT           "",IDC_GS_PREVIEW,12,8,153,119,SS_CENTERIMAGE | SS_SUNKEN
+    CONTROL         "Radio1",IDC_TYPE_RADIO1,"Button",BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE | WS_GROUP,168,7,35,39,WS_EX_STATICEDGE
+    CONTROL         "Radio1",IDC_TYPE_RADIO2,"Button",BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE,168,47,35,39,WS_EX_STATICEDGE
+    CONTROL         "Radio1",IDC_TYPE_RADIO3,"Button",BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE,168,88,35,39,WS_EX_STATICEDGE
+    CONTROL         "Radio1",IDC_TYPE_RADIO4,"Button",BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE | NOT WS_VISIBLE,282,9,35,8,WS_EX_STATICEDGE
+    LTEXT           "치수 유형",IDC_STATIC,216,8,50,12,SS_CENTERIMAGE
+END
+
+IDD_DIALOG_SELECTITEM DIALOGEX 0, 0, 283, 77
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "선택"
+FONT 9, "굴림", 400, 0, 0x0
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,127,56,58,13
+    PUSHBUTTON      "취소",IDCANCEL,197,56,58,13
+    COMBOBOX        IDC_COMBO_SELECTITEM,29,30,226,181,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "이름 :",IDC_STATIC_SELECTITEM,30,13,226,11,SS_CENTERIMAGE
+END
+
+IDD_DIALOG_INPUTBOX DIALOGEX 0, 0, 283, 71
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "입력 상자"
+FONT 9, "굴림", 400, 0, 0x0
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,130,46,58,13
+    PUSHBUTTON      "취소",IDCANCEL,197,46,58,13
+    EDITTEXT        IDC_EDIT_INPUTBOX,31,28,225,12,ES_AUTOHSCROLL
+    LTEXT           "이름 : ",IDC_STATIC_INPUTBOX,31,12,225,12,SS_CENTERIMAGE
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,16
+ PRODUCTVERSION 10,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "FileDescription", "LeaderUi ObjectARX application"
+            VALUE "FileVersion", "1, 0, 0, 16"
+            VALUE "InternalName", "LeaderUi"
+            VALUE "LegalCopyright", "Copyright 2002"
+            VALUE "OriginalFilename", "CpAoLeaderUi.arx"
+            VALUE "ProductName", "CADPOWER"
+            VALUE "ProductVersion", "10, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_TYPEEXTEND          BITMAP                  "D:\\@프로젝트\\cadpower 2010\\VsProject\\arx_CpAoLeader\\res\\kNormExtend.bmp"
+IDB_TYPENORMAL          BITMAP                  "D:\\@프로젝트\\cadpower 2010\\VsProject\\arx_CpAoLeader\\res\\kNormSingle.bmp"
+IDB_TYPESPLINE          BITMAP                  "D:\\@프로젝트\\cadpower 2010\\VsProject\\arx_CpAoLeader\\res\\kNormSpline.bmp"
+IDB_TYPEBREAK           BITMAP                  "D:\\@프로젝트\\cadpower 2010\\VsProject\\arx_CpAoLeader\\res\\kNormTrim.bmp"
+IDB_PERPMULTI           BITMAP                  "D:\\@프로젝트\\cadpower 2010\\VsProject\\arx_CpAoLeader\\res\\kPerpMulti.bmp"
+IDB_PERPSINGLE          BITMAP                  "D:\\@프로젝트\\cadpower 2010\\VsProject\\arx_CpAoLeader\\res\\kPerpSingle.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Cursor
+//
+
+IDI_PAN                 CURSOR                  "D:\\@프로젝트\\cadpower 2010\\VsProject\\arx_CpAoLeader\\res\\icon_pan.ico"
+IDI_CROSS               CURSOR                  "D:\\@프로젝트\\cadpower 2010\\VsProject\\arx_CpAoLeader\\res\\icon_cross.ico"
+IDI_ORBIT               CURSOR                  "D:\\@프로젝트\\cadpower 2010\\VsProject\\arx_CpAoLeader\\res\\icon_orbit.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDS_PROJNAME            "CpAoLeaderUi"
+END
+
+#endif    // Korean resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

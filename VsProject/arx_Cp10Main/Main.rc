@@ -1,0 +1,356 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Korean resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#include ""res\\Main.rc2"" // non-Microsoft Visual C++ edited resources\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 10,1,0,15
+ PRODUCTVERSION 10,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "Comments", "by Lado"
+            VALUE "CompanyName", "주식회사 엔씨피"
+            VALUE "FileDescription", "Cp10Main ObjectARX application"
+            VALUE "FileVersion", "10, 1, 0, 15"
+            VALUE "InternalName", "Cp10Main"
+            VALUE "LegalCopyright", "Copyright 2003"
+            VALUE "OriginalFilename", "Cp10Main.irx"
+            VALUE "ProductName", "Cadpower 2026"
+            VALUE "ProductVersion", "10, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_TAB_CONFIG1 DIALOGEX 0, 0, 359, 234
+STYLE DS_SETFONT | DS_CONTROL | WS_CHILD
+FONT 9, "굴림", 0, 0, 0x1
+BEGIN
+    GROUPBOX        " DDSTART ",IDC_STATIC_GROUP1,7,7,143,217
+    LTEXT           "CADPOWER 시작하기 선택",IDC_STATIC1,159,14,86,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_COMBO_STARTMODE,251,13,102,57,CBS_DROPDOWNLIST | WS_DISABLED | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "메뉴 올리기",IDC_CHECK_MENULOAD,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,16,29,45,12
+    CONTROL         "도면탭 올리기",IDC_CHECK_MDITAB,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,16,42,53,12
+    CONTROL         "작업 팔레트 올리기",IDC_CHECK_WORKPANEL,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,71,42,70,12
+    LTEXT           "용지 크기",IDC_STATIC2,16,60,33,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_COMBO_PAPER,77,60,68,70,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "축  척",IDC_STATIC3,16,76,26,12,SS_CENTERIMAGE
+    LTEXT           "1 /",IDC_STATIC4,78,76,13,12,SS_CENTERIMAGE
+    EDITTEXT        IDC_EDIT_SCALE,91,76,53,13,ES_AUTOHSCROLL
+    LTEXT           "도면 단위",IDC_STATIC_UNITS,16,92,33,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_COMBO_UNITS,77,92,68,78,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "도면 정밀도",IDC_STATIC_PRECISION,16,108,39,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_COMBO_PRECISION,77,108,68,101,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "도면층 설정",IDC_STATIC5,16,124,41,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_COMBO_LAYERF,77,124,68,73,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "선유형 설정",IDC_STATIC6,16,140,41,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_COMBO_LINETYPEF,77,140,68,73,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "문자유형 설정",IDC_STATIC7,16,157,43,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_COMBO_TEXTSTYLEF,77,156,68,84,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "치수유형 설정",IDC_STATIC8,16,173,43,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_COMBO_DIMSTYLEF,77,171,68,76,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "도면폼 올리기",IDC_CHECK_FORMLOAD,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,16,189,57,12
+    EDITTEXT        IDC_EDIT_FORMNAME,16,202,129,14,ES_AUTOHSCROLL
+    GROUPBOX        " 블록/라이브러리 관련 ",IDC_STATIC_GROUP2,154,30,198,80
+    LTEXT           "라이브러리 기본 경로",IDC_STATIC9,163,43,67,12,SS_CENTERIMAGE
+    EDITTEXT        IDC_EDIT_LIBPATH,162,56,181,13,ES_AUTOHSCROLL
+    LTEXT           "기본 도면폼 등록",IDC_STATIC11,163,75,55,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_COMBO_FORMOPTION,223,72,121,77,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    GROUPBOX        " 시스템 변수 설정 ",IDC_STATIC_GROUP3,154,117,198,107
+    CONTROL         "List1",IDC_LIST_SYSVAR,"SysListView32",LVS_REPORT | LVS_SINGLESEL | LVS_EDITLABELS | WS_BORDER | WS_TABSTOP,163,131,166,83
+    LTEXT           "해치패턴 설정",IDC_STATIC10,9,203,43,12,SS_CENTERIMAGE | NOT WS_VISIBLE
+    COMBOBOX        IDC_COMBO_HATCHPATF,70,203,68,76,CBS_DROPDOWN | CBS_SORT | NOT WS_VISIBLE | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "+",IDC_BUTTON_ADDSYSVAR,329,131,15,39
+    PUSHBUTTON      "-",IDC_BUTTON_DELSYSVAR,329,175,15,39
+    PUSHBUTTON      "...",IDC_BUTTON_FORMEX,120,188,24,13
+    PUSHBUTTON      "...",IDC_BUTTON_LIBEX,320,42,24,13
+    COMBOBOX        IDC_COMBO_MENUNAME,67,28,69,76,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "시작하기 에서 속성편집 대화상자 보이기",IDC_CHECK_SHOWATTDLG,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,163,94,177,11
+    GROUPBOX        "",IDC_STATIC,12,15,133,41
+    CONTROL         "항상 적용",IDC_CHECK_ALWAYS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,96,15,39,10
+END
+
+IDD_DIALOG_DDSTART DIALOGEX 0, 0, 281, 241
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP
+FONT 9, "굴림", 0, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,92,220,60,14
+    PUSHBUTTON      "Cancel",IDCANCEL,152,220,60,14
+    PUSHBUTTON      "도면 폼 관리기",IDC_FORM_MANAGER,214,220,60,14
+    CTEXT           "작성 파일",IDC_STATIC,92,46,122,14,SS_CENTERIMAGE,WS_EX_STATICEDGE
+    EDITTEXT        IDC_FILENAME,92,59,122,14,ES_AUTOHSCROLL
+    CONTROL         "파일 존재시 덮어쓰기",IDC_AUTOSAVE,"Button",BS_AUTOCHECKBOX | BS_BITMAP | BS_PUSHLIKE | BS_MULTILINE | WS_TABSTOP,214,46,60,27,WS_EX_TRANSPARENT
+    CTEXT           "작업 경로",IDC_STATIC,92,78,168,14,SS_CENTERIMAGE,WS_EX_STATICEDGE
+    EDITTEXT        IDC_WORK_PATH,92,91,168,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "",IDC_WORK_EXPLORER,260,78,14,27,BS_BITMAP
+    CTEXT           "작업 용지",IDC_STATIC,92,110,37,14,SS_CENTERIMAGE,WS_EX_STATICEDGE
+    COMBOBOX        IDC_PAPER_KINDS,128,110,54,88,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CTEXT           "축척 1 /",IDC_STATIC,184,110,37,14,SS_CENTERIMAGE,WS_EX_STATICEDGE
+    EDITTEXT        IDC_EDIT_SCALE2,220,110,54,14,ES_AUTOHSCROLL
+    CTEXT           "도면단위",IDC_STATIC,92,129,37,14,SS_CENTERIMAGE | SS_SUNKEN
+    COMBOBOX        IDC_COMBO_UNITS2,128,129,54,78,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CTEXT           "정밀도",IDC_STATIC,184,129,37,14,SS_CENTERIMAGE | SS_SUNKEN
+    COMBOBOX        IDC_COMBO_PRECISION2,220,129,54,112,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CTEXT           "선유형",IDC_STATIC,92,148,37,14,SS_CENTERIMAGE,WS_EX_STATICEDGE
+    COMBOBOX        IDC_COMBO_LINETYPE,128,148,54,88,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CTEXT           "도면층",IDC_STATIC,184,148,37,14,SS_CENTERIMAGE,WS_EX_STATICEDGE
+    COMBOBOX        IDC_COMBO_LAYER,220,148,54,88,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CTEXT           "문자유형",IDC_STATIC,92,167,37,14,SS_CENTERIMAGE,WS_EX_STATICEDGE
+    COMBOBOX        IDC_COMBO_TEXTSTYLE,128,167,54,88,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CTEXT           "치수유형",IDC_STATIC,184,167,37,14,SS_CENTERIMAGE,WS_EX_STATICEDGE
+    COMBOBOX        IDC_COMBO_DIMSTYLE,220,167,54,88,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         " 도면 폼 올리기",IDC_FORM,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,92,186,168,14,WS_EX_STATICEDGE
+    EDITTEXT        IDC_FORM_NAME,92,199,168,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "",IDC_FORM_EXPLORER,260,186,14,26,BS_BITMAP
+    CONTROL         " 메뉴 올리기",IDC_MENUCHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,195,3,83,13
+    CONTROL         " 도면탭 올리기",IDC_CHECK_MDITAB2,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,195,16,83,13
+    CONTROL         " 작업 팔레트 올리기",IDC_CHECK_WORKPANEL2,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,195,29,83,13
+    CONTROL         "",IDC_STATIC_BMPTOP,"Static",SS_BITMAP | SS_REALSIZEIMAGE,92,3,13,15
+    CONTROL         "",IDC_STATIC_BMPLEFT,"Static",SS_BITMAP | SS_REALSIZEIMAGE,0,0,13,15
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_TAB_CONFIG1, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 352
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 225
+    END
+
+    IDD_DIALOG_DDSTART, DIALOG
+    BEGIN
+        VERTGUIDE, 2
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog Info
+//
+
+IDD_TAB_CONFIG1 DLGINIT
+BEGIN
+    IDC_COMBO_STARTMODE, 0x403, 19, 0
+0xe2b1, 0xbbba, 0xbc20, 0xc1b3, 0xc0a4, 0xb7b8, 0x20ce, 0xc3bd, 0xdbc0, 
+"\000" 
+    IDC_COMBO_STARTMODE, 0x403, 20, 0
+0xe2b1, 0xb8c1, 0x4420, 0x5344, 0x4154, 0x5452, 0xceb7, 0xbd20, 0xc0c3, 
+0x00db, 
+    IDC_COMBO_STARTMODE, 0x403, 19, 0
+0xb5b5, 0xe9b8, 0xb020, 0xb8fc, 0xc0ae, 0xb7da, 0x20ce, 0xc3bd, 0xdbc0, 
+"\000" 
+    IDC_COMBO_STARTMODE, 0x403, 22, 0
+0x4444, 0x5453, 0x5241, 0x2054, 0x202b, 0xb5b5, 0xe9b8, 0xb020, 0xb8fc, 
+0xc0ae, 0x00da, 
+    IDC_COMBO_PAPER, 0x403, 3, 0
+0x3041, "\000" 
+    IDC_COMBO_PAPER, 0x403, 3, 0
+0x3141, "\000" 
+    IDC_COMBO_PAPER, 0x403, 3, 0
+0x3241, "\000" 
+    IDC_COMBO_PAPER, 0x403, 3, 0
+0x3341, "\000" 
+    IDC_COMBO_PAPER, 0x403, 3, 0
+0x3441, "\000" 
+    IDC_COMBO_UNITS, 0x403, 11, 0
+0x6353, 0x6569, 0x746e, 0x6669, 0x6369, "\000" 
+    IDC_COMBO_UNITS, 0x403, 8, 0
+0x6544, 0x6963, 0x616d, 0x006c, 
+    IDC_COMBO_UNITS, 0x403, 12, 0
+0x6e45, 0x6967, 0x656e, 0x7265, 0x6e69, 0x0067, 
+    IDC_COMBO_UNITS, 0x403, 14, 0
+0x7241, 0x6863, 0x7469, 0x6365, 0x7574, 0x6172, 0x006c, 
+    IDC_COMBO_UNITS, 0x403, 11, 0
+0x7246, 0x6361, 0x6974, 0x6e6f, 0x6c61, "\000" 
+    IDC_COMBO_PRECISION, 0x403, 2, 0
+0x0030, 
+    IDC_COMBO_PRECISION, 0x403, 4, 0
+0x2e30, 0x0030, 
+    IDC_COMBO_PRECISION, 0x403, 5, 0
+0x2e30, 0x3030, "\000" 
+    IDC_COMBO_PRECISION, 0x403, 6, 0
+0x2e30, 0x3030, 0x0030, 
+    IDC_COMBO_PRECISION, 0x403, 7, 0
+0x2e30, 0x3030, 0x3030, "\000" 
+    IDC_COMBO_PRECISION, 0x403, 8, 0
+0x2e30, 0x3030, 0x3030, 0x0030, 
+    IDC_COMBO_PRECISION, 0x403, 9, 0
+0x2e30, 0x3030, 0x3030, 0x3030, "\000" 
+    IDC_COMBO_PRECISION, 0x403, 10, 0
+0x2e30, 0x3030, 0x3030, 0x3030, 0x0030, 
+    IDC_COMBO_PRECISION, 0x403, 11, 0
+0x2e30, 0x3030, 0x3030, 0x3030, 0x3030, "\000" 
+    IDC_COMBO_FORMOPTION, 0x403, 25, 0
+0xe2b1, 0xbbba, 0xb5b5, 0xe9b8, 0xfbc6, 0xb8c0, 0xceb7, 0xb520, 0xb7ee, 
+0x20cf, 0xcabe, 0xbdc0, "\000" 
+    IDC_COMBO_FORMOPTION, 0x403, 20, 0
+0xe2b1, 0xbbba, 0xb5b5, 0xe9b8, 0xfbc6, 0xb8c0, 0xceb7, 0xb520, 0xb7ee, 
+0x00cf, 
+    IDC_COMBO_FORMOPTION, 0x403, 25, 0
+0xb1bc, 0xc3c5, 0xa9bf, 0xceba, 0xb420, 0xc8eb, 0xbbad, 0xc0f3, 0x20da, 
+0xb8ba, 0xccc0, 0xe2b1, "\000" 
+    0
+END
+
+IDD_DIALOG_DDSTART DLGINIT
+BEGIN
+    IDC_PAPER_KINDS, 0x403, 3, 0
+0x3041, "\000" 
+    IDC_PAPER_KINDS, 0x403, 3, 0
+0x3141, "\000" 
+    IDC_PAPER_KINDS, 0x403, 3, 0
+0x3241, "\000" 
+    IDC_PAPER_KINDS, 0x403, 3, 0
+0x3341, "\000" 
+    IDC_PAPER_KINDS, 0x403, 3, 0
+0x3441, "\000" 
+    IDC_COMBO_UNITS2, 0x403, 11, 0
+0x6353, 0x6569, 0x746e, 0x6669, 0x6369, "\000" 
+    IDC_COMBO_UNITS2, 0x403, 8, 0
+0x6544, 0x6963, 0x616d, 0x006c, 
+    IDC_COMBO_UNITS2, 0x403, 12, 0
+0x6e45, 0x6967, 0x656e, 0x7265, 0x6e69, 0x0067, 
+    IDC_COMBO_UNITS2, 0x403, 14, 0
+0x7241, 0x6863, 0x7469, 0x6365, 0x7574, 0x6172, 0x006c, 
+    IDC_COMBO_UNITS2, 0x403, 11, 0
+0x7246, 0x6361, 0x6974, 0x6e6f, 0x6c61, "\000" 
+    IDC_COMBO_PRECISION2, 0x403, 2, 0
+0x0030, 
+    IDC_COMBO_PRECISION2, 0x403, 4, 0
+0x2e30, 0x0030, 
+    IDC_COMBO_PRECISION2, 0x403, 5, 0
+0x2e30, 0x3030, "\000" 
+    IDC_COMBO_PRECISION2, 0x403, 6, 0
+0x2e30, 0x3030, 0x0030, 
+    IDC_COMBO_PRECISION2, 0x403, 7, 0
+0x2e30, 0x3030, 0x3030, "\000" 
+    IDC_COMBO_PRECISION2, 0x403, 8, 0
+0x2e30, 0x3030, 0x3030, 0x0030, 
+    IDC_COMBO_PRECISION2, 0x403, 9, 0
+0x2e30, 0x3030, 0x3030, 0x3030, "\000" 
+    IDC_COMBO_PRECISION2, 0x403, 10, 0
+0x2e30, 0x3030, 0x3030, 0x3030, 0x0030, 
+    IDC_COMBO_PRECISION2, 0x403, 11, 0
+0x2e30, 0x3030, 0x3030, 0x3030, 0x3030, "\000" 
+    0
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_EXPLORER            BITMAP                  "res\\explorer.bmp"
+IDB_AUTOSAVE            BITMAP                  "res\\menuchec.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDS_MENUGROUP1          "CP10-KOR"
+    IDS_MENUGROUP2          "ACAD"
+    IDS_MENURES_FILE        "CPMENUKO"
+    IDS_PROJNAME            "Main"
+    IDS_TOOLBAR_FILE        "CADPOWER"
+END
+
+#endif    // Korean resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#include "res\Main.rc2" // non-Microsoft Visual C++ edited resources
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

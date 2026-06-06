@@ -1,0 +1,976 @@
+" (the CURRENT layer) off? Y/<N> : ",                            //   0
+"01.AutoCAD File Command",                                       //   1
+"01.Change Tools" ,                                              //   2
+"01.Drawing Sheet Manager",                                      //   3
+"01.Layer Manager",                                              //   4
+"01.Modify Tools",                                               //   5
+"01.Wall Draw",                                                  //   6
+"01-A-Main Text Modify" ,                                        //   7
+"01-A-Wall Thickness",                                           //   8
+"02.Cadpower Control Manager",                                   //   9
+"02.Drawing Form Title",                                         //  10
+"02.Plot Manager" ,                                              //  11
+"02.Wall Mofify" ,                                               //  12
+"02-A-Door Change",                                              //  13
+"02-A-Door Plan Draw",                                           //  14
+"02-A-Layer On",                                                 //  15
+"02-A-Main Text Draw" ,                                          //  16
+"03.Layer Name Input",                                           //  17
+"03.Limits Update",                                              //  18
+"03.Multi Tools",                                                //  19
+"03.Number,Alphabet",                                            //  20
+"03.Plot Information",                                           //  21
+"03-A-Old Draw Start",                                           //  22
+"03-A-Perspective View",                                         //  23
+"03-A-Window Plan Draw",                                         //  24
+"04.Box/Pline Move & Erase",                                     //  25
+"04.Current Layer Change Offset",                                //  26
+"04.Pickmid",                                                    //  27
+"04.Plot Preparation",                                           //  28
+"04-A-Column Draw",                                              //  29
+"04-A-Grid Draw",                                                //  30
+"04-A-Walking Line Draw",                                        //  31
+"05.Box/Pline Cut",                                              //  32
+"05.Dimscale Setup",                                             //  33
+"05.File Make Tools",                                            //  34
+"05.Layer Change Offset",                                        //  35
+"05.Relative Point",                                             //  36
+"05.Select Text Style",                                          //  37
+"05.Stair Draw",                                                 //  38
+"05-A-Plot Configuration",                                       //  39
+"06.Decimal Point",                                              //  40
+"06.Erase Tools",                                                //  41
+"06.Layer Rename Tools",                                         //  42
+"06.Text Cutting & Merge",                                       //  43
+"06-A-Elevator Draw",                                            //  44
+"06-A-Main Site Draw",                                           //  45
+"07.Aperture & Pickbox",                                         //  46
+"07.Dimension Draw Tools",                                       //  47
+"07.Hatch Draw",                                                 //  48
+"07.Layer Select Modify",                                        //  49
+"07.Scale Change Tool",                                          //  50
+"07.Text All Same",                                              //  51
+"08.Dimension Update",                                           //  52
+"08.Layer Select Except Modify",                                 //  53
+"08.Offset Move",                                                //  54
+"08.Recover Entity Tools",                                       //  55
+"08.Snap & Ucs Angle Mode",                                      //  56
+"08.Text Explode(Eng.)",                                         //  57
+"08.Urinal,Lavatory Draw",                                       //  58
+"09.All Bylayer",                                                //  59
+"09.Dimension Draw",                                             //  60
+"09.Entity Length",                                              //  61
+"09.Insulation,Open Draw",                                       //  62
+"09.Onekey(Macro)",                                              //  63
+"09.Rotate Copy",                                                //  64
+"09.Text Change"   ,                                             //  65
+"10.Layer Cannot Rename.",                                       //  66
+"10.Iron(Steel) Draw",                                           //  67
+"10.Layer Check Change",                                         //  68
+"10.Line Dimension Draw",                                        //  69
+"10.Line To Pline",                                              //  70
+"10.Power Onekey(Amacro)",                                       //  71
+"10.Text String Modify",                                         //  72
+"10-A-Beam List Draw",                                           //  73
+"11.Bubble Draw",                                                //  74
+"11.Ceiling Section Draw",                                       //  75
+"11.Change (P)Line Width" ,                                      //  76
+"11.Dimension Text Change",                                      //  77
+"11.List Tools",                                                 //  78
+"11.Text Rotate"  ,                                              //  79
+"11-A-Color Select On",                                          //  80
+"12.Beam Section Draw",                                          //  81
+"12.Block Make Tool",                                            //  82
+"12.Dimension Hometext",                                         //  83
+"12.Entity Edit",                                                //  84
+"12.Leader Draw",                                                //  85
+"12.Library Block Insert" ,                                      //  86
+"12.Object Select Tools",                                        //  87
+"12.Small Number Text",                                          //  88
+"13.Block Change Tool",                                          //  89
+"13.Bubble Dimension Draw",                                      //  90
+"13.Color Select",                                               //  91
+"13.Curtain Wall&Ceiling",                                       //  92
+"13.Library Block Change",                                       //  93
+"13.Point Extend Line",                                          //  94
+"13.Tag Symbol Draw",                                            //  95
+"13.Write Sum"  ,                                                //  96
+"14.Auto Draw",                                                  //  97
+"14.Box Draw",                                                   //  98
+"14.Library User Block" ,                                        //  99
+"14.Linetype Load",                                              // 100
+"14.Meter & Millimeters Set",                                    // 101
+"14.Multi Block Insert",                                         // 102
+"14.Overturn Copy",                                              // 103
+"14.Window Symbol Text",                                         // 104
+"15.Auto Scale Draw",                                            // 105
+"15.Block Modify",                                               // 106
+"15.Center Line Extend",                                         // 107
+"15.Dimension Comma Tools",                                      // 108
+"15.Text Library",                                               // 109
+"15.Water,Rib,Line Draw",                                        // 110
+"16.Block Count" ,                                               // 111
+"16.Center Line Fillet",                                         // 112
+"16.Parking Draw",                                               // 113
+"17.Block Explode Modify",                                       // 114
+"17.Hidden Line Draw",                                           // 115
+"17.Rotate Reference",                                           // 116
+"18.Beam,Steel Bar Draw",                                        // 117
+"18.Mirror Block Explode",                                       // 118
+"19.Scale Diff. Explode" ,                                       // 119
+"19.Structure Mark Draw",                                        // 120
+"20.Unit Plan Area Draw",                                        // 121
+"   A-Main Dimension Draw",                                      // 122
+"   A-WALL Main Menu",                                           // 123
+"   B-3D to 2D Elevation",                                       // 124
+"   B-Area Py",                                                  // 125
+"   B-Box Grid Draw",                                            // 126
+"   B-Color Select Off",                                         // 127
+"   B-Column List Draw",                                         // 128
+"   B-Dimension Draw",                                           // 129
+"   B-Door Draw",                                                // 130
+"   B-Door Elevation Draw",                                      // 131
+"   B-Escalator Plan Draw",                                      // 132
+"   B-Footing Draw",                                             // 133
+"   B-Layer Off",                                                // 134
+"   B-Line Text Draw" ,                                          // 135
+"   B-New Draw Start",                                           // 136
+"   B-Perspective View Off",                                     // 137
+"   B-Standard Wall Type Select",                                // 138
+"   B-Text Size Modify" ,                                        // 139
+"   B-Thickness Change",                                         // 140
+"   B-Walking Through",                                          // 141
+"   B-Window Elevation Draw",                                    // 142
+"   C-3D Block Change",                                          // 143
+"   C-3D to 2D Plan",                                            // 144
+"   C-Box Text Draw" ,                                           // 145
+"   C-Cadastral Map Area",                                       // 146
+"   C-Door Section Draw",                                        // 147
+"   C-Drawing List Draw",                                        // 148
+"   C-Escalator Elevation Draw",                                 // 149
+"   C-Layer Thaw",                                               // 150
+"   C-Point Grid Draw",                                          // 151
+"   C-Script Run",                                               // 152
+"   C-Text Style Modify" ,                                       // 153
+"   C-User Wall Type Select",                                    // 154
+"   C-Window Dimension Draw",                                    // 155
+"   C-Window draw",                                              // 156
+"   C-Window Section Draw",                                      // 157
+"   C-Working View",                                             // 158
+"   D-Area Calculate",                                           // 159
+"   D-Layer Freeze",                                             // 160
+"   D-Next Viewport",                                            // 161
+"   D-Point Wall Draw",                                          // 162
+"   D-Single 3dface Invisible",                                  // 163
+"   D-Stair Draw",                                               // 164
+"   D-Subdivide Dimension Draw",                                 // 165
+"   D-Text Box Draw" ,                                           // 166
+"   D-Text Justify Modify",                                      // 167
+"   E-Center Line Select Draw",                                  // 168
+"   E-Layer Set",                                                // 169
+"   E-Maximize Viewport",                                        // 170
+"   E-Multi 3dface Invisible",                                   // 171
+"   D-Single 3dface Invisible",                                  // 172
+"   D-Stair Draw",                                               // 173
+"   D-Subdivide Dimension Draw",                                 // 174
+"   D-Text Box Draw" ,                                           // 175
+"   D-Text Justify Modify",                                      // 176
+"   E-Center Line Select Draw",                                  // 177
+"   E-Layer Set",                                                // 178
+"   E-Maximize Viewport",                                        // 179
+"   E-Multi 3dface Invisible",                                   // 180
+"   E-Number Sum",                                               // 181
+"   E-Offset Dimsion Draw",                                    // 182
+"   E-Ramp Draw",                                              // 183
+"   E-Text Select Draw",                                       // 184
+"   E-Text Width Factor Modify ",                              // 185
+"   F-Layer Except Freeze" ,                                   // 186
+"   F-Minimize Viewport",                                      // 187
+"   F-Polyline Select Draw",                                   // 188
+"   F-Roof Draw",                                              // 189
+"   G-Automatic View",                                         // 190
+"   G-Box Wall Draw",                                          // 191
+"   G-Elevator Draw",                                          // 192
+"   G-Layer Except Off",                                       // 193
+"   H-Balcony Draw",                                           // 194
+"   H-Two Point Draw",                                         // 195
+"   H-Ucs Control",                                            // 196
+"   I-Center Line Offset Draw",                                // 197
+"   I-Hatch Draw",                                             // 198
+"   J-Column Wall Draw",                                       // 199
+"   J-Multi Face Make",                                        // 200
+"   K-Site Draw",                                              // 201
+"   K-Wall Hatch Draw",                                        // 202
+" = All bylayer",                                              // 203
+" = Color select except off",                                  // 204
+" = Color select off",                                         // 205
+" = Text change",                                              // 206
+" = Text height change : ",                                    // 207
+" = Text justify modify",                                      // 208
+" = Text style change",                                        // 209
+" = Text width factor modify",                                 // 210
+"%s file open failed.",                                     // 211
+"%s file read failed.",                                     // 212
+"%s file save failed.",                                     // 213
+"2D polyline must be ucs-parallel!",                        // 214
+"3D hatch base point <*INT*> : ",                           // 215
+"ACAD.LIN file open failed.",                               // 216
+"ACAD_COLORDLG function call failed.",                      // 217
+"Adjust lenslength <mm> : ",                                // 218
+"All layer display/<Select layer display> : ",              // 219
+"Angle : ",                                                 // 220
+"각도 기준점: ",                                     // 221
+"Angle from xy plan <",                                     // 222
+"각도 두번째 점: ",                                  // 223
+"Angle to stair <270> : ",                                  // 224
+"Arc의 길이 : ",                                            // 225
+"원의 arc길이가 원주의 길이와 같다.",	                   // 226
+"면적 (M2) : ",                                             // 227
+"면적 (py) : ",                                             // 228
+"Area sum text point : ",                                   // 229
+"Are you sure? <Y>es / No :",                               // 230
+"Auto dimension draw ...",                                  // 231
+"Autodraw가 끝났습니다!",                                   // 232
+"Automatic scale change...",                                // 233
+"Balcony direction : ",                                     // 234
+"Balcony MID point <*MID*> : ",                             // 235
+"Base angle point 1<*END*> : ",                      // 236
+"Base angle point 2<*END*> : ",                      // 237
+"기준점 : ",                                                // 238
+"기준점 <*END*> : ",                                        // 239
+"기준점 <*MID*> : ",                                        // 240
+"Base point or displacement : ",                            // 241
+"Base point or Enter: ",                             // 242
+"기준점: ",                                          // 243
+"기준점 [B.P] <*INT*> : ",                                  // 244
+"Beam depth [H] <",                                         // 245
+"Beam plange thickness [T2] <",                             // 246
+"Beam start point: ",                                // 247
+"Beam web thickness [T1] <",                                // 248
+"Beam width [B] <",                                         // 249
+"Block file is defined.",                                   // 250
+"Block file is not defined.",                               // 251
+"현재 도면에는 블럭이 없습니다.",                           // 252
+"Block name : ",                                            // 253
+"Block name is null string.",                               // 254
+"Block name is \" name \".",                                // 255
+"Only center line select ...",                              // 256
+"Block sec =",                                              // 257
+"경계선의 첫번째 점: ",                              // 258
+"경계선의 두번째 점: ",                              // 259
+"Break distance left  <",                                   // 260
+"Break distance right  <",                                  // 261
+"Bubble point select draw ...",                             // 262
+"Bubble window draw ...",                                   // 263
+"CADPOWER Hangul converter",                                // 264
+"CADPOWER Ver 8.0+ plug not found.",                        // 265
+"Calculation text point : ",                                // 266
+"Camera elevation <need z> : ",                             // 267
+"Can't apply command this entity.",                         // 268
+"Can't find %s Linetype. The %s Linetype is set CONTINUOUS.",// 269
+"Can't find %s text style.",                                // 270
+"ACAD.PAT 파일을 찾을 수 없습니다.",                        // 271
+"블럭 파일을 찾을 수 없습니다.",                            // 272
+"파일을 찾을 수 없습니다.",                                 // 273
+"HATCH.DCL 파일을 찾을 수 없습니다.",                       // 274
+"레이어를 찾을 수 없습니다. ",                              // 275
+"선유형을 찾을 수 없습니다. ",                              // 276
+"STANDARD.ELD 파일을 찾을 수 없습니다.",                    // 277
+"TRUNK.ELD 파일을 찾을 수 없습니다.",                       // 278
+"Can't ltscale string only number",                         // 279
+"Change color is ",                                         // 280
+"Changed ",                                                 // 281
+"변경된 레이어 : ",                                         // 282
+"Change to ",                                               // 283
+"Choose from the following list of linetypes. ",            // 284
+"Choose walk-through polyline : ",                          // 285
+"원주 길이 : ",                                             // 286
+"Color name is \" name \".",                                // 287
+"Color number out of range 1 - 255. ",                      // 288
+"Column-bubbles? <Y> : ",                                   // 289
+"열 갯수 <||",                                              // 290
+"열 간격 <||",                                              // 291
+"Cubicle unit size : ",                                     // 292
+"Cubicle unit size must lager than 850 x 1050mm.",          // 293
+"현재 레이어 변경하여 간격띄우기 ",                         // 294
+"Current layer is ",                                        // 295
+"자르기할 첫번째 점: ",                              // 296
+"자르기할 두번째 점: ",                              // 297
+"Dashed line between :",                                    // 298
+"Dashed line length :",                                     // 299
+"DEFAULT.DFT file open failed.",                            // 300
+"DEFAULT.DFT file save failed.",                            // 301
+"DEFAULT.DIM file open failed.",                            // 302
+"DEFAULT.SHT file open failed.",                            // 303
+"DEFAULT.SHT file save failed.",                            // 304
+"Dim distance <",                                           // 305
+"Dimension draw ending ...",                                // 306
+"Dimension layer and text style setting...... ",            // 307
+"Dimension location point : ",                              // 308
+"치수 또는 폴리 선",                                        // 309
+"Dimension point : <",                                      // 310
+"Dim-location point: ",                              // 311
+"Direction point: ",                                 // 312
+"Displacement : ",                                          // 313
+"Distance between",                                         // 314
+"Distance from text to box <",                              // 315
+"Distance from text to box<",                        // 316
+"Door hinge point <*INT*> : ",                              // 317
+"Door width <*INT*> : ",                                    // 318
+"Double dimension draw ? <Yes> : ",                         // 319
+"두선의 폭 : ",                                             // 320
+"두선의 폭 <%s> : ",                                        // 321
+"Down dimension draw ...",                                  // 322
+"Down side dimension? <Y> : ",                              // 323
+"Down side rib 거리 <%s> : ",                               // 324
+"마감선을 그리겠습니까? <N> : ",                            // 325
+"CENTER 레이어에  적용하시겠습니까? Y/<N> : ",              // 326
+"변경하길 원하십니까? <N> : ",                              // 327
+"지우기를 원하십니까? <Y>/No : ",                           // 328
+"Do you want to keep this view Y/<N> ? : ",                 // 329
+"wblock으로 만들겠습니까? ",                                // 330
+"Do you want to run animation ? <Y>/N : ",                  // 331
+"현재 도면 축척 = 1/",                                      // 332
+"객체들이 이미 paper space에 있습니다.",                    // 333
+"객체가 존재하지 않습니다.",                                // 334
+"Drawing name not accepted",                                // 335
+"Draw point of window: ",                            // 336
+"Dtext lines.",                                             // 337
+"Elevation <1000> : ",                                      // 338
+"Elevation <need z> : ",                                    // 339
+"Elevator height <",                                        // 340
+"arc나 circle의 끝점 : ",                                   // 341
+"끝점: ",                                            // 342
+"끝점<*END*> : ",                                    // 343
+"끝점<*INT*> : ",                                    // 344
+"패턴의 각도 <",                                            // 345
+"기준점lowerleft> : ",                              // 346
+"Enter camera point <.xy of> : ",                           // 347
+"도면 축척 <1/X> : ",                도                       // 348
+"Enter extension from basepoint: <",                 // 349
+"첫번째 점: ",                                       // 350
+"첫번째 점<*INT*> : ",                               // 351
+"해치 패턴 이름 <",                                         // 352
+"단열재 표시 두께 <",                                       // 353
+"이동거리? <900> : ",                                       // 354
+"새 선 유형 이름 : ",                                       // 355
+"새 축척 : ",                                               // 356
+"변경할 새 문자 : ",                                        // 357
+"새 문자 폭비 <",                                           // 358
+"Enter number of ",                                         // 359
+"Enter number [1] Select number ,  [2] Input number < ",    // 360
+"Enter numeric text : ",                                    // 361
+"간격띄기할 간격 <",                                        // 362
+"개구부 폭 <",                                              // 363
+"Enter or pick angle <",                                    // 364
+"횐전 각도<0> : ",                                   // 365
+"패턴의 축척 <",                                            // 366
+"두번째 점: ",                                       // 367
+"두번째 점<*INT*> : ",                               // 368
+"시작 번호  <",                                             // 369
+"신축 길이 ",                                               // 370
+"Enter target point <.xy of> : ",                           // 371
+"문자 : ",                                                  // 372
+"문자 높이 <",                                              // 373
+"문자 회전 각도 : ",                                        // 374
+"변경할 문자 유형 <",                                       // 375
+"Entities ",                                                // 376
+"Entities exploded into layer ",                            // 377
+"Entity dimension draw ...",                                // 378
+"UNIT.DAT 파일을 열 수 없습니다.",                          // 379
+"객체가 선택되지 않았습니다.",                              // 380
+"Entity not found",                                         // 381
+"Entity is not a 3DFACE.",                                  // 382
+"Second point of displacement [4.P] : ",                    // 383
+"Entity name is \" name \".",                               // 384
+"Env CADP8P not set \n May not find all files.",            // 385
+"<*ERROR*> : 적용할 객체 선택에 오류가 있습니다.",              // 386
+"<*ERROR*> : Bad status from ads_link() = %d",                  // 387
+"<*ERROR*> : Default file has a miss in ",                      // 388
+"<*ERROR*> : 객체가 선택되지 않았습니다. 다시 선택해 주십시오.",// 389
+"<*ERROR*> : 선택된객체는  %s 이다",                            // 390
+"<*ERROR*> : Entity is not pline.",                             // 391
+"<*ERROR*> : Extension length must be positive number.",        // 392
+"<*ERROR*> : I can't join ...",                                 // 393
+"<*ERROR*> : 데이타 오류",                                      // 394
+"<*ERROR*> : 첫번째 점 오류",                                   // 395
+"<*ERROR*> : 두번째 점 오류",                                   // 396
+"<*ERROR*> : 각도값은 0~90사이로 넣으시오.",                    // 397
+"<*ERROR*> : 양수 값을 넣으시오.",                              // 398
+"<*ERROR*> : 교차점을 찍으시오.",                               // 399
+"<*ERROR*> : Second entity does not select",                    // 400
+"<*ERROR*> : Select ARC or CIRCLE ...",                         // 401
+"<*ERROR*> : 선택된 객체가 선이 아닙니다.",                     // 402
+"Next point [N.P] <*END*> :",                               // 403
+"<*ERROR*> : 선이 아닙니다. 다시 선택하십시오.",                // 404
+"<*ERROR*> : Selet LINE, please...",                            // 405
+"기존 문자 폭비 : ",                                        // 406
+"Exploded, in the case title is block...",                  // 407
+"Exploded into layer ",                                     // 408
+"Exploded with color of  ",                                 // 409
+"Exploded with linetype of  ",                              // 410
+"Extension length ",                                        // 411
+"File : <%s>",                                              // 412
+"File existed.",                                            // 413
+"Filename : %s",                                            // 414
+"파일이름이 비어 있습니다.",                                // 415
+"마감선 폭 <",                                              // 416
+"First fence : ",                                           // 417
+"첫번째 코너점 : ",                                         // 418
+"첫번째 코너점 <*END*> : ",                                 // 419
+"box의 첫번째 코너점: ",                             // 420
+"rectangle의 첫번째 코너점 : ",                      // 421
+"첫번째 코너점: ",                                   // 422
+"First fence point: ",                               // 423
+"표의 첫번째 코너점:",                               // 424
+"첫번째 교차점: ",                                   // 425
+"First object...",                                          // 426
+"First origin point<*END*> : ",                      // 427
+"첫번째 점 <*END*> : ",                                     // 428
+"First point of pbox: ",                             // 429
+"첫번째 점: ",                                       // 430
+"첫번째 점<*INT*> : ",                               // 431
+"First walking path point : ",                              // 432
+"잘라내기할 첫 단어 : ",                                    // 433
+"Girder depth [H] <",                                       // 434
+"Girder width [B] <",                                       // 435
+"Hatch base point<*INT*> : ",                        // 436
+"해치할 객체를 선택하십시오",                               // 437
+"Height :",                                                 // 438
+"Here? <",                                                  // 439
+"Here? <column number or # !> : ",                          // 440
+"Here? [ column number, x1 y1 ]  <",                        // 441
+"현재 하일라이트된 객체는 블럭이 바뀌지 않았다.",           // 442
+"현재 하일라이트된 객체는 블럭이 아니다.",                  // 443
+"Horizontal distance  : ",                                  // 444
+"If stop creating, strike enter key. ",                     // 445
+"입력값이 문자형이 아니여야 합니다.",                       // 446
+"Input point: ",                                     // 447
+"Insert a block has already been loaded.",                  // 448
+"각도 : ",                                                  // 449
+"각도: ",                                            // 450
+"Insert dimdot file?  <Y> :",                               // 451
+"Insert elevation : ",                                      // 452
+"블럭 이름 : ",                                             // 453
+"삽입점 : ",                                                // 454
+"삽입점(L-L) [I.P] <*INT*> : ",                             // 455
+"삽입점(L-R) [I.P] <*INT*> : ",                             // 456
+"삽입점(U-L) [I.P] <*INT*> : ",                             // 457
+"삽입점(U-R) [I.P] <*INT*> : ",                             // 458
+"삽입점 <*END*> : ",                                        // 459
+"삽입점<*NEA*> : ",                                  // 460
+"삽입점 [I.P] : ",                                          // 461
+"삽입점 [INT] : ",                                          // 462
+"새 축척 <*",                                               // 463
+"Inside box length : ",                                     // 464
+"안쪽 폴리선 폭 <",                                         // 465
+"Insufficient parking area ...",                            // 466
+"Interval of ",                                             // 467
+"Invailid point data...",                                   // 468
+"Invalid character!",                                       // 469
+"Invalid characters in block name.",                        // 470
+"Invalid file name.",                                       // 471
+"입력 데이타 오류...",                                      // 472
+"레이어 이름이 잘못되었습니다. ",                           // 473
+"파일 이름이 문자형이 아닙니다.",                           // 474
+"레이어 이름이 문자형이 아닙니다.",                         // 475
+"레이어 변경하여 간격띄우기 ",                              // 476
+"레이어 이름이 중복되었습니다.",                            // 477
+"레이어 이름이 비어있습니다.",                              // 478
+"Layer name is \" name \".",                                // 479
+"LAY_MNG.DCL file open failed.",                            // 480
+"Left rib 거리 <%s> : ",                                    // 481
+"Leftside dimension? <Y> : ",                               // 482
+"왼쪽 벽 두께 <",                                           // 483
+"Left width of center line <",                              // 484
+"길이 : ",                                                  // 485
+"Linetype name is \" name \".",                             // 486
+"그려질 방향점 < %d > :",                                   // 487
+"Look at point : ",                                         // 488
+"Look-at point <.xy of> : ",                                // 489
+"왼쪽 하단 코너점: ",                                // 490
+"왼쪽 하단 코너점<*INT*> : ",                        // 491
+"오른쪽 하단 코너점: ",                              // 492
+"Low left point of roof <*END*> : ",                        // 493
+"Low right point of roof <*END*> : ",                       // 494
+"Main beam s.p <*INT*> : ",                          // 495
+"Make it before use.",                                      // 496
+"Making slide ",                                            // 497
+"Material library is not loaded.",                          // 498
+"Material list to write file is not exist.",                // 499
+"Menu changed .....",                                       // 500
+"Missing text justfy data. Try again...",                   // 501
+"Move base point: ",                                 // 502
+"Move dim text select :",                                   // 503
+"Must be a 2d polyline!",                                   // 504
+"반복 삽입할 블럭 이름 :",                                  // 505
+"새 블럭을 찾을 수 없습니다.",                              // 506
+"새 블럭을 찾을 수 없습니다.",                              // 507
+"New color for exploded entities. ",                        // 508
+"New elevation : ",                                         // 509
+"새 축척 X/Y/Z/<",                                          // 510
+"새 높이 : ",                                               // 511
+"새 점 : ",                                                 // 512
+"새 회전각도 <",                                            // 513
+"새 문자 : ",                                               // 514
+"새 유형 : ",                                               // 515
+"새 문자 <",                                                // 516
+"새 문자 : <",                                              // 517
+"새 문자 폭비 : ",                                          // 518
+"New thickness : <",                                        // 519
+"새 X축 축척 <",                                            // 520
+"새 Y축 축척 <",                                            // 521
+"새 Z축 축척 <",                                            // 522
+"다음 코너점 [닫기(C)] : ",                                 // 523
+"다음점: ",                                         // 524
+"Next object...",                                           // 525
+"다음점 : ",                                               // 526
+"다음점 <*END*> : ",                                       // 527
+"Next point or Enter<Quit> :",                              // 528
+"다음점: ",                                         // 529
+"다음점: ",                                         // 530
+"다음점 [닫기(C)] : ",                                     // 531
+"다음점: ",                                         // 532
+"다음점 [N.P] <*INT*> : ",                                 // 533
+"Next walking path point : ",                               // 534
+"No 3DFACE edges found.",                                   // 535
+"변경할 객체가 선택되지 않았습니다.",                       // 536
+"No continuation distance -- please input a distance. ",    // 537
+"No continuation point -- please pick a point. ",           // 538
+"도면에 객체가 없습  .",                                    // 539
+"No inters",                                                // 540
+"No match ...",                                             // 541
+"No object found.",                                         // 542
+"Not a block reference, polyline, or dimension.",           // 543
+"Not a block reference.",                                   // 544
+"Not found JIN3.LSP or JIN4.LSP.",                          // 545
+"새 유형을 찾을 수 없습니다.",                              // 546
+"기존 유형을 찾을 수 없습니다.",                            // 547
+"Not found sheet file.",                                    // 548
+"문자를 찾을 수 없습니다.",                                 // 549
+"Now reading file : <%s>",                                     // 550
+"입력 오류입니다.",                                         // 551
+"Number of ",                                               // 552
+"Number of parking : %d",                                   // 553
+"Number of segments : ",                                    // 554
+"간격띄기할 간격 : ",                                       // 555
+"간격띄기할 간격 (if end=0) ",                              // 556
+"기존 블럭과 새 블럭의 이름이 비어 있습니다.",              // 557
+"기존 블럭을 찾을 수 없습니다..",                           // 558
+"기존 문자 : ",                                             // 559
+"기존 유형 : ",                                             // 560
+"Opening angle [-90 - +90] <",                              // 561
+"Open material file as",                                       // 562
+"개구부 방향점 <*NEA*> : ",                                 // 563
+"Openning direction [4.P] <*NEA*> : ",                      // 564
+"Openning point: ",                                  // 565
+"개구부 두번째 점<*NEA*> : ",                        // 566
+"Openning width must be lager than 0",                      // 567
+"Open point<*NEA*> :",                               // 568
+"반대편 교차점: ",                                   // 569
+"Option: ",                                                 // 570
+"두번째 코너점 : ",                                         // 571
+"두번째 코너점 <*END*> : ",                                 // 572
+"box의 두번째 코너점: ",                             // 573
+"내부 box의 두번째 코너점: ",                        // 574
+"두번째 코너점: ",                                   // 575
+"Other select object",                                      // 576
+"Otherwise, ",                                              // 577
+"외곽선 지우기 [ON](1)/[OFF](0) <",                         // 578
+"Page complete !",                                             // 579
+"  Page : [%d] of [%d]",                                       // 580
+"  Page : [1] of [%d]",                                        // 581
+"Parking end point: ",                               // 582
+"Parking start point: ",                             // 583
+"arc를 선택하시오.  ",                                      // 584
+"기준점 <",                                                 // 585
+"기준점: ",                                          // 586
+"기준점<*NEA*>: ",                                  // 587
+"기준점: ",                                          // 588
+"블럭 삽입점 <*",                                     // 589
+"Pick boundary point: ",                             // 590
+"Pick box dim first point: ",                        // 591
+"Pick box dim second point: ",                       // 592
+"Pick box dim third point: ",                        // 593
+"Pick center of zoom:",                              // 594
+"코너점 <*END*> : ",                                        // 595
+"코너점<*INT*> : ",                                  // 596
+"Pick direcsion point [3.P] <*",                            // 597
+"신축 방향점: ",                                     // 598
+"두번째 코너점 : ",                                  // 599
+"첫번째 점 <*END*> : ",                                     // 600
+"Pick first point of fence:",                        // 601
+"첫번째 점: ",                                       // 602
+"첫번째 점<*NONE*> : ",                              // 603
+"첫번째 점명령 취소(U)> : ",                        // 604
+"경첩 방향 코너점<*INT*> : ",                        // 605
+"기준점 <*",                                                // 606
+"기준점 <*END*> : ",                                        // 607
+"다음점: ",                                         // 608
+"Pick oppisite of wall<*PER*> : ",                   // 609
+"Pick opposite of wall: ",                           // 610
+"반대편 코너점<*INT*> : ",                           // 611
+"Pick point <*INT*> : ",                                    // 612
+"첫번째 점: ",                                       // 613
+"Pick rib first point : ",                                  // 614
+"Pick rib second point : ",                                 // 615
+"두번째 점: ",                                       // 616
+"두번째 점<*NONE*> : ",                              // 617
+"Pick select object point<*",                        // 618
+"Pick start point of fence:",                        // 619
+"첫번째 코너점: ",                                   // 620
+"복사할 위치 <",                                            // 621
+"텍스트 기준점:",                                    // 622
+"텍스트 기준점 : ",                                         // 623
+"세번째 점: ",                                       // 624
+"Place of alig. dim. point [4.P] : ",                       // 625
+"Place of hori. dim. point: ",                       // 626
+"Place of vert. dim. point: ",                       // 627
+"Please input correct data.",                               // 628
+"Please input correct filename.",                           // 629
+"Please input correct scale.",                              // 630
+"폴리선 폭 <",                                              // 631
+"폴리선 폭 <0.0> : ",                                       // 632
+"Point dimension draw ...",                                 // 633
+"연장할 기준선 ...",                                        // 634
+"Point parallel to ridge <*END*> : ",                       // 635
+"Point perpendicullar to ridge <*END*> : ",                 // 636
+"아무키나 치시오.",                                         // 637
+"UNIT_TMP.DAT 파일을 열 수 없습니다.",                      // 638
+"외곽선을 정하려면 Enter나 space bar를 치시오.",			   // 639
+"자를 선을 정하려면 Enter나 space bar를 치시오.",	       // 640
+"대화상자를 보려면 Enter나 space bar를 치시오.",		       // 641
+"명령를 취소하려면 Enter나 space bar를 치시오.",			   // 642
+"계속하려면 space bar를 치시오.",                           // 643
+"Purge .....",                                              // 644
+"반지름 : %s",                                              // 645
+"Rain water pipe 길이(m) : ",                               // 646
+"Really want layer ",                                       // 647
+"Reference angle point 1 [3.P] <*END*> : ",                 // 648
+"Reference angle point 2 [4.P] <*END*> : ",                 // 649
+"변경 길이 : ",                                             // 650
+"연장할 첫번째 점:",                                 // 651
+"연장할 두번째 점:",                                 // 652
+"Rib first 두께 <%s> : ",                                   // 653
+"Rib second 두께 <%s> : ",                                  // 654
+"Right rib 거리 <%s> : ",                                   // 655
+"Rightside dimension? <Y> : ",                              // 656
+"오른쪽 벽 두께 <",                                         // 657
+"Rotate angle : ",                                          // 658
+"Rotation angle <0.0> : ",                                  // 659
+"Routine requires 2 intersecting lines...",                 // 660
+"행 간격 <--",                                              // 661
+"Save material file as",                                       // 662
+"Save time is setting %s minute.",                          // 663
+"축척 <",                                                   // 664
+"축척 <1> : ",                                              // 665
+"축척은 숫자형이여야 합니다.",                              // 666
+"두번째 코너점 : ",                                         // 667
+"두번째 코너점 <*END*> : ",                                 // 668
+"두번째 코너점: ",                                   // 669
+"두번째 코너점: ",                                   // 670
+"Second dim point: ",                                // 671
+"Second fence : ",                                          // 672
+"표의 두번째 코너점:",                               // 673
+"두번째 교차점: ",                                   // 674
+"Second origin point<*END*> : ",                     // 675
+"두번째 점 <*END*> : ",                                     // 676
+"Second point of displacement [4.P] : ",                    // 677
+"두번째 점: ",                                       // 678
+"두번째 점<*INT*> : ",                               // 679
+"선택하시오. ",                                             // 680
+"Select 3D entity to 3dhatch.",                             // 681
+"Select 3D file",                                           // 682
+"Select 3dline or 3dface.",                                 // 683
+"Select apply object : ",                                   // 684
+"Select arc : ",                                            // 685
+"Select arc or circle : ",                                  // 686
+"Select base line (lx): ",                           // 687
+"블럭을 선택하시오 : ",                                     // 688
+"Select block entity : ",                                   // 689
+"Select block file to use",                                 // 690
+"Select block reference, polyline, dimension, or mesh: ",   // 691
+"경계선을 선택하시오...",                                   // 692
+"복사할 객체를 선택하시오. ",                               // 693
+"자르기할 선 선택하기",                                     // 694
+"Select data file to read",                                 // 695
+"Select data file to save",                                 // 696
+"Select dimension, please...",                              // 697
+"Select dimension line : ",                                 // 698
+"Select drawing file",                                      // 699
+"Selected entity is not a polyline.",                       // 700
+"Select edge : ",                                           // 701
+"Select end to eliminate 1: ",                       // 702
+"Select end to eliminate 2: ",                       // 703
+"Select entities to XPlode. ",                              // 704
+"객체를 선택하시오: ",                                      // 705
+"Select entity for color: ",                                // 706
+"Select entity for layer : ",                               // 707
+"Select entity for linetype : ",                            // 708
+"Select entity is not block.",                              // 709
+"Select entity is not text.",                               // 710
+"연장할 선 선택하기...",                                    // 711
+"Select file to open",                                      // 712
+"Select file to save",                                      // 713
+"Select first corner: ",                             // 714
+"Select first defining curve : ",                           // 715
+"Select first line : ",                                     // 716
+"연결하기 할 첫번째 단어 : ",							   // 717
+"동결(freeze)할 레이어를 선택하시오.",                      // 718
+"Select height line(ly): ",                          // 719
+"layer viewport를 double-click으로 선택하시오.",            // 720
+"선을 선택하시오. ",                                        // 721
+"선을 선택하시오. <*NEA*> : ",                              // 722
+"선이나 폴리선을 선택하시오.",                              // 723
+"Select line to make rib : ",                               // 724
+"Select make dashed line :",                                // 725
+"Select menu file to open",                                 // 726
+"분해할 블럭을 선택하십시오. ",                             // 727
+"변경에서 제외할 레이어 객체를 선택하시오..",               // 728
+"변경할 레이어 객체를 선택하시오.",                         // 729
+"객체를 선택하시오.",                                       // 730
+"선택할 색상의 객체를 고르시오.",                           // 731
+"선택할 레이어의 객체를 고르시오.",                         // 732
+"선택할 선유형의 객체를 고르시오.",                         // 733
+"복사할 객체를 고르시오 : ",                                // 734
+"이동할 객체를 고르시오 :",                                 // 735
+"연장할 객체를 선택하시오...",                              // 736
+"Select objects to stretch by cross",                       // 737
+"자르기할 객체를 선택하시오.",                              // 738
+"Select object to be erased block :",                       // 739
+"Select object to be erased color :",                       // 740
+"Select object to be erased layer :",                       // 741
+"Select object to chane text.",                             // 742
+"elevation을 변경할 객체를 선택하시오.",                    // 743
+"점을 변경할 객체를 선택하시오.",                           // 744
+"문자 높이를 변경할 객체를 선택하시오.",                    // 745
+"문자 유형을 변경할 객체를 선택하시오.",                    // 746
+"thickness를 변경할 객체를 선택하시오.",                    // 747
+"Select object to copy : ",                                 // 748
+"Select object to extend : ",                               // 749
+"변경할 레이어 객체를 선택하시오.",                         // 750
+"화일로 만들 객체를 선택하시오.",                           // 751
+"이동할 객체를 선택하시오 : ",                              // 752
+"간격띄기할 객체를 선택하시오 : ",                          // 753
+"Select object to target text-style : ",                    // 754
+"선만 선택하시오. : ",                                      // 755
+"두번째 코너점: ",                                   // 756
+"pline을 선택하시오. : ",                                   // 757
+"UNIT_TMP.DAT 파일을 열 수 없습니다. (in del)",             // 758
+"Select second defining curve : ",                          // 759
+"Select second Line : ",                                    // 760
+"연결하기 할 두번째 단어: ",                                // 761
+"Select sheet file",                                        // 762
+"문자를 선택하시오 : ",                                     // 763
+"Select Text & Dimension/Enter Key=All : ",                 // 764
+"유형을 바꿀 문자를 선택하시오. ",                          // 765
+"잘라내기 할 문자를 선택하시오. ",                          // 766
+"Select that x,y scale is different block : ",              // 767
+"Select to change door : ",                                 // 768
+"Select to change door handle : ",                          // 769
+"SHT_MNG.DCL file open failed.",                            // 770
+"간격띄기할 방향 : ",                                       // 771
+"Slab 두께 [T] <",                                          // 772
+"선이 선택되지 않았습니다! ",                               // 773
+"행 갯수 <--",                                              // 774
+"Stair direction : ",                                       // 775
+"Stair mid point <*MID*> : ",                               // 776
+"Stair start point : ",                                     // 777
+"첫번째 점: ",                                       // 778
+"arc나 circle의 시작점: ",                                  // 779
+"시작점: ",                                          // 780
+"시작점<*END*> : ",                                  // 781
+"시작점<*INT*> : ",                                  // 782
+"Steel bar diameter <",                                     // 783
+"Steel bar distance <",                                     // 784
+"Steel bar number <",                                       // 785
+"Surftab1 number <30> : ",                                  // 786
+"Surftab2 number <50> : ",                                  // 787
+"Target elevation <need z> : ",                             // 788
+"문자 : ",                                                  // 789
+"Text entities have been changed. ",                        // 790
+"문자를 찾을 수 없습니다.",                                 // 791
+"문자 높이 : ",                                             // 792
+"Text insert point: ",                               // 793
+"Text lines.",                                              // 794
+"Text line spacing <",                                      // 795
+"Text point :",                                             // 796
+"Text style name is \" name \".",                           // 797
+"선택된 객체는 Arc가 아닙니다.",                            // 798
+"The entity is not parallel to the WCS.",                   // 799
+"The work is done.",                                        // 800
+"세번째 교차점: ",                                   // 801
+"이 블럭은 X,Y 축척 비율이 다릅니다.",                      // 802
+"This block is mirrored.",                                  // 803
+"This command may not be invoked transparently.",           // 804
+"Title data file save",                                     // 805
+"To extend length : ",                                      // 806
+"총계 = ",                                                  // 807
+"총 벽 두께 <",                                             // 808
+"Touch opposite wall: ",                             // 809
+"반대편 벽 점 [3.P] <*PER*> : ",                            // 810
+"변경할 레이어의 객체는? ",                                 // 811
+"변경할 레이어 : ",                                         // 812
+"Triangle area calculation... ",                            // 813
+"C:HAD위한 build list가 유용하지 않습니다.",                // 814
+"초기화 대화상자가 유용하지 않습니다.",                     // 815
+"Not point, delete item.",                                  // 816
+"대화상자 오류입니다.",                                     // 817
+"Up & Down dimension draw ...",                             // 818
+"Up side rib distance <%s> : ",                             // 819
+"Up dimension draw ...",                                    // 820
+"Up direction : ",                                          // 821
+"오른쪽 상단 코너점: ",                              // 822
+"왼쪽 상단 코너점: ",                                // 823
+"Upper left point of roof <*END*> : ",                      // 824
+"Upper point of roof <*END*> : ",                           // 825
+"오른쪽 상단 코너점<*INT*> : ",                      // 826
+"Upper right point of roof <*END*> : ",                     // 827
+"Upside dimension? <Y> : ",                                 // 828
+"Upside rib distance <%s> : ",                              // 829
+"Useage option: jg:johap->gunhan,  gj:gunhan->johap",       // 830
+"Vertical distance ? : ",                                   // 831
+"View is not plan to UCS. Command result may not be obvious.",// 832
+"벽 높이와 길이 : ",                                        // 833
+"벽 레이어 <",                                              // 834
+"벽 두께 <",                                                // 835
+"벽 폭 <*INT*> : ",                                         // 836
+"Waste pipe 길이(m) : ",                                    // 837
+"필요한 객체를 선택하시오 : ",                              // 838
+"연장 길이 <",                                              // 839
+"간격띄기할 방향을 선택하시오. ",                           // 840
+"이동 방향: ",                                       // 841
+"폭이 < %s > 이거나 세번째 점을 찍으시오 [3.P] <*INT*> : ", // 842
+"Width of beam : <",                                        // 843
+"Window base point <*INT*> : ",                             // 844
+"Window dimension draw ...",                                // 845
+"두 선의 폭 <%s> :",                                        // 846
+"Window width <*INT*> : ",                                  // 847
+"X, y, and z scale factors must be equal.",                 // 848
+"XPlode onto what layer?  <",                               // 849
+"XREF a has already been loaded.",                          // 850
+"객체를 선택해야합니다.",                                   // 851
+"데이타가 없습니다.",                                       // 852
+"이미 이 데이타가 있습니다.",                               // 853
+"UNIT.DAT 파일을 열 수 없습니다. (in add).",                // 854
+"UNIT.DAT 파일을 열 수 없습니다. (in del).",                // 855
+"Sorry, Invalid data...",                                   // 856
+"Error, Invalid data in editbox...",                        // 857
+"Pick first corner of stairway<*INT*> : ",            // 858
+"Pick opposite of stair wall<*PER*> : ",              // 859
+"Direction of the stairs [3.P] <*NEA*> : ",                  // 860
+"Third point <*INT,END*> : ",                                // 861
+"Arrow wide<%s|%s>",                                         // 862
+"Ei-mark location [1,P]:",                                   // 863
+"Pick room box location [1,P] <*MID*>:",                     // 864
+"Text style name <%s>:",                                     // 865
+"It,s not exist..",                                          // 866
+"Room name :",                                               // 867
+"Room number :",                                             // 868
+"Ceiling height <mm>:",                                      // 869
+"Angle point <%s>:",                                         // 870
+"Third point [3.P]:",                                        // 871
+"Enter DWG. number :",                                       // 872
+"Head-mark location [1.P]:",                                 // 873
+"First trim point [N,P1]:",                                  // 874
+"Second trim point [N,P2]:",                                 // 875
+"Foot-mark location [N,P3]:",                                // 876
+"View direction [N,P4]:",                                    // 877
+"DWG. number <1>:",                                          // 878
+"DWG. index <a-00>:",                                        // 879
+"View mark location point [1.P]:",                           // 880
+"View direction [2.P]:",                                     // 881
+"Mark point [1,P]:",                                         // 882
+"Mark direction<0>:",                                 // 883
+"Window number <1>:",                                        // 884
+"Window ttype <aw>:",                                        // 885
+"Elevation mark insert point[1.P]:",                         // 886
+"Enter text height <%s>:",                                   // 887
+"Text <%s>:",                                                // 888
+"Enter text height<%s|%s>:",                                 // 889
+"Girder insert point [1.P]:",                                // 890
+"Enter girder number <%s>:",                                 // 891
+"Enter first number :",                                      // 892
+"Enter second number :",                                     // 893
+"Slab insert point [1.P]:",                                  // 894
+"Enter number [2]Group [3]Group <%s>:",                      // 895
+"Wall insert point [1.P]:",                                  // 896
+"Enter wall number <%s>:",                                   // 897
+"Colum insert point [1,P]:",                                 // 898
+"Enter column number <%s>:",                                 // 899
+"Footing insert point [1,P]:",                               // 900
+"Beam insert point [1,P]:",                                  // 901
+"Enter beam number <%s>:",                                   // 902
+"Enter first text <1>:",                                     // 903
+"Enter second text <%s>:",                                   // 904
+"Enter first text :",                                        // 905
+"Enter second text <1> :",                                   // 906
+"Enter third text :",                                        // 907
+"Footing draw point<*INT*> :",                        // 908
+"오류: 교차점을 찍으시오.",                                  // 909
+"Select of column draw line : ",                             // 910
+"문자를 쓰시려면 <D>를 쓰십시오.",                           // 911
+"This block insert to %s layer.",                            // 912
+"First point of mirror line:",                        // 913
+"No Match Layer !!!",                                        // 914
+"Nothing to undo...",                                        // 915
+"No wall line found...",                                     // 916
+"Wall is at least needed two line except center...",         // 917
+"Select incorrect wall...try again...",                      // 918
+"Fold number <%d> :",                                        // 919
+"First open width <%d> :",                                   // 920
+"Second open width <%d> :",                                  // 921
+"Can't find '%s' file.",                                     // 922
+"Wall length= %s mm.",                                       // 923
+"Total wall length= %s mm.",                                 // 924
+"Column draw point<*INT*> :",                         // 925
+"Select boundary object/<None>:",                            // 926
+"Invalid number of vertex -- minimum number is 3.",          // 927
+"Already selected point -- pick another",                    // 928
+"User Break! Returning to main.",                               // 929
+"Distance <%d>:",                                            // 930
+"First Corner [대화상자(D), 명령 취소(U)]:",          // 931
+"Pick unbreak wall :",                                       // 932
+"Wall fillet radius <%d>:",                                  // 933
+"Sorry...can't fillet different wall...",                    // 934
+"Sorry...radius is too large...",                            // 935
+"Change ltype is :",                                         // 936
+"문자 높이 변경하기 :",                                      // 937
+"문자 유형 변경하기 ",                                       // 938
+"Text justify modify :",                                     // 939
+"Text width factor modify :",                                // 940
+"Text change :",                                             // 941
+"0 layer는 이름을 바꿀 수 없습니다.",                        // 942
+"선유형을 찾을 수 없습니다.",                                // 943
+"All bylayer.",                                              // 944
+"<*ERROR*> :",                                                   // 945
+"Color select off.",                                         // 946
+"선택된 색상을 제외한 색상 끄기",                            // 947
+"선택된 객체 중 블럭이 없습니다..",                          // 948
+"Selected entity is not a polyline.",                        // 949
+"<*<*<* Switching to the WCS <*<*<* ",                             // 950
+"회전 각도 기준점",                                          // 951
+"이동할 두번째 점 : ",                                       // 952
+"Current scale : <%f>",                                      // 953
+"New scale : <%f>",                                          // 954
+"Text scale change ...",                                     // 955
+"Select All? (Y/n)",						                    // 956
+"Dimension Scale Change ...",                                // 957
+"Can't add this data because same data exists already!.",    // 958
+"This data is equal to %dth data..",                         // 959
+"Intersection point of center line & beam upper line :",     // 960
+"Invalid cap distance.\n\nPlease correct cap distance.",        // 961
+"Press [D]Setting DCL, [S]Standard Wall ....",				// 962
+"중심선을 선택하시오 :",                                     // 963
+" No center line entity selected.",                             // 964
+"Select next center Line :",                                 // 965
+"Select polyline :",                                         // 966
+" No polyline entity selected.",                                // 967
+"Not a line entity !!!",                                     // 968
+"Invalid outside tick value.\n\nPlease correct outside tick value.", // 969
+" Wrong user wall data ....",                                   // 970
+"First wall break <No> ? [Y]es/[N]o : ",                     // 971
+"Second wall Break <No> ? [Y]es/[N]o : ",                    // 972
+"    No Entity Selected.    ",                                  // 973
+"Second point<*PER*> :",                               // 974
+"Press (D)Setting DCL, (S)Standard Wall, (X)eXit Program ...."          // 975

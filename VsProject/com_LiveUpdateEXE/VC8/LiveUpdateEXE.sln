@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 9.00
+# Visual Studio 2005
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LiveUpdateEXE", "LiveUpdateEXE.vcproj", "{B9CE4A9C-C2AD-403D-A319-7BD2D0A9A710}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Release_4D|Win32 = Release_4D|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B9CE4A9C-C2AD-403D-A319-7BD2D0A9A710}.Release_4D|Win32.ActiveCfg = Release_4D|Win32
+		{B9CE4A9C-C2AD-403D-A319-7BD2D0A9A710}.Release_4D|Win32.Build.0 = Release_4D|Win32
+		{B9CE4A9C-C2AD-403D-A319-7BD2D0A9A710}.Release|Win32.ActiveCfg = Release|Win32
+		{B9CE4A9C-C2AD-403D-A319-7BD2D0A9A710}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		VCBuildHookUseVC7Paths = True
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,357 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#pragma code_page(1252)\r\n"
+    "#endif\r\n"
+    "#include ""res\\CpDoor.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""afxres.rc""         // Standard components\r\n"
+    "#endif\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_DOOR_DETAIL1        BITMAP                  "res\\door_detail1.bmp"
+IDB_DOOR_DETAIL10       BITMAP                  "res\\door_detail10.bmp"
+IDB_DOOR_DETAIL11       BITMAP                  "res\\door_detail11.bmp"
+IDB_DOOR_DETAIL12       BITMAP                  "res\\door_detail12.bmp"
+IDB_DOOR_DETAIL2        BITMAP                  "res\\door_detail2.bmp"
+IDB_DOOR_DETAIL3        BITMAP                  "res\\door_detail3.bmp"
+IDB_DOOR_DETAIL4        BITMAP                  "res\\door_detail4.bmp"
+IDB_DOOR_DETAIL5        BITMAP                  "res\\door_detail5.bmp"
+IDB_DOOR_DETAIL6        BITMAP                  "res\\door_detail6.bmp"
+IDB_DOOR_DETAIL7        BITMAP                  "res\\door_detail7.bmp"
+IDB_DOOR_DETAIL8        BITMAP                  "res\\door_detail8.bmp"
+IDB_DOOR_DETAIL9        BITMAP                  "res\\door_detail9.bmp"
+IDB_DOOR_LAYER          BITMAP                  "res\\door_layer.bmp"
+IDB_DOOR_SETTING        BITMAP                  "res\\door_setting.bmp"
+IDB_DOOR_SFRAME1        BITMAP                  "res\\door_sframe1.bmp"
+IDB_DOOR_SFRAME2        BITMAP                  "res\\door_sframe2.bmp"
+IDB_DOOR_SFRAME3        BITMAP                  "res\\door_sframe3.bmp"
+IDB_DOOR_SFRAME4        BITMAP                  "res\\door_sframe4.bmp"
+IDB_DOOR_SILL1          BITMAP                  "res\\door_sill1.bmp"
+IDB_DOOR_SILL2          BITMAP                  "res\\door_sill2.bmp"
+IDB_DOOR_SILL3          BITMAP                  "res\\door_sill3.bmp"
+IDB_DOOR_WFRAME1        BITMAP                  "res\\door_wframe1.bmp"
+IDB_DOOR_WFRAME2        BITMAP                  "res\\door_wframe2.bmp"
+IDB_DOOR_WFRAME3        BITMAP                  "res\\door_wframe3.bmp"
+IDB_DOOR_WFRAME4        BITMAP                  "res\\door_wframe4.bmp"
+IDB_TRIM_TYPE1          BITMAP                  "res\\trim_type1.bmp"
+IDB_TRIM_TYPE2          BITMAP                  "res\\trim_type2.bmp"
+IDB_TRIM_TYPE3          BITMAP                  "res\\trim_type3.bmp"
+IDB_TRIM_TYPE4          BITMAP                  "res\\trim_type4.bmp"
+IDB_DOOR_SIMPLE1        BITMAP                  "res\\door_simple1.bmp"
+IDB_DOOR_SIMPLE10       BITMAP                  "res\\door_simple10.bmp"
+IDB_DOOR_SIMPLE11       BITMAP                  "res\\door_simple11.bmp"
+IDB_DOOR_SIMPLE12       BITMAP                  "res\\door_simple12.bmp"
+IDB_DOOR_SIMPLE2        BITMAP                  "res\\door_simple2.bmp"
+IDB_DOOR_SIMPLE3        BITMAP                  "res\\door_simple3.bmp"
+IDB_DOOR_SIMPLE4        BITMAP                  "res\\door_simple4.bmp"
+IDB_DOOR_SIMPLE5        BITMAP                  "res\\door_simple5.bmp"
+IDB_DOOR_SIMPLE6        BITMAP                  "res\\door_simple6.bmp"
+IDB_DOOR_SIMPLE7        BITMAP                  "res\\door_simple7.bmp"
+IDB_DOOR_SIMPLE8        BITMAP                  "res\\door_simple8.bmp"
+IDB_DOOR_SIMPLE9        BITMAP                  "res\\door_simple9.bmp"
+IDB_KIND_DETAIL         BITMAP                  "res\\kind_det.bmp"
+IDB_KIND_SIMPLE         BITMAP                  "res\\kind_sim.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_DOOR_CONFIG_DLG DIALOGEX 0, 0, 238, 136
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_TOOLWINDOW
+CAPTION "문그리기 환경설정"
+FONT 9, "굴림", 0, 0, 0x1
+BEGIN
+    GROUPBOX        "문틀의 종류",IDC_STATIC,7,7,81,103
+    CONTROL         "목재",IDC_DOOR_FRAME_WOOD,"Button",BS_AUTORADIOBUTTON | WS_GROUP,13,18,29,10
+    CONTROL         "철재",IDC_DOOR_FRAME_STEEL,"Button",BS_AUTORADIOBUTTON,51,18,29,10
+    CONTROL         "Frame1",IDC_DOOR_FRAME1,"Button",BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE | WS_GROUP,12,34,34,33
+    CONTROL         "Frame2",IDC_DOOR_FRAME2,"Button",BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE,49,34,34,33
+    CONTROL         "Frame3",IDC_DOOR_FRAME3,"Button",BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE,12,71,34,33
+    CONTROL         "Frame4",IDC_DOOR_FRAME4,"Button",BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE,49,71,34,33
+    GROUPBOX        "문턱 그리기",IDC_STATIC,91,7,47,103
+    CONTROL         "그려짐",IDC_DOOR_SILL1,"Button",BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE | WS_GROUP,95,18,39,27
+    CONTROL         "안그려짐",IDC_DOOR_SILL2,"Button",BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE,95,48,39,27
+    CONTROL         "양끝에만",IDC_DOOR_SILL3,"Button",BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE,95,78,39,27
+    GROUPBOX        "마구리 정리",IDC_STATIC,141,7,88,103
+    EDITTEXT        IDC_DOOR_FINISH_WIDTH,197,16,28,14,ES_AUTOHSCROLL
+    CONTROL         "마구리1",IDC_DOOR_TRIMTYPE1,"Button",BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE | WS_GROUP,145,36,38,33
+    CONTROL         "마구리2",IDC_DOOR_TRIMTYPE2,"Button",BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE,187,36,38,33
+    CONTROL         "마구리3",IDC_DOOR_TRIMTYPE3,"Button",BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE,145,73,38,33
+    CONTROL         "마구리4",IDC_DOOR_TRIMTYPE4,"Button",BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE,187,73,38,33
+    DEFPUSHBUTTON   "확 인",IDOK,158,115,35,14
+    PUSHBUTTON      "취 소",IDCANCEL,195,115,34,14
+    CTEXT           "벽마구리면에서 문틀 GAP SPACE",IDC_STATIC,7,116,113,14,SS_CENTERIMAGE,WS_EX_STATICEDGE
+    EDITTEXT        IDC_EDIT_GAP,119,116,21,14,ES_AUTOHSCROLL
+    LTEXT           "마감선 두께: ",IDC_STATIC,146,19,39,8
+END
+
+IDD_DOOR_LAYER_DLG DIALOGEX 0, 0, 191, 260
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_TOOLWINDOW
+CAPTION "레이어 및 색상 설정"
+FONT 9, "굴림", 0, 0, 0x1
+BEGIN
+    PUSHBUTTON      "",IDC_DOOR_LAYER_IMAGE,7,7,178,147,BS_BITMAP
+    GROUPBOX        "레이어 및 색상",IDC_STATIC,7,158,178,67
+    COMBOBOX        IDC_DOOR_LAYER,12,170,52,65,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "문(A):",IDC_STATIC,71,170,35,14,SS_CENTERIMAGE,WS_EX_CLIENTEDGE
+    CONTROL         "",IDC_DOOR_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,109,170,32,14
+    LTEXT           "BYLAYER",IDC_DOOR_COLOR_TXT,144,170,39,14,SS_CENTERIMAGE
+    LTEXT           "문틀(B):",IDC_STATIC,71,187,35,14,SS_CENTERIMAGE,WS_EX_CLIENTEDGE
+    CONTROL         "",IDC_FRAME_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,109,187,32,14
+    LTEXT           "BYLAYER",IDC_FRAME_COLOR_TXT,144,187,39,14,SS_CENTERIMAGE
+    LTEXT           "문턱(C):",IDC_STATIC,71,205,35,14,SS_CENTERIMAGE,WS_EX_CLIENTEDGE
+    CONTROL         "",IDC_SILL_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,109,205,32,14
+    LTEXT           "BYLAYER",IDC_SILL_COLOR_TXT,144,205,39,14,SS_CENTERIMAGE
+    DEFPUSHBUTTON   "확 인",IDOK,70,239,50,14
+END
+
+IDD_DOOR_TYPE_DLG DIALOGEX 0, 0, 263, 200
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_TOOLWINDOW
+CAPTION "문 유형 선택"
+FONT 9, "굴림", 0, 0, 0x1
+BEGIN
+    PUSHBUTTON      "Door Type1",IDC_DOOR_TYPE1,3,3,62,62,BS_BITMAP
+    PUSHBUTTON      "Door Type2",IDC_DOOR_TYPE2,68,3,62,62,BS_BITMAP
+    PUSHBUTTON      "Door Type3",IDC_DOOR_TYPE3,133,3,62,62,BS_BITMAP
+    PUSHBUTTON      "Door Type4",IDC_DOOR_TYPE4,198,3,62,62,BS_BITMAP
+    PUSHBUTTON      "Door Type5",IDC_DOOR_TYPE5,3,68,62,62,BS_BITMAP
+    PUSHBUTTON      "Door Type6",IDC_DOOR_TYPE6,68,68,62,62,BS_BITMAP
+    PUSHBUTTON      "Door Type6",IDC_DOOR_TYPE7,133,68,62,62,BS_BITMAP
+    PUSHBUTTON      "Door Type8",IDC_DOOR_TYPE8,198,68,62,62,BS_BITMAP
+    PUSHBUTTON      "Door Type9",IDC_DOOR_TYPE9,3,135,62,62,BS_BITMAP
+    PUSHBUTTON      "Door Type10",IDC_DOOR_TYPE10,68,135,62,62,BS_BITMAP
+    PUSHBUTTON      "Door Type11",IDC_DOOR_TYPE11,133,135,62,62,BS_BITMAP
+    PUSHBUTTON      "Door Type12",IDC_DOOR_TYPE12,198,135,62,62,BS_BITMAP
+END
+
+IDD_DOOR_PLAN_DLG DIALOGEX 0, 0, 233, 98
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_TOOLWINDOW
+CAPTION "문 그리기"
+FONT 9, "굴림", 0, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "확  인",IDOK,136,77,44,14
+    PUSHBUTTON      "취  소",IDCANCEL,183,77,44,14
+    PUSHBUTTON      "",IDC_DOOR_TYPE_SELECT,7,7,60,62,BS_BITMAP
+    PUSHBUTTON      "S",IDC_DOOR_SETTING,7,74,15,17
+    PUSHBUTTON      "L",IDC_DOOR_LAYER,22,74,15,17
+    PUSHBUTTON      "Detail",IDC_DOOR_KIND,37,74,30,17,BS_BITMAP
+    COMBOBOX        IDC_DOOR_SIZE,90,7,44,57,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_DOOR_SILL_SELECT,90,24,44,57,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_DOOR_MARGIN,90,41,44,41,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_DOOR_METHOD,90,58,44,49,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "문틀폭정의",IDC_DOOR_FRAME_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,142,9,47,10
+    COMBOBOX        IDC_DOOR_FRAME_WIDTH,189,7,37,57,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "문틀 offset:",IDC_STATIC,143,26,41,8
+    COMBOBOX        IDC_DOOR_MARGIN_VALUE,189,24,37,57,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "벽끝점에서 거리",IDC_CHECK_POINT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,142,60,62,10
+    EDITTEXT        IDC_DOOR_WALLDIST,205,58,21,14,ES_AUTOHSCROLL
+    LTEXT           "크기:",IDC_STATIC,71,10,17,8
+    LTEXT           "문턱:",IDC_STATIC,71,26,17,8
+    LTEXT           "위치:",IDC_STATIC,71,44,17,8
+    LTEXT           "방법:",IDC_STATIC,71,61,17,8
+    LTEXT           "기준점 정의:",IDC_STATIC,142,45,41,8
+    COMBOBOX        IDC_DOOR_DATUM_POINT,189,41,37,57,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_DOOR_CONFIG_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 231
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 129
+    END
+
+    IDD_DOOR_LAYER_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 184
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 253
+    END
+
+    IDD_DOOR_TYPE_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 256
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 193
+    END
+
+    IDD_DOOR_PLAN_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 226
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 91
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog Info
+//
+
+IDD_DOOR_PLAN_DLG DLGINIT
+BEGIN
+    IDC_DOOR_SILL_SELECT, 0x403, 7, 0
+0xd7b1, 0xc1b7, 0xfcc1, "\000" 
+    IDC_DOOR_SILL_SELECT, 0x403, 9, 0
+0xc8be, 0xd7b1, 0xc1b7, 0xfcc1, "\000" 
+    IDC_DOOR_SILL_SELECT, 0x403, 9, 0
+0xe7be, 0xa1b3, 0xa1bf, 0xb8b8, "\000" 
+    IDC_DOOR_MARGIN, 0x403, 9, 0
+0xaeba, 0xbcc3, 0xdfc1, 0xc9bd, "\000" 
+    IDC_DOOR_MARGIN, 0x403, 9, 0
+0xa7c0, 0xa1c4, 0xf6c1, 0xa4c1, "\000" 
+    IDC_DOOR_METHOD, 0x403, 9, 0
+0xc131, 0x20a1, 0xf6c1, 0xa4c1, "\000" 
+    IDC_DOOR_METHOD, 0x403, 9, 0
+0xc132, 0x20a1, 0xf6c1, 0xa4c1, "\000" 
+    IDC_DOOR_METHOD, 0x403, 9, 0
+0xaeba, 0xbcc3, 0xb1bc, 0xc3c5, "\000" 
+    IDC_DOOR_DATUM_POINT, 0x403, 5, 0
+0xc2c1, 0xf8c3, "\000" 
+    IDC_DOOR_DATUM_POINT, 0x403, 5, 0
+0xdfc1, 0xd3be, "\000" 
+    IDC_DOOR_DATUM_POINT, 0x403, 5, 0
+0xecbf, 0xf8c3, "\000" 
+    0
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 9,5,0,15
+ PRODUCTVERSION 10,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041204b0"
+        BEGIN
+            VALUE "Comments", "by Lado"
+            VALUE "CompanyName", "주식회사 엔씨피"
+            VALUE "FileDescription", "CpDoor DLL"
+            VALUE "FileVersion", "9, 5, 0, 15"
+            VALUE "InternalName", "CpDoor"
+            VALUE "LegalCopyright", "Copyright (C) 2002 NCP co."
+            VALUE "OriginalFilename", "CpDoor.DLL"
+            VALUE "ProductName", "Cadpower 2026"
+            VALUE "ProductVersion", "10, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x412, 1200
+    END
+END
+
+#endif    // 한국어 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE 9, 1
+#pragma code_page(1252)
+#endif
+#include "res\CpDoor.rc2"  // non-Microsoft Visual C++ edited resources
+#include "afxres.rc"         // Standard components
+#endif
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

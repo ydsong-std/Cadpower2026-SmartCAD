@@ -1,0 +1,688 @@
+@_STD_LAYER_@
+#DEFINEGP1|건축:A
+#DEFINEGP2|일반:Z|구조물도:S|종단면도:R|횡단면도:C|용지도:L|기타:X|건축:A
+[건축]
+{일반}
+(일반공통)
+1|AZ-XXXX|LIN|3|Continuous|Default|일반공통
+(선)
+1|AZ-LINE|LIN|3|Continuous|Default|공통선
+2|AZ-LIN1|LIN|7|Continuous|Default|굵은선
+2|AZ-LIN2|LIN|3|Continuous|Default|일반선
+2|AZ-LIN3|LIN|1|Continuous|Default|가는선
+(문자)
+1|AZ-TEXT|T25|3|Continuous|Default|공통문자
+2|AZ-TEX0|T100|7|Continuous|Default|타이틀문자
+2|AZ-TEX1|T50|6|Continuous|Default|제목문자
+2|AZ-TEX2|T25|3|Continuous|Default|일반문자
+2|AZ-TEX3|T20|2|Continuous|Default|작은문자
+(치수)
+1|AZ-DIMS|LIN|1|Continuous|Default|치수공통
+2|AZ-DIML|LIN|1|Continuous|Default|치수선
+2|AZ-DIMT|T25|3|Continuous|Default|치수문자
+(인출)
+1|AZ-LEAD|LIN|1|Continuous|Default|인출공통
+2|AZ-LEAL|LIN|1|Continuous|Default|인출선
+2|AZ-LEAT|T25|3|Continuous|Default|인출문자
+(심벌)
+1|AZ-SYMB|SYM|2|Continuous|Default|심벌(블록)
+(해칭)
+1|AZ-PATT|LIN|1|Continuous|Default|해칭(무늬)
+(테이블)
+1|AZ-TABL|LIN|2|Continuous|Default|테이블(제원표)
+(그리드)
+1|AZ-GRID|LIN|1|Continuous|Default|그리드(격자)
+(주석)
+1|AZ-NOTE|T25|3|Continuous|Default|주석(註釋)
+(주기)
+1|AZ-REDL|T30|4|Continuous|Default|주기(朱記)
+(개정)
+1|AZ-REV1|SYM|1|Continuous|Default|개정(改訂)차수1
+1|AZ-REV2|SYM|1|Continuous|Default|개정(改訂)차수2
+1|AZ-REV3|SYM|1|Continuous|Default|개정(改訂)차수3
+1|AZ-REV4|SYM|1|Continuous|Default|개정(改訂)차수4
+1|AZ-REV5|SYM|1|Continuous|Default|개정(改訂)차수5
+1|AZ-REV6|SYM|1|Continuous|Default|개정(改訂)차수6
+1|AZ-REV7|SYM|1|Continuous|Default|개정(改訂)차수7
+1|AZ-REV8|SYM|1|Continuous|Default|개정(改訂)차수8
+1|AZ-REV9|SYM|1|Continuous|Default|개정(改訂)차수9
+(이음)
+1|AZ-MACL|LIN|6|Continuous|Default|이음선
+1|AZ-MACT|T40|6|Continuous|Default|이음문자
+(중심선)
+1|AZ-CNTL|LIN|1|Continuous|Default|중심선(일점쇄선)
+(절단선)
+1|AZ-CUTL|PLN|1|Continuous|Default|절단선
+(은선)
+1|AZ-HIDL|PLN|2|Continuous|Default|은선(파단선)
+(참조선)
+1|AZ-REFL|LIN|3|Continuous|Default|참조선(이점쇄선)
+(숨김선)
+1|AZ-NPLT|LIN|5|Continuous|Default|숨김선(출력제외)
+(신규)
+1|AZ-NEWC|LIN|4|Continuous|Default|tl신설
+(철거)
+1|AZ-DEMO|LIN|3|Continuous|Default|철거
+(기존)
+1|AZ-EXST|LIN|2|Continuous|Default|기존
+(장래확장)
+1|AZ-FUTR|LIN|4|Continuous|Default|장래확장
+(이동)
+1|AZ-MOVE|LIN|3|Continuous|Default|이동
+(단계번호)
+1|AZ-PHA1|LIN|3|Continuous|Default|단계번호1
+1|AZ-PHA2|LIN|3|Continuous|Default|단계번호2
+1|AZ-PHA3|LIN|3|Continuous|Default|단계번호3
+1|AZ-PHA4|LIN|3|Continuous|Default|단계번호4
+1|AZ-PHA5|LIN|3|Continuous|Default|단계번호5
+1|AZ-PHA6|LIN|3|Continuous|Default|단계번호6
+1|AZ-PHA7|LIN|3|Continuous|Default|단계번호7
+1|AZ-PHA8|LIN|3|Continuous|Default|단계번호8
+1|AZ-PHA9|LIN|3|Continuous|Default|단계번호9
+(계약이전)
+1|AZ-NICN|LIN|1|Continuous|Default|계약이전
+(임시)
+1|AZ-TEMP|LIN|2|Continuous|Default|임시
+(기본)
+1|AZ-BASE|LIN|253|Continuous|Default|기본맵(BASE)	
+{구조물도}
+(구조물공통)
+1|AS-XXXX|LIN|3|Continuous|Default|구조물 공통
+(굴착선)
+1|AS-EXCV|PLN|3|Continuous|Default|굴착선
+(응력도)
+1|AS-STRS|LIN|6|Continuous|Default|응력도
+2|AS-STRS-LINE|LIN|7|Continuous|Default|응력선
+2|AS-STRS-MEMB|LIN|4|Continuous|Default|응력부재
+(콘크리트)
+1|AS-CONC|LIN|4|Continuous|Default|콘크리트
+2|AS-CONC-MAJR|LIN|4|Continuous|Default|콘크리트 구조물(실전)
+2|AS-CONC-MINR|LIN|3|Continuous|Default|콘크리트 구조물(점선)
+2|AS-CONC-REFR|LIN|4|Continuous|Default|콘크리트 구조물(참조)
+2|AS-CONC-LEAN|LIN|3|Continuous|Default|린콘크리트
+(숏크리트)
+1|AS-SCRT|PLN|4|Continuous|Default|숏크리트
+(철근)
+1|AS-RBAR|LIN|6|Continuous|Default|철근
+2|AS-RBAR-MAJR|LIN|6|Continuous|Default|철근선(실선)
+2|AS-RBAR-MINR|LIN|6|Continuous|Default|철근선(점선)
+2|AS-RBAR-REFR|LIN|4|Continuous|Default|철근선(참조)
+2|AS-RBAR-EREC|SYM|6|Continuous|Default|조립철근선
+2|AS-RBAR-SYMB|SYM|6|Continuous|Default|철근번호 심벌
+(강부재)
+1|AS-FRAM|LIN|7|Continuous|Default|강부재(프레임)
+2|AS-FRAM-MAJR|LIN|7|Continuous|Default|강부재선(실선)
+2|AS-FRAM-MINR|LIN|7|Continuous|Default|강부재선(점선)
+2|AS-FRAM-REFR|LIN|6|Continuous|Default|강부재선(참조)
+(강재)
+1|AS-STEL|LIN|3|Continuous|Default|강재(철골 및 강봉)
+2|AS-STEL-MAJR|LIN|4|Continuous|Default|강재선(실선)
+2|AS-STEL-MINR|LIN|3|Continuous|Default|강재선(점선
+2|AS-STEL-REFR|LIN|3|Continuous|Default|강재선(참조)
+2|AS-STEL-SYMB|SYM|4|Continuous|Default|강재심벌
+(강판)
+1|AS-PLAT|PGN|3|Continuous|Default|강판
+2|AS-PLAT-MAJR|PGN|4|Continuous|Default|강판선(실선)
+2|AS-PLAT-MINR|PGN|3|Continuous|Default|강판선(점선
+2|AS-PLAT-REFR|PGN|4|Continuous|Default|강판선(참조)
+(강선)
+1|AS-WIRE|PLN|4|Continuous|Default|강선
+2|AS-WIRE-MAJR|PLN|6|Continuous|Default|강선(실선)
+2|AS-WIRE-MINR|PLN|4|Continuous|Default|강선(점선)
+2|AS-WIRE-REFR|PLN|4|Continuous|Default|강선(참조)
+(파이프)
+1|AS-PIPE|LIN|3|Continuous|Default|파이프
+2|AS-PIPE-MAJR|LIN|4|Continuous|Default|파이프(실선)
+2|AS-PIPE-MINR|LIN|3|Continuous|Default|파이프(점선)
+2|AS-PIPE-REFR|LIN|3|Continuous|Default|파이프(참조)
+(목재)
+1|AS-WOOD|LIN|3|Continuous|Default|목재
+(플라스틱)
+1|AS-PLST|PLN|4|Continuous|Default|플라스틱,FRP
+(고무)
+1|AS-RUBR|PLN|4|Continuous|Default|고무
+(매쉬)
+1|AS-MASH|LIN|4|Continuous|Default|와이어 매쉬
+(용접)
+1|AS-WELD|LIN|2|Continuous|Default|용접관련
+(거푸집)
+1|AS-FORM|PGN|3|Continuous|Default|거푸집
+(동바리)
+1|AS-TIMB|LIN|3|Continuous|Default|동바리
+(파일)
+1|AS-PILE|LIN|3|Continuous|Default|파일
+(블록)
+1|AS-BLOK|SYM|4|Continuous|Default|블록
+(줄눈)
+1|AS-JOIN|LIN|2|Continuous|Default|줄눈(이음)
+2|AS-JOIN-CNST|LIN|2|Continuous|Default|시공줄눈
+2|AS-JOIN-CNTR|LIN|2|Continuous|Default|수축줄눈
+2|AS-JOIN-EXPN|LIN|2|Continuous|Default|팽창줄눈
+(재료표테이블)
+1|AS-TABL|LIN|3|Continuous|Default|재료(집계)표 테이블
+2|AS-TABL-LIN1|LIN|4|Continuous|Default|재료표 굵은선
+2|AS-TABL-LIN2|LIN|1|Continuous|Default|재료표 가는선
+2|AS-TABL-TEX1|T40|6|Continuous|Default|재료표 제목문자
+2|AS-TABL-TEX2|T25|3|Continuous|Default|재료표 내용문자
+(문자)
+1|AS-TEXT|T25|3|Continuous|Default|문자공통
+(치수)
+1|AS-DIMS|LIN|1|Continuous|Default|치수공통
+2|AS-DIML|LIN|1|Continuous|Default|치수선
+2|AS-DIMT|T25|3|Continuous|Default|치수문자
+(인출)
+1|AS-LEAD|LIN|1|Continuous|Default|인출공통
+2|AS-LEAL|LIN|1|Continuous|Default|인출선
+2|AS-LEAT|T25|3|Continuous|Default|인출문자
+(심벌)
+1|AS-SYMB|SYM|3|Continuous|Default|심벌공통
+(해칭)
+1|AS-PATT|PAT|1|Continuous|Default|해칭공통
+(주석)
+1|AS-NOTE|T25|3|Continuous|Default|주석(註釋)
+(이음)
+1|AS-MACL|LIN|6|Continuous|Default|이음선
+1|AS-MACT|T40|6|Continuous|Default|이음문자
+(중심선)
+1|AS-CNTL|LIN|1|Continuous|Default|중심선(일점쇄선)
+(절단선)
+1|AS-CUTL|PLN|1|Continuous|Default|절단선
+(은선)
+1|AS-HIDL|PLN|2|Continuous|Default|은선(파단선)
+(구조물기타)
+1|AS-MISC|LIN|3|Continuous|Default|구조물 기타
+{종단면도}
+(종단공통)
+1|AR-XXXX|PLN|3|Continuous|Default|종단 공통
+(지반선)
+1|AR-GRND|PLN|3|Continuous|Default|지반선
+(암선)
+1|AR-ROCK|PLN|2|Continuous|Default|암선
+2|AR-ROCK-RIPP|PLN|1|Continuous|Default|리핑암
+2|AR-ROCK-BLST|PLN|2|Continuous|Default|발파암
+2|AR-ROCK-WETH|PLN|1|Continuous|Default|풍화암
+2|AR-ROCK-SOFT|PLN|2|Continuous|Default|연암
+2|AR-ROCK-MEDM|PLN|1|Continuous|Default|보통암
+2|AR-ROCK-HARD|PLN|2|Continuous|Default|경암
+(계획선)
+1|AR-DEGN|PLN|7|Continuous|Default|계획선
+2|AR-DEGN-EXTN|LIN|1|Continuous|Default|중곡선확장선
+(굴착선)
+1|AR-DIGG|PLN|1|Continuous|Default|굴착선
+(제방)
+1|AR-BANK|PLN|6|Continuous|Default|제방
+2|AR-BANK-NEWC|PLN|6|Continuous|Default|계획제방
+2|AR-BANK-EXST|PLN|3|Continuous|Default|기존제방
+(수위)
+1|AR-WATR|PLN|2|Continuous|Default|수위
+2|AR-WATR-DEGN|PLN|3|Continuous|Default|계획수위(홍수위)
+2|AR-WATR-LEVO|PLN|1|Continuous|Default|평수위
+2|AR-WATR-LFVD|PLN|2|Continuous|Default|갈수위
+(하상선)
+1|AR-RIVR|PLN|4|Continuous|Default|하상선(바닥선)
+(관로)
+1|AR-PIPE|PLN|4|Continuous|Default|관로
+2|AR-PIPE-BOTM|PLN|4|Continuous|Default|관바닥
+2|AR-PIPE-TOPL|PLN|4|Continuous|Default|관상단
+2|AR-PIPE-PROT|LIN|3|Continuous|Default|관보호
+2|AR-PIPE-MISC|LIN|2|Continuous|Default|관로 기타
+(맨홀)
+1|AR-MANH|LIN|3|Continuous|Default|맨홀
+2|AR-MANH-EXST|LIN|2|Continuous|Default|기존맨홀
+2|AR-MANH-NEWC|LIN|3|Continuous|Default|신규맨홀
+2|AR-MANH-MISC|LIN|2|Continuous|Default|맨홀기타
+(일반구조물)
+1|AR-STRU|LIN|3|Continuous|Default|일반구조물
+2|AR-STRU-EXST|LIN|3|Continuous|Default|기존구조물(은선)
+2|AR-STRU-NEWC|LIN|4|Continuous|Default|신규구조물
+(궤도면고)
+1|AR-RAIL|LIN|7|Continuous|Default|궤도면고(레일)
+(교량)
+1|AR-BRDG|LIN|4|Continuous|Default|교량
+2|AR-BRDG-EXST|LIN|4|Continuous|Default|기존교량(은선)
+2|AR-BRDG-NEWC|LIN|4|Continuous|Default|신규교량
+(터널)
+1|AR-TUNL|LIN|4|Continuous|Default|터널
+2|AR-TUNL-EXST|LIN|4|Continuous|Default|기존터널(은선)
+2|AR-TUNL-NEWC|LIN|4|Continuous|Default|신규터널
+(암거)
+1|AR-BOXC|LIN|3|Continuous|Default|암거
+2|AR-BOXC-EXST|LIN|3|Continuous|Default|기존암거(은선)
+2|AR-BOXC-NEWC|LIN|3|Continuous|Default|신규암거
+(횡배수관)
+1|AR-PIPX|LIN|3|Continuous|Default|횡배수관
+2|AR-PIPX-EXST|LIN|3|Continuous|Default|기존횡배수관
+2|AR-PIPX-NEWC|LIN|4|Continuous|Default|신규횡배수관
+(파일)
+1|AR-PILE|LIN|2|Continuous|Default|파일
+(유용토)
+1|AR-MASS|PLN|3|Continuous|Default|유용토
+2|AR-MASS-CURV|PLN|7|Continuous|Default|유용토 곡선
+2|AR-MASS-LINE|LIN|2|Continuous|Default|유용토 구분선
+2|AR-MASS-TEXT|T25|2|Continuous|Default|유용토 문자
+(보링주상단면)
+1|AR-BORE|LIN|2|Continuous|Default|보링주상도(단면)
+2|AR-BORE-LINE|PLN|2|Continuous|Default|주상도선
+2|AR-BORE-TEXT|T25|3|Continuous|Default|주상도문자
+2|AR-BORE-MISC|LIN|1|Continuous|Default|주상도기타(해칭)
+(그래픽축척)
+1|AR-GSCL|LIN|2|Continuous|Default|그래픽축척
+2|AR-GSCL-LINE|LIN|2|Continuous|Default|축척선
+2|AR-GSCL-TEXT|T25|3|Continuous|Default|축척문자
+2|AR-GSCL-MISC|LIN|1|Continuous|Default|축척기타(해칭)
+(그리드)
+1|AR-GRID|LIN|1|Continuous|Default|그리드
+2|AR-GRID-VERT|LIN|1|Continuous|Default|수직그리드
+2|AR-GRID-HORI|T25|2|Continuous|Default|수평그리드
+(제원테이블)
+1|AR-TABL|LIN|3|Continuous|Default|종단제원테이블
+2|AR-TABL-LIN1|LIN|4|Continuous|Default|테이블 굵은선
+2|AR-TABL-LIN2|LIN|1|Continuous|Default|테이블 가는선
+2|AR-TABL-TEX1|T40|6|Continuous|Default|테이블 제목문자
+2|AR-TABL-TEX2|T25|3|Continuous|Default|테이블 내용문자
+(문자)
+1|AR-TEXT|T25|3|Continuous|Default|문자공통
+(치수)
+1|AR-DIMS|LIN|1|Continuous|Default|치수공통
+2|AR-DIML|LIN|1|Continuous|Default|치수선
+2|AR-DIMT|T25|3|Continuous|Default|치수문자
+(인출)
+1|AR-LEAD|LIN|1|Continuous|Default|인출공통
+2|AR-LEAL|LIN|1|Continuous|Default|인출선
+2|AR-LEAT|T25|3|Continuous|Default|인출문자
+(심벌)
+1|AR-SYMB|SYM|3|Continuous|Default|심벌공통
+(해칭)
+1|AR-PATT|PAT|1|Continuous|Default|해칭공통
+(주석)
+1|AR-NOTE|T25|3|Continuous|Default|주석(註釋)
+(이음)
+1|AR-MACL|LIN|6|Continuous|Default|이음선
+1|AR-MACT|T40|6|Continuous|Default|이음문자
+(중심선)
+1|AR-CNTL|LIN|1|Continuous|Default|중심선(일점쇄선)
+(절단선)
+1|AR-CUTL|PLN|1|Continuous|Default|절단선
+(은선)
+1|AR-HIDL|PLN|2|Continuous|Default|은선(파단선)
+(종단기타)
+1|AR-MISC|PLN|2|Continuous|Default|종단 기타
+{횡단면도}
+(횡단공통)
+1|AC-XXXX|PLN|3|Continuous|Default|횡단 공통
+(횡단기준점)
+1|AC-BASE|SYM|1|Continuous|Default|횡단 기준점
+(지반선)
+1|AC-GRND|PLN|3|Continuous|Default|지반선
+(암선)
+1|AC-ROCK|PLN|2|Continuous|Default|암선
+2|AC-ROCK-RIPP|PLN|1|Continuous|Default|리핑암
+2|AC-ROCK-BLST|PLN|2|Continuous|Default|발파암
+2|AC-ROCK-WETH|PLN|1|Continuous|Default|풍화암
+2|AC-ROCK-SOFT|PLN|2|Continuous|Default|연암
+2|AC-ROCK-MEDM|PLN|1|Continuous|Default|보통암
+2|AC-ROCK-HARD|PLN|2|Continuous|Default|경암
+(계획선)
+1|AC-DGNL|LIN|7|Continuous|Default|계획선
+(흙쌓기선)
+1|AC-FILL|PLN|4|Continuous|Default|흙쌓기선
+(땅깍기선)
+1|AC-CUTT|PLN|4|Continuous|Default|땅깍기선
+(굴착선)
+1|AC-DIGG|PLN|1|Continuous|Default|굴착선
+(층따기)
+1|AC-BNCH|PLN|3|Continuous|Default|층따기
+(녹지대)
+1|AC-GBLT|PLN|3|Continuous|Default|녹지대
+(터파기)
+1|AC-EXCV|PLN|4|Continuous|Default|터파기
+(되메우기)
+1|AC-RFIL|PLN|4|Continuous|Default|되메우기
+(노상선)
+1|AC-BEDF|LIN|3|Continuous|Default|노상선
+(포장선)
+1|AC-PAVE|LIN|1|Continuous|Default|포장선
+2|AC-PAVE-SGRD|LIN|4|Continuous|Default|포장경계선
+2|AC-PAVE-BORD|LIN|1|Continuous|Default|포장층 구분선
+(횡단시설물)
+1|AC-INST|PLN|2|Continuous|Default|횡단시설물
+(구조물일반)
+1|AC-GSTR|PLN|4|Continuous|Default|일반구조물
+2|AC-GSTR-NEWC|PLN|4|Continuous|Default|주요구조물(실선)
+2|AC-GSTR-NEWD|PLN|4|Continuous|Default|주요구조물(파선)
+2|AC-GSTR-DICH|PLN|3|Continuous|Default|측구구조물
+2|AC-GSTR-LEAN|LIN|3|Continuous|Default|린콘크리트
+2|AC-GSTR-SPRT|PLN|2|Continuous|Default|사면보호시설
+2|AC-GSTR-PPRT|PLN|3|Continuous|Default|관 보호시설
+2|AC-GSTR-MISC|PLN|2|Continuous|Default|기타 구조물
+(횡배수구조물)
+1|AC-DSTR|PLN|4|Continuous|Default|횡배수구조물
+2|AC-DSTR-EXST|PLN|3|Continuous|Default|기존 횡배수구조물
+2|AC-DSTR-NEWC|PLN|4|Continuous|Default|횡배수구조물(실선)
+2|AC-DSTR-NEWD|PLN|4|Continuous|Default|횡배수구조물(점선)
+2|AC-DSTR-MISC|PLN|2|Continuous|Default|횡배수구조물 기타
+(그래픽축척)
+1|AC-GSCL|LIN|1|Continuous|Default|그래픽축척
+2|AC-GSCL-LINE|LIN|1|Continuous|Default|축척선
+2|AC-GSCL-TEXT|T25|3|Continuous|Default|축척문자
+2|AC-GSCL-MISC|LIN|1|Continuous|Default|축척기타(해칭)
+(그리드)
+1|AC-GRID|LIN|1|Continuous|Default|그리드
+2|AC-GRID-MAJR|LIN|3|Continuous|Default|주그리드
+2|AC-GRID-MINR|LIN|1|Continuous|Default|보조그리드
+2|AC-GRID-TEXT|T25|2|Continuous|Default|그리드문자
+(경계선)
+1|AC-LIMT|LIN|3|Continuous|Default|경계선
+2|AC-LIMT-VOLM|LIN|2|Continuous|Default|토공구역경계선
+2|AC-LIMT-LOTS|LIN|1|Continuous|Default|용지경계선
+2|AC-LIMT-BLDG|LIN|3|Continuous|Default|건물
+(토적테이블)
+1|AC-TABL|LIN|3|Continuous|Default|토적테이블
+2|AC-TABL-LIN1|LIN|4|Continuous|Default|토적테이블 굵은선
+2|AC-TABL-LIN2|LIN|1|Continuous|Default|토적테이블 가는선
+2|AC-TABL-TEX1|T40|6|Continuous|Default|토적테이블 제목문자
+2|AC-TABL-TEX2|T25|3|Continuous|Default|토적테이블 내용문자
+(문자)
+1|AC-TEXT|T25|3|Continuous|Default|문자공통
+(치수)
+1|AC-DIMS|LIN|1|Continuous|Default|치수공통
+2|AC-DIML|LIN|1|Continuous|Default|치수선
+2|AC-DIMT|T25|3|Continuous|Default|치수문자
+(인출)
+1|AC-LEAD|LIN|1|Continuous|Default|인출공통
+2|AC-LEAL|LIN|1|Continuous|Default|인출선
+2|AC-LEAT|T25|3|Continuous|Default|인출문자
+(심벌)
+1|AC-SYMB|SYM|3|Continuous|Default|심벌공통
+(해칭)
+1|AC-PATT|PAT|1|Continuous|Default|해칭공통
+(주석)
+1|AC-NOTE|T25|3|Continuous|Default|주석(註釋)
+(이음)
+1|AC-MACL|LIN|6|Continuous|Default|이음선
+1|AC-MACT|T40|6|Continuous|Default|이음문자
+(중심선)
+1|AC-CNTL|LIN|1|Continuous|Default|중심선(일점쇄선)
+(절단선)
+1|AC-CUTL|PLN|1|Continuous|Default|절단선
+(은선)
+1|AC-HIDL|PLN|2|Continuous|Default|은선(파단선)
+(횡단기타)
+1|AC-MISC|PLN|2|Continuous|Default|횡단 기타
+{용지도}
+(용지공통)
+1|AL-XXXX|PLN|2|Continuous|Default|용지공통
+(지적선)
+1|AL-LOTL|PLN|2|Continuous|Default|지적선
+2|AL-LOTL-PLAN|PLN|2|Continuous|Default|편입지적선
+2|AL-LOTL-ORIG|PLN|1|Continuous|Default|원지적선
+2|AL-LOTL-TEMP|PLN|1|Continuous|Default|가분할선
+2|AL-LOTL-FUTR|PLN|2|Continuous|Default|계획예정선(도시계획선)
+(지번지목)
+1|AL-LOTT|T25|2|Continuous|Default|지번지목
+2|AL-LOTT-PLAN|T25|3|Continuous|Default|편입지번지목
+2|AL-LOTT-ORIG|T25|2|Continuous|Default|원지번지목
+2|AL-LOTT-SYMB|SYM|3|Continuous|Default|지적인출심벌
+2|AL-LOTT-LEAD|LIN|1|Continuous|Default|지적인출선
+(부지경계)
+1|AL-BOND|PLN|6|Continuous|Default|계획부지/노반/도로경계
+(행정구역)
+1|AL-ADMN|PLN|6|Continuous|Default|행정구역
+2|AL-ADMN-CITY|PLN|7|Continuous|Default|도특별광역시계
+2|AL-ADMN-CNTY|PLN|6|Continuous|Default|시군구계
+2|AL-ADMN-TOWN|PLN|6|Continuous|Default|읍면동리계
+2|AL-ADMN-NAME|T25|6|Continuous|Default|행정지명
+(용지외각경계)
+1|AL-OUTL|PLN|3|Continuous|Default|용지외각경계
+(주석)
+1|AL-NOTE|T25|3|Continuous|Default|주석(註釋)
+(이음)
+1|AL-MACL|LIN|6|Continuous|Default|이음선
+1|AL-MACT|T40|6|Continuous|Default|이음문자
+(용지공기타)
+1|AL-MISC|PLN|2|Continuous|Default|용지공 기타
+{기타}
+(기타공통)
+1|AX-COMM|LIN|3|Continuous|Default|기타 공통
+(도각)
+1|AX-BORD|LIN|3|Continuous|Default|도각(타이틀블럭)
+2|AX-BORD-LIN1|LIN|4|Continuous|Default|굵은 도각선
+2|AX-BORD-LIN2|LIN|3|Continuous|Default|일반 도각선
+2|AX-BORD-TEX1|T100|7|Continuous|Default|타이틀 도각문자
+2|AX-BORD-TEX2|T70|7|Continuous|Default|굵은 도각문자
+2|AX-BORD-TEX3|T40|6|Continuous|Default|일반 도각문자
+(위치도)
+1|AX-LOCM|LIN|1|Continuous|Default|위치도
+2|AX-LOCM-BASE|LIN|1|Continuous|Default|위치도 기본도
+2|AX-LOCM-LINE|PLN|7|Continuous|Default|대상위치선
+2|AX-LOCM-TEXT|T30|4|Continuous|Default|대상위치문자
+2|AX-LOCM-MSIC|LIN|3|Continuous|Default|대상위치해칭 등
+(KEYPLAN)
+1|AX-KEYP|LIN|1|Continuous|Default|KEY PLAN
+2|AX-KEYP-BASE|LIN|1|Continuous|Default|KEY PLAN 기본도
+2|AX-KEYP-LINE|PLN|7|Continuous|Default|시설대상선
+2|AX-KEYP-TEXT|T30|4|Continuous|Default|시설대상문자
+2|AX-KEYP-MSIC|LIN|3|Continuous|Default|시설대상해칭 등
+(공통범례)
+1|AX-LGND|LIN|3|Continuous|Default|공통범례
+2|AX-LGND-LINE|LINE|4|Continuous|Default|범례구성선
+2|AX-LGND-TEXT|T25|3|Continuous|Default|범례구성문자
+2|AX-LGND-MSIC|LIN|2|Continuous|Default|범례구성기타
+(도면공간)
+1|AX-PAPR|PLN|2|Continuous|Default|도면공간 영역선
+(축척)
+1|AX-SCAL|LIN|3|Continuous|Default|도면축척
+2|AX-SCAL-LINE|LIN|3|Continuous|Default|축척표시선
+2|AX-SCAL-TEXT|LIN|4|Continuous|Default|축척표시문자
+(3D)
+1|AX-3ROD|TIN|253|Continuous|Default|3D도로계획면
+1|AX-3FIL|TIN|40|Continuous|Default|3D계획쌓기면
+1|AX-3CUT|TIN|200|Continuous|Default|3D계획깍기면
+1|AX-3SDN|TIN|30|Continuous|Default|3D소단
+1|AX-3STR|TIN|130|Continuous|Default|3D주요구조물
+1|AX-3MIS|TIN|10|Continuous|Default|3D도로시설,기타
+1|AX-3EXT|TIN|3|Continuous|Default|3D기존지형
+(기타)
+1|AX-MISC|LIN|2|Continuous|Default|기타
+{건축}
+(건축공통)
+1|AA-XXXX|LIN|4|Continuous|Default|건축 전체공통
+2|AA-XXXX-CNTL|LIN|1|Continuous|Default|중심선
+2|AA-XXXX-DIMS|LIN|7|Continuous|Default|치수선
+2|AA-XXXX-MARK|TXT|7|Continuous|Default|마크
+2|AA-XXXX-NOTE|TXT|3|Continuous|Default|메모
+2|AA-XXXX-PATT|LIN|9|Continuous|Default|해치
+2|AA-XXXX-SYMB|SYM|9|Continuous|Default|심벌
+2|AA-XXXX-TEXT|TXT|3|Continuous|Default|문자
+2|AA-XXXX-TABL|LIN|6|Continuous|Default|테이블
+2|AA-XXXX-GRID|LIN|9|Continuous|0.30|그리드
+(도각)
+1|AA-BORD|LIN|7|Continuous|Default|도면표제란(심벌)
+2|AA-BORD-FORM|LIN|7|Continuous|Default|타이틀블록 형상
+2|AA-BORD-TEXT|TXT|3|Continuous|Default|타이틀블럭 글자
+(축선관련)
+1|AA-AXIS|LIN|7|Continuous|Default|축선 관련
+2|AA-AXIS-LINE|LIN|1|Continuous|Default|축선
+2|AA-AXIS-BUBL|LIN|3|Continuous|Default|버블 및 문자
+2|AA-AXIS-DIMS|LIN|7|Continuous|Default|치수선
+(공통표기)
+1|AA-MKXX|TXT|7|Continuous|Default|공통 표기 전체
+2|AA-MKXM|SYM|3|Continuous|Default|주요소(도면명,축척,방위표시 등)
+2|AA-MKXS|TXT|7|Continuous|Default|표기요소(실명,입단면 안내,전개상세안내,지시선,레벨 등)
+(입면관련)
+1|AA-ELEV|LIN|7|Continuous|Default|입면표기
+2|AA-ELEV-PCN1|LIN|1|Continuous|Default|입면표기1
+2|AA-ELEV-PCN2|LIN|2|Continuous|Default|입면표기2
+2|AA-ELEV-PCN3|LIN|3|Continuous|Default|입면표기3
+2|AA-ELEV-PCN4|LIN|4|Continuous|Default|입면표기4
+2|AA-ELEV-PCN5|LIN|5|Continuous|Default|입면표기5
+2|AA-ELEV-PCN6|LIN|6|Continuous|Default|입면표기6
+2|AA-ELEV-PCN7|LIN|7|Continuous|Default|입면표기7
+2|AA-ELEV-PCN8|LIN|8|Continuous|Default|입면표기8
+2|AA-ELEV-PCN9|LIN|9|Continuous|Default|입면표기9
+(단면관련)
+1|AA-SECT|LIN|7|Continuous|Default|단면표기
+2|AA-SECT-PCN1|LIN|1|Continuous|Default|단면표기1
+2|AA-SECT-PCN2|LIN|2|Continuous|Default|단면표기2
+2|AA-SECT-PCN3|LIN|3|Continuous|Default|단면표기3
+2|AA-SECT-PCN4|LIN|4|Continuous|Default|단면표기4
+2|AA-SECT-PCN5|LIN|5|Continuous|Default|단면표기5
+2|AA-SECT-PCN6|LIN|6|Continuous|Default|단면표기6
+2|AA-SECT-PCN7|LIN|7|Continuous|Default|단면표기7
+2|AA-SECT-PCN8|LIN|8|Continuous|Default|단면표기8
+2|AA-SECT-PCN9|LIN|9|Continuous|Default|단면표기9
+(상세관련)
+1|AA-DETL|LIN|7|Continuous|Default|상세표기
+2|AA-DETL-PCN1|LIN|1|Continuous|Default|상세표기1
+2|AA-DETL-PCN2|LIN|2|Continuous|Default|상세표기2
+2|AA-DETL-PCN3|LIN|3|Continuous|Default|상세표기3
+2|AA-DETL-PCN4|LIN|4|Continuous|Default|상세표기4
+2|AA-DETL-PCN5|LIN|5|Continuous|Default|상세표기5
+2|AA-DETL-PCN6|LIN|6|Continuous|Default|상세표기6
+2|AA-DETL-PCN7|LIN|7|Continuous|Default|상세표기7
+2|AA-DETL-PCN8|LIN|8|Continuous|Default|상세표기8
+2|AA-DETL-PCN9|LIN|9|Continuous|Default|상세표기9
+(면적관련)
+1|AA-AREA|LIN|7|Continuous|Default|면적표기 면적선,면적값 등
+(배치관련)
+1|AA-STXX|LIN|7|Continuous|Default|배치관련
+2|AA-STXM|LIN|8|Continuous|Default|배치 주요소(도로,경계선,주차선)
+2|AA-STXS|LIN|8|Continuous|Default|배치 부요소(폐기물처리,액체,기체 및전력공급,통신,옥외 및,설치물 등)
+2|AA-STXK|SYM|8|Continuous|Default|배치 표기요소(출입구표시,기타마킹 등)
+(부지)
+1|AA-GRXX|LIN|8|Continuous|Default|전체(지형,지질,지반,지하부지)
+2|AA-GRXX-BLDG|LIN|8|Continuous|Default|건물외각선
+2|AA-GRXX-BOND|LIN|8|Continuous|Default|대지경계선
+2|AA-GRXX-SURV|LIN|8|Continuous|Default|측량관련
+(기초)
+1|AA-FDXX|LIN|7|Continuous|Default|기초 전체
+2|AA-FDXM|LIN|2|Continuous|Default|기초 주요소
+3|AA-FDXM-PILE|LIN|2|Continuous|Default|기초 주요소-파일기초
+3|AA-FDXM-REBR|LIN|6|Continuous|Default|기초 주요소-철근
+3|AA-FDXM-FLOR|LIN|2|Continuous|Default|기초 주요소-바닥기초(지반기초 등)
+3|AA-FDXM-DIRC|LIN|2|Continuous|Default|기초 주요소-직접기초(독립,연속기초 등)
+2|AA-FDXS|LIN|4|Continuous|Default|기초 부요소
+2|AA-FDXK|TXT|3|Continuous|Default|기초 표기요소
+3|AA-FDXK-DIMS|LIN|7|Continuous|Default|기초 표기요소-치수선
+3|AA-FDXK-IDNT|SYM|4|Continuous|Default|기초 표기요소-부호
+3|AA-FDXK-PATT|LIN|9|Continuous|Default|기초 표기요소-해치(재료표기)
+(기둥)
+1|AA-CLXX|LIN|7|Continuous|Default|기둥 전체
+2|AA-CLXM|LIN|2|Continuous|Default|기둥 주요소
+3|AA-CLXM-STEL|LIN|2|Continuous|Default|기둥 주요소-철골,형강,조립
+3|AA-CLXM-CONC|LIN|2|Continuous|Default|기둥 주요소-콘크리트
+3|AA-CLXM-REBR|LIN|6|Continuous|Default|기둥 주요소-철근
+3|AA-CLXM-PCST|LIN|2|Continuous|Default|기둥 주요소-프리캐스트
+3|AA-CLXM-OTHR|LIN|2|Continuous|Default|기둥 주요소-기타
+2|AA-CLXS|LIN|4|Continuous|Default|기둥 부요소
+3|AA-CLXS-FINL|LIN|4|Continuous|Default|기둥 부요소-마감선
+2|AA-CLXK|TXT|3|Continuous|Default|기둥 표기요소
+3|AA-CLXK-PATT|LIN|9|Continuous|Default|기둥 표기요소-해치(재료표기)
+3|AA-CLXK-IDNT|SYM|3|Continuous|Default|기둥 표기요소-부호
+3|AA-CLXK-DIMS|LIN|7|Continuous|Default|기둥 표기요소-치수선
+(보)
+1|AA-BMXX|LIN|7|Continuous|Default|보 전체
+2|AA-BMXM|LIN|2|Continuous|Default|보 주요소
+3|AA-BMXM-STEL|LIN|2|Continuous|Default|보 주요소-철골,형강,조립,플래트거더 등
+3|AA-BMXM-CONC|LIN|2|Continuous|Default|보 주요소-콘크리트
+3|AA-BMXM-REBR|LIN|6|Continuous|Default|보 주요소-처근
+3|AA-BMXM-PCST|LIN|2|Continuous|Default|보 주요소-프리캐스트
+3|AA-BMXM-OTHR|LIN|2|Continuous|Default|보 주요소-기타
+2|AA-BMXS|LIN|4|Continuous|Default|보 부요소
+3|AA-BMXS-FINL|LIN|4|Continuous|Default|보 부요소-마감선
+2|AA-BMXK|TXT|3|Continuous|Default|보 표기요소
+3|AA-BMXK-PATT|LIN|9|Continuous|Default|보 표기요소-해치(재료표기)
+3|AA-BMXK-IDNT|SYM|3|Continuous|Default|보 표기요소-부호
+3|AA-BMXK-DIMS|LIN|7|Continuous|Default|보 표기요소-치수선
+(벽체)
+1|AA-WAXX|LIN|7|Continuous|Default|벽체 전체
+2|AA-WAXM|LIN|2|Continuous|Default|벽체 주요소
+3|AA-WAXM-CONC|LIN|2|Continuous|Default|벽체 주요소-콘크리트
+3|AA-WAXM-REBR|LIN|6|Continuous|Default|벽체 주요소-철근
+3|AA-WAXM-BRCK|LIN|3|Continuous|Default|벽체 주요소-벽돌
+3|AA-WAXM-BLOK|LIN|3|Continuous|Default|벽체 주요소-블록
+3|AA-WAXM-NORT|LIN|3|Continuous|Default|벽체 주요소-비내력벽
+3|AA-WAXM-ASMB|LIN|4|Continuous|Default|벽체 주요소-조립식벽
+3|AA-WAXM-CRTW|LIN|4|Continuous|Default|벽체 주요소-장막벽
+3|AA-WAXM-OTHR|LIN|4|Continuous|Default|벽체 주요소-기타벽
+3|AA-WAXM-OPEN|LIN|4|Continuous|Default|벽체 주요소-개구부
+2|AA-WAXS|LIN|4|Continuous|Default|벽체 부요소
+3|AA-WAXS-FRAM|LIN|4|Continuous|Default|벽체 부요소-프레임
+3|AA-WAXS-FRPR|LIN|9|Continuous|Default|벽체 부요소-단열재
+3|AA-WAXS-FINL|LIN|4|Continuous|Default|벽체 부요소-마감선
+2|AA-WAXK|TXT|3|Continuous|Default|벽체 표기요소
+3|AA-WAXK-PATT|LIN|9|Continuous|Default|벽체 표기요소-해치
+3|AA-WAXK-IDNT|SYM|4|Continuous|Default|벽체 표기요소-부호
+3|AA-WAXK-DIMS|LIN|7|Continuous|Default|벽체 표기요소-치수선
+3|AA-WAXK-CNTL|LIN|1|Continuous|Default|벽체 표기요소-중심선
+(창호)
+1|AA-DWXX|LIN|7|Continuous|Default|창호 전체
+2|AA-DWXM|LIN|7|Continuous|Default|창호 주요소
+3|AA-DWXM-DOOR|SYM|7|Continuous|Default|창호 주요소-문
+3|AA-DWXM-WIND|SYM|7|Continuous|Default|창호 주요소-창
+3|AA-DWXM-GLAZ|LIN|4|Continuous|Default|창호 주요소-창문(유리)
+3|AA-DWXM-STHC|SYM|9|Continuous|Default|창호 주요소-셔터해치
+3|AA-DWXM-OTHR|LIN|7|Continuous|Default|창호 주요소-기타형태의 창호
+2|AA-DWXK|TXT|4|Continuous|Default|창호 표기요소
+3|AA-DWXK-CNTL|LIN|1|Continuous|Default|창호 표기요소-중심선
+3|AA-DWXK-DIMS|LIN|7|Continuous|Default|창호 표기요소-치수선
+3|AA-DWXK-IDNT|SYM|4|Continuous|Default|창호 표기요소-부호
+3|AA-DWXK-PATT|LIN|9|Continuous|Default|창호 표기요소-해치
+(바닥)
+1|AA-FLXX|LIN|7|Continuous|Default|바닥 전체
+2|AA-FLXM|LIN|7|Continuous|Default|바닥 주요소
+3|AA-FLXM-FLOR|LIN|7|Continuous|Default|바닥 주요소-바닥경계 등
+3|AA-FLXM-REBR|LIN|6|Continuous|Default|바닥 주요소-철근
+2|AA-FLXS|LIN|4|Continuous|Default|바닥 부요소
+3|AA-FLXS-RSFL|LIN|4|Continuous|Default|바닥 부요소-무대,강단 등
+3|AA-FLXS-ATTC|LIN|4|Continuous|Default|바닥 부요소-트렌치 등
+3|AA-FLXS-OTHR|LIN|4|Continuous|Default|바닥 부요소-기타
+3|AA-FLXS-FINL|LIN|4|Continuous|Default|바닥 부요소-마감선
+2|AA-FLXK|TXT|3|Continuous|Default|바닥 표기요소
+3|AA-FLXK-CNTL|LIN|1|Continuous|Default|바닥 표기요소-중심선
+3|AA-FLXK-DIMS|LIN|7|Continuous|Default|바닥 표기요소-치수선
+3|AA-FLXK-IDNT|SYM|3|Continuous|Default|바닥 표기요소-부호
+3|AA-FLXK-OPEN|LIN|9|Continuous|Default|바닥 표기요소-개구부 표시
+3|AA-FLXK-PATT|LIN|9|Continuous|Default|바닥 표기요소-해치
+(계단/경사로)
+1|AA-SSXX|LIN|7|Continuous|Default|계단/경사로 전체
+2|AA-SSXM|LIN|7|Continuous|Default|계단/경사로 주요소
+3|AA-SSXM-CONC|LIN|3|Continuous|Default|계단/경사로 주요소-콘크리트
+3|AA-SSXM-RAMP|LIN|2|Continuous|Default|계단/경사로 주요소-램프 및 굴삭부
+3|AA-SSXM-REBR|LIN|6|Continuous|Default|계단/경사로 주요소-철근
+3|AA-SSXM-STRS|LIN|4|Continuous|Default|계단/경사로 주요소-계단
+2|AA-SSXS|LIN|4|Continuous|Default|계단/경사로 부요소(난간등)
+3|AA-SSXS-HRAL|LIN|6|Continuous|Default|계단/경사로 부요소-핸드레일
+2|AA-SSXK|TXT|3|Continuous|Default|계단/경사로 표기요소
+(지붕)
+1|AA-RFXX|LIN|7|Continuous|Default|지붕 전체
+2|AA-RFXM|LIN|6|Continuous|Default|지붕 주요소
+2|AA-RFXS|LIN|4|Continuous|Default|지붕 부요소(처마,난간등)
+3|AA-RFXS-HRAL|LIN|6|Continuous|Default|지붕 부요소-지붕손잡이/미끄럼방지
+3|AA-RFXS-STRS|LIN|6|Continuous|Default|지붕 부요소-지붕계단 난간/사다리
+3|AA-RFXS-WATR|LIN|3|Continuous|Default|지붕 부요소-지붕 미장/방수
+2|AA-RFXK|TXT|3|Continuous|Default|지붕 표기요소
+(기타기본구조)
+1|AA-OTXX|LIN|8|Continuous|Default|기타 기본 구조 전체
+(천정)
+1|AA-CEXX|LIN|7|Continuous|Default|천정 전체
+2|AA-CEXM|LIN|6|Continuous|Default|천정 주요소
+3|AA-CEXM-BASE|LIN|6|Continuous|Default|천정 주요소-기본바탕
+3|AA-CEXM-ARCH|LIN|5|Continuous|Default|천정 주요소-건축
+3|AA-CEXM-ELEC|LIN|7|Continuous|Default|천정 주요소-전기
+3|AA-CEXM-MACH|LIN|7|Continuous|Default|천정 주요소-설비
+3|AA-CEXM-FIRE|LIN|7|Continuous|Default|천정 주요소-소방
+2|AA-CEXS|LIN|3|Continuous|Default|천정 부요소
+2|AA-CEXK|TXT|4|Continuous|Default|천정 표기요소
+(내부설비)
+1|AA-FFXX|SYM|7|Continuous|Default|내부설비 전체
+2|AA-FFXM|SYM|4|Continuous|Default|내부설비 주요소
+3|AA-FFXM-GUID|SYM|4|Continuous|Default|내부설비 주요소-통합안내설치물(표지판,진열 등)
+3|AA-FFXM-FURN|SYM|4|Continuous|Default|내부설비 주요소-휴식업무설비(가구집기)
+3|AA-FFXM-KICH|SYM|4|Continuous|Default|내부설비 주요소-주방설비(싱크대,냉장고)
+3|AA-FFXM-SANI|SYM|4|Continuous|Default|내부설비 주요소-위생설비(변기,세면기)
+3|AA-FFXM-CLEN|SYM|4|Continuous|Default|내부설비 주요소-청소세탁설비
+3|AA-FFXM-STRG|SYM|4|Continuous|Default|내부설비 주요소-저장차폐설비(저장고,벽장,금고 등)
+3|AA-FFXM-OTHR|SYM|4|Continuous|Default|내부설비 주요소-기타내부설비(예술작품 등)
+2|AA-FFXS|LIN|4|Continuous|Default|내부설비 부요소
+2|AA-FFXK|TXT|3|Continuous|Default|내부설비 표기요소

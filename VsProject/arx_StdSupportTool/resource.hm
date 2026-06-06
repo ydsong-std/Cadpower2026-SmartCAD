@@ -1,0 +1,4 @@
+// Microsoft Visual C++ generated Help ID include file.
+// Used by DefaultArxApp.rc
+//
+#define HIDC_BTN_ADD                    0x80a603e8    // IDD_WORK_HISTORY

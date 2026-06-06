@@ -1,0 +1,442 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{193bf19e-02bc-4760-ad00-b1a1de7f6fab}</UniqueIdentifier>
+      <Extensions>cpp;c;cxx;rc;def;r;odl;idl;hpj;bat</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{fa7a4255-608b-48c9-860e-0acdf6780c31}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{fe141b1e-4123-4f75-95ab-a3af82cfd1bb}</UniqueIdentifier>
+      <Extensions>ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\ApertureDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CpBlockIconListCtrl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CpCommonVars.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CpDivideDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CpDivideMeasureCmd.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CpDrawOrderCmd.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CpDrawOrderDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CpDrawOrderManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CpIniUt.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CpRenameFileCmd.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CpReplaceTextCmd.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CpReplaceTextDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CpSelectBlockDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\DIBFunc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\DirectRenameDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Dlg_LIU.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ImportFunc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Maarx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\maLIB.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\maLIC.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\maLIE.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\maLIS.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\maLIT.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\maLIU.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\OsnapSetDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ReportCtrl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\rxdebug.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SnapUCSDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\StdAfx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Sxbutton.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\UtilityTools.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\UtilityToolsCommands.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\UtilityTools.def">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\resource.hm">
+      <Filter>Header Files</Filter>
+    </None>
+    <None Include="..\res\aper1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\aper10.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\aper11.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\aper12.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\aper13.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\aper14.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\aper15.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\aper16.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\aper17.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\aper18.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\aper19.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\aper2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\aper20.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\aper3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\aper4.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\aper5.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\aper6.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\aper7.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\aper8.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\aper9.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\APP.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\APP.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\bitmap1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\bmp00001.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\bmp00002.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\CEN.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\CEN.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\END.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\END.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\EXT.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\EXT.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\ico00001.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\icon1.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\icon2.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\icon3.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\icon4.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\INS.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\INS.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\INT.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\INT.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\MID.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\MID.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\NEA.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\NEA.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\NOD.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\NOD.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\PAR.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\PAR.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\PER.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\PER.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\pick1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\pick10.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\pick11.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\pick12.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\pick13.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\pick14.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\pick15.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\pick16.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\pick17.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\pick18.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\pick19.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\pick2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\pick20.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\pick3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\pick4.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\pick5.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\pick6.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\pick7.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\pick8.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\pick9.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\QUA.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\QUA.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\TAN.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\TAN.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\UtilityTools.rc2">
+      <Filter>Resource Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="..\UtilityTools.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\AcDbSortentsTable.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ApertureDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CpBlockIconListCtrl.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CpCommonVars.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CpDivideDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CpDrawOrderDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CpDrawOrderManager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CpIniUt.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CpReplaceTextDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CpSelectBlockDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\DIBFunc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\DirectRenameDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Dlg_LIU.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ImportFunc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Maarx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\maLIB.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\maLIC.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\maLIE.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\maLIS.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\maLIT.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\maLIU.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\OsnapSetDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ReportCtrl.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\rxdebug.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SnapUCSDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\StdAfx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\StdArx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Sxbutton.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

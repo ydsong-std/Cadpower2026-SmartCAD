@@ -1,0 +1,22 @@
+HKCR
+{
+	NoRemove AppID
+	{
+		'%APPID%' = s 'CpAutho'
+		'CpAutho.DLL'
+		{
+			val AppID = s '%APPID%'
+		}
+	}
+	NoRemove CLSID
+	{
+		ForceRemove {5EB19087-9E5D-4EF6-8069-55789AA8213C} = s 'CompReg Class'
+		{
+			InprocServer32 = s '%MODULE%'
+			{
+				val ThreadingModel = s 'Apartment'
+			}
+			'TypeLib' = s '{4540DFBB-6DD1-4BAC-BD89-0ADEA5C68C29}'
+		}
+	}
+}

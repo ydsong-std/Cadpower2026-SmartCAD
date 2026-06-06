@@ -1,0 +1,11 @@
+; SelLayer.def : Declares the module parameters for the DLL.
+
+LIBRARY      "SelLayer"
+;DESCRIPTION  'SelLayer Windows Dynamic Link Library'
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+	CallSelLayerDlg @ 1
+	CallLayerDlg @ 2
+    ; Explicit exports can go here

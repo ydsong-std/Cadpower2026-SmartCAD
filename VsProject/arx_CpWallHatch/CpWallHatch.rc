@@ -1,0 +1,230 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Korean resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 18, 1\r\n"
+    "#pragma code_page(949)\r\n"
+    "#endif //_WIN32\r\n"
+    "\r\n"
+    "#include ""l.kor\\afxres.rc""          // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+#ifndef _MAC
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041204B0"
+        BEGIN
+            VALUE "CompanyName", "\0"
+            VALUE "FileDescription", "CpElevator DLL\0"
+            VALUE "FileVersion", "1, 0, 0, 1\0"
+            VALUE "InternalName", "CpElevator\0"
+            VALUE "LegalCopyright", "Copyright (C) 2002\0"
+            VALUE "LegalTrademarks", "\0"
+            VALUE "OriginalFilename", "CpElevator.DLL\0"
+            VALUE "ProductName", "CpElevator 동적 연결 라이브러리\0"
+            VALUE "ProductVersion", "1, 0, 0, 1\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x412, 1200
+    END
+END
+
+#endif    // !_MAC
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO DISCARDABLE 
+BEGIN
+    IDD_WHD_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 380
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 168
+    END
+
+    IDD_WHD_HSTYLE_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 192
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 206
+    END
+
+    IDD_WHD_WTYPE_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 154
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 52
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_WHD_DLG DIALOG DISCARDABLE  0, 0, 387, 175
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "벽체 해치"
+FONT 9, "굴림"
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,114,153,50,15
+    PUSHBUTTON      "취소",IDCANCEL,168,153,50,15
+    GROUPBOX        "벽체유형",IDC_STATIC,4,5,100,143
+    CONTROL         "",IDC_WHD_HIMAGE,"Button",BS_OWNERDRAW | BS_FLAT | 
+                    WS_TABSTOP,297,17,77,62
+    PUSHBUTTON      "추가",IDC_WHD_WADD,11,127,27,15
+    PUSHBUTTON      "삭제",IDC_WHD_WDEL,40,127,27,15
+    PUSHBUTTON      "복사",IDC_WHD_WCOPY,69,127,27,15
+    GROUPBOX        "해치속성",IDC_STATIC,107,5,273,144
+    CONTROL         "List1",IDC_WHD_HLIST,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | LVS_SHOWSELALWAYS | WS_BORDER | 
+                    WS_TABSTOP,112,17,183,106
+    PUSHBUTTON      "추가",IDC_WHD_HADD,126,127,36,15
+    PUSHBUTTON      "삭제",IDC_WHD_HDEL,167,127,36,15
+    PUSHBUTTON      "복사",IDC_WHD_HCOPY,207,127,36,15
+    PUSHBUTTON      "도움말",IDC_WHD_HELP,222,153,50,15
+    LISTBOX         IDC_WHD_WLIST,9,19,89,103,LBS_NOINTEGRALHEIGHT | 
+                    WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_WHD_HSTYLE_DLG DIALOG DISCARDABLE  0, 0, 199, 213
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "해치유형 설정"
+FONT 9, "굴림"
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,47,192,50,14
+    PUSHBUTTON      "취소",IDCANCEL,102,192,50,14
+    LISTBOX         IDC_WHD_HLIST2,10,18,71,118,LBS_SORT | 
+                    LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Button1",IDC_WHD_HIMAGE2,"Button",BS_OWNERDRAW | 
+                    BS_FLAT | WS_TABSTOP,85,17,102,98
+    GROUPBOX        "해치유형",IDC_STATIC,6,4,187,140
+    GROUPBOX        "레이어/색상",IDC_STATIC,7,151,186,36
+    LTEXT           "레이어:",IDC_STATIC,12,167,23,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_WHD_LAYER,39,167,53,69,CBS_DROPDOWNLIST | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    LTEXT           "색상:",IDC_STATIC,103,167,21,12,SS_CENTERIMAGE
+    CONTROL         "Button2",IDC_WHD_COLOR,"Button",BS_OWNERDRAW | BS_FLAT | 
+                    WS_TABSTOP,125,165,62,14
+    LTEXT           "해치스케일:",IDC_WHD_HSTEXT,85,121,38,15,SS_CENTERIMAGE
+    EDITTEXT        IDC_WHD_HSCALE,125,122,31,14,ES_AUTOHSCROLL
+END
+
+IDD_WHD_WTYPE_DLG DIALOG DISCARDABLE  0, 0, 159, 59
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "벽체유형 추가"
+FONT 9, "굴림"
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,29,38,44,14
+    PUSHBUTTON      "취소",IDCANCEL,80,38,44,14
+    LTEXT           "벽체유형:",IDC_STATIC,7,10,31,14,SS_CENTERIMAGE
+    EDITTEXT        IDC_WHD_WNAME,39,10,99,14,ES_AUTOHSCROLL
+END
+
+#endif    // Korean resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE 18, 1
+#pragma code_page(949)
+#endif //_WIN32
+
+#include "l.kor\afxres.rc"          // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

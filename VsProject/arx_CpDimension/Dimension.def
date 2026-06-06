@@ -1,0 +1,43 @@
+
+LIBRARY      "CpDimension"
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+
+	DimDlg
+	DimSetup
+	DimPointDraw
+	DimPointDrawH
+	DimPointDrawV
+	DimPointDrawA
+	DimWindowDraw
+	DimWindowDrawH
+	DimWindowDrawV
+	DimWindowDrawA
+	DimSubDraw
+	DimSubDrawUp
+	DimSubDrawDn
+	DimLineDraw
+	DimLineDrawManu
+	DimLineDrawAuto
+	DimEntityDraw
+	DimEntityDrawH
+	DimEntityDrawV
+	DimEntityDrawA
+	DimRadiusDraw
+	DimAngularDraw
+	DimArcDraw
+	DimBlockChange
+	DimDivide
+	DimUnion	
+	DimTextChange
+	DimTextMove
+	DimHome
+	DimReset
+	DimReset2
+
+	DrawCenterLine	
+	BubbleDraw
+	InsideMeasureDim
+	ModuleDraw

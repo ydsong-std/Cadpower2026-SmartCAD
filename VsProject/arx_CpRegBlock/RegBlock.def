@@ -1,0 +1,8 @@
+
+LIBRARY      "CpRegBlock"
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+
+	RegBlock

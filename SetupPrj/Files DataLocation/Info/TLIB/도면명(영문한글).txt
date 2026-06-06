@@ -1,0 +1,69 @@
+표지                  PROJECT TITLE               
+도면 목록표           DRAWING LIST                
+도면 일반사항         GENERAL NOTES               
+배치도                SITE PLAN                   
+안내도                VICINITY MAP                
+구적도                CADASTRAL MAP               
+구적표                LOT AREA                    
+대지 종.횡 단면도     CROSS&LONGITUDINAL PROFILE  
+하수처리 계획도       DRAINAGE PLAN               
+실내 재료 마감표      INTERIOR FINISH SCHEDULE    
+표준 상세도           STANDARD DETAIL             
+지하1층 평면도        B1 FLOOR PLAN               
+지하 1층만 있을경우   BASEMENT PLAN               
+1층 평면도            1ST FLOOR PLAN              
+00층 중간층 평면도    00th MEZZANINE PLAN         
+지붕 평면도           ROOF PLAN                   
+옥탑층 평면도         PENTHOUSE PLAN              
+옥탑 1층 평면도       1st PENTHOUSE PLAN          
+옥탑 지붕층 평면도    PENTHOUSE ROOF PLAN         
+동측면도              EAST ELEVATION              
+정면도                FRONT ELEVATION             
+서측면도              WEST ELEVATION              
+배면도                REAR ELEVATION              
+남측면도              SOUTH ELEVATION             
+좌측면도              LEFT ELEVATION              
+북측면도              NORTH ELEVATION             
+우측면도              RIGHT ELEVATION             
+일반단면도(주단면도)  MAIN SECTION                
+구적도                CADASTRAL MAP               
+구적표                LOT AREA                    
+대지 종.횡 단면도     CROSS&LONGITUDINAL PROFILE  
+하수처리 계획도        DRAINAGE PLAN              
+실내 재료 마감표      INTERIOR FINISH SCHEDULE    
+표준 상세도           STANDARD DETAIL             
+지하 1층 평면도       1ST FLOOR PLAN              
+지하 1층만 있을 경우  BASEMENT PLAN               
+1층 평면도            1ST FLOOR PLAN              
+00층 중간층 평면도    00TH MEZZANINE PLAN         
+지붕 평면도           ROOF PLAN                   
+옥탑층 평면도         PENTHOUSE PLAN              
+옥탑 지붕층 평면도    PENTHOUSE ROOF PLAN         
+동측면도              EAST ELEVATION              
+정면도                FRONT ELEVATION             
+서측면도              WEST ELEVATION              
+배면도                REAR ELEVATION              
+남측면도              SOUTH ELEVATION             
+좌측면도              LEFT ELEVATION              
+북측면도              NORTH ELEVATION             
+우측면도              RIGHT ELEVATION             
+일반단면도(주단면도)  MAIN SECTION                
+종단면도              LONGITUDINAL SECTION        
+횡단면도              CROSS SECTION               
+1층 코아 평면도       1ST ENLARGED CORE PLAN      
+코아 단면 상세도 - 1  CORE SECTION DETAIL-1       
+화장실 확대 평면도    ENLARGED TOILET PLAN        
+계단 확대 평면도      ENLARGED STAIR PLAN         
+외벽 단면(상세)도     EXTERIOR WALL SECTION       
+(위치표기)                                        
+내벽 단면(상세)도     INTERIOR WALL SECTION       
+(위치표기)                                        
+전개도                INTERIOR ELEVATION          
+"A"부분 확대 평면도   "A"OART ENLARGED PLAN       
+현관 확대 평면도      ENLARGED ENTRANCE PLAN      
+창호 일람표           DOOR&WINDOW SCHEDULE        
+창호 상세도           DOOR&WINDOW DETAILS         
+천장 평면도           REFLECTED CEILING PLAN      
+상세도                DETAIL                      
+부대도면                                          
+옥외 시설물 도면                                  

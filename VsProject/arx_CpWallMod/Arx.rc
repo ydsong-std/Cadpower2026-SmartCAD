@@ -1,0 +1,211 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#include ""res\\MFCTemplate.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "\r\n"
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "#include ""afxres.rc""  // Standard components\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 9,5,0,15
+ PRODUCTVERSION 10,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "FileDescription", "WallMod ARX"
+            VALUE "FileVersion", "9, 5, 0, 15"
+            VALUE "InternalName", "RXTEMPLT"
+            VALUE "LegalCopyright", "Copyright "
+            VALUE "OriginalFilename", "WallMod.irx"
+            VALUE "ProductName", "Cadpower 2026"
+            VALUE "ProductVersion", "10, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_WALL_WOT_DLG DIALOGEX 0, 0, 183, 85
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "개구부 만들기"
+FONT 9, "굴림", 400, 0, 0x0
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,70,64,49,14
+    PUSHBUTTON      "취소",IDCANCEL,127,64,49,14
+    CONTROL         144,IDC_STATIC_WOT1,"Static",SS_BITMAP | SS_CENTERIMAGE | 
+                    SS_SUNKEN,7,7,61,52
+    LTEXT           "개구부 크기",IDC_STATIC,76,13,45,9
+    EDITTEXT        IDC_WIDTH,142,11,29,12,ES_CENTER | ES_AUTOHSCROLL
+    CONTROL         "문턱 그리기",IDC_THRESHOLD_CHECK,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,76,45,50,10
+    CONTROL         "벽 끝에서의 거리",IDC_WALLDIST_CHECK,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,76,28,65,10
+    EDITTEXT        IDC_WALLDIST,142,27,29,12,ES_CENTER | ES_AUTOHSCROLL
+    GROUPBOX        "",IDC_STATIC,70,3,106,56
+    CONTROL         145,IDC_STATIC_WOT2,"Static",SS_BITMAP | SS_CENTERIMAGE | 
+                    SS_SUNKEN,7,7,61,52
+END
+
+IDD_WALL_MOD_DLG DIALOGEX 0, 0, 151, 79
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "벽체 정리"
+FONT 9, "굴림", 400, 0, 0x0
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,77,58,33,14
+    PUSHBUTTON      "취소",IDCANCEL,112,58,33,14
+    CONTROL         "Radio1",IDC_TYPE1,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE | WS_GROUP,7,7,33,41
+    CONTROL         "Radio1",IDC_TYPE2,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,42,7,33,41
+    CONTROL         "Radio1",IDC_TYPE3,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE,77,7,33,41
+    CONTROL         142,IDC_STATIC_INFO3,"Static",SS_BITMAP | SS_CENTERIMAGE | 
+                    NOT WS_VISIBLE | WS_DISABLED,7,59,54,13,WS_EX_STATICEDGE
+    CONTROL         143,IDC_STATIC_INFO,"Static",SS_BITMAP | SS_CENTERIMAGE,
+                    112,7,33,41,WS_EX_DLGMODALFRAME | WS_EX_CLIENTEDGE
+    CONTROL         "Radio1",IDC_TYPE4,"Button",BS_AUTORADIOBUTTON | 
+                    BS_BITMAP | BS_PUSHLIKE | NOT WS_VISIBLE | WS_DISABLED,
+                    112,7,33,41
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_WOT2                BITMAP                  "res\\wot2.bmp"
+IDB_WOT1                BITMAP                  "res\\wot1.bmp"
+IDB_TEE                 BITMAP                  "res\\tee.bmp"
+IDB_PLUS                BITMAP                  "res\\plus.bmp"
+IDB_METHOD8             BITMAP                  "res\\method8.bmp"
+IDB_METHOD7             BITMAP                  "res\\method7.bmp"
+IDB_METHOD6             BITMAP                  "res\\method6.bmp"
+IDB_METHOD5             BITMAP                  "res\\method5.bmp"
+IDB_METHOD4             BITMAP                  "res\\method4.bmp"
+IDB_METHOD3             BITMAP                  "res\\method3.bmp"
+IDB_METHOD2             BITMAP                  "res\\method2.bmp"
+IDB_METHOD1             BITMAP                  "res\\method1.bmp"
+IDB_L                   BITMAP                  "res\\l.bmp"
+IDB_INFO2               BITMAP                  "res\\info2.bmp"
+IDB_INFO                BITMAP                  "res\\bitmap1.bmp"
+IDB_CAP                 BITMAP                  "res\\cap.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_WALL_WOT_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 176
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 78
+    END
+
+    IDD_WALL_MOD_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 144
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 72
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+#endif    // 한국어 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#include "res\MFCTemplate.rc2"  // non-Microsoft Visual C++ edited resources
+
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+#include "afxres.rc"  // Standard components
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

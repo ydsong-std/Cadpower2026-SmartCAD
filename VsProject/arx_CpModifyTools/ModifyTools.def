@@ -1,0 +1,46 @@
+
+LIBRARY      "CpModifyTools"
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+
+	RelPoint
+	PickMid
+	RotateCopy
+	OffsetMove
+	RefScaleChange
+	ScaleChange
+	OverturnCopy
+	LineToPline
+	AllErase
+
+	ChangeColor
+	ChangeElev
+	ChangeLinetype
+	ChangePoint
+	ChangeThick
+	ChangeWidth
+
+	ColorExceptOff
+	ColorSelectOff
+	ColorSelectOn
+	ColorErase
+	LayerErase
+	BlockErase
+	BlockCount
+	BlockChange
+	MultiBreak
+	MultiBreak2
+	MultiCopy
+	MultiBlockInsert
+	MultiMove
+	MultiOffset
+	MultiStretch
+	MultiTrim
+	MultiFillet
+	MultiExtend
+	MultiStretch2
+
+	LayerCopy
+	LayerMove

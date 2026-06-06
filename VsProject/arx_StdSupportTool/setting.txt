@@ -1,0 +1,31 @@
+////////////// 참고....프로젝트 셋팅 항목.....//////////////
+
+
+/////  R14 용 프로젝트 셋팅
+$(OARX14)\Inc;$(MSVC5)\Include,$(MSVC5)\ATL\Include,$(MSVC5)\MFC\Include
+$(OARX14)\Lib;$(MSVC5)\Lib,$(MSVC5)\MFC\Lib
+	// brep 추가
+	$(OARX14)\Utils\Brep\Inc;$(OARX14)\Inc;$(MSVC5)\Include,$(MSVC5)\ATL\Include,$(MSVC5)\MFC\Include
+	$(OARX14)\Utils\Brep\Lib;$(OARX14)\Lib;$(MSVC5)\Lib,$(MSVC5)\MFC\Lib	
+	
+/////  R15 용 프로젝트 셋팅
+$(OARX2K)\Inc;$(MSVC6)\Include,$(MSVC6)\ATL\Include,$(MSVC6)\MFC\Include
+$(OARX2K)\Lib;$(MSVC6)\Lib,$(MSVC6)\MFC\Lib
+	// brep 추가
+	$(OARX2K)\Utils\Brep\Inc;$(OARX2K)\Inc;$(MSVC6)\Include,$(MSVC6)\ATL\Include,$(MSVC6)\MFC\Include
+	$(OARX2K)\Utils\Brep\Lib;$(OARX2K)\Lib;$(MSVC6)\Lib,$(MSVC6)\MFC\Lib	
+
+/////  R16 용 프로젝트 셋팅
+$(OARX2K4)\Inc;$(MSVC7)\Include;$(MSVC7)\ATLMFC\Include;$(MSVC7)\PlatformSDK\Include
+$(OARX2K4)\Lib;$(MSVC7)\Lib;$(MSVC7)\ATLMFC\Lib;$(MSVC7)\PlatformSDK\Lib
+	// brep 추가
+	$(OARX2K4)\Utils\Brep\Inc;$(OARX2K4)\Inc;$(MSVC7)\Include;$(MSVC7)\ATLMFC\Include;$(MSVC7)\PlatformSDK\Include
+	$(OARX2K4)\Utils\Brep\Lib;$(OARX2K4)\Lib;$(MSVC7)\Lib;$(MSVC7)\ATLMFC\Lib;$(MSVC7)\PlatformSDK\Lib
+
+
+/////  R17 용 프로젝트 셋팅
+$(OARX2K7)\Inc;$(MSVC8)\Include;$(MSVC8)\ATLMFC\Include;$(MSVC8)\PlatformSDK\Include
+$(OARX2K7)\Lib;$(MSVC8)\Lib;$(MSVC8)\ATLMFC\Lib;$(MSVC8)\PlatformSDK\Lib
+	// brep 추가
+	$(OARX2K7)\Utils\Brep\Inc;$(OARX2K7)\Inc;$(MSVC8)\Include;$(MSVC8)\ATLMFC\Include;$(MSVC8)\PlatformSDK\Include
+	$(OARX2K7)\Utils\Brep\Lib;$(OARX2K7)\Lib;$(MSVC8)\Lib;$(MSVC8)\ATLMFC\Lib;$(MSVC8)\PlatformSDK\Lib

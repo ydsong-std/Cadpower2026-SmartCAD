@@ -1,0 +1,12 @@
+; Default.def : Declares the module parameters for the DLL.
+
+LIBRARY      "CpTextDlg"
+;DESCRIPTION  'Default Windows Dynamic Link Library'
+
+EXPORTS
+			acrxEntryPoint
+            ;_SetacrxPtp
+            acrxGetApiVersion
+    ; Explicit exports can go here
+	TextEdit
+	TextLibrary2

@@ -1,0 +1,344 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#pragma code_page(1252)\r\n"
+    "#endif\r\n"
+    "#include ""res\\CpWindow.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""afxres.rc""         // Standard components\r\n"
+    "#endif\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_WINDOW_DETAIL1      BITMAP                  "res\\window_detail1.bmp"
+IDB_WINDOW_DETAIL10     BITMAP                  "res\\window_detail10.bmp"
+IDB_WINDOW_DETAIL2      BITMAP                  "res\\window_detail2.bmp"
+IDB_WINDOW_DETAIL3      BITMAP                  "res\\window_detail3.bmp"
+IDB_WINDOW_DETAIL4      BITMAP                  "res\\window_detail4.bmp"
+IDB_WINDOW_DETAIL5      BITMAP                  "res\\window_detail5.bmp"
+IDB_WINDOW_DETAIL6      BITMAP                  "res\\window_detail6.bmp"
+IDB_WINDOW_DETAIL7      BITMAP                  "res\\window_detail7.bmp"
+IDB_WINDOW_DETAIL8      BITMAP                  "res\\window_detail8.bmp"
+IDB_WINDOW_DETAIL9      BITMAP                  "res\\window_detail9.bmp"
+IDB_WINDOW_LAYER        BITMAP                  "res\\window_layer.bmp"
+IDB_WINDOW_SETTING      BITMAP                  "res\\window_setting.bmp"
+IDB_WINDOW_SILL1        BITMAP                  "res\\window_sill1.bmp"
+IDB_WINDOW_SILL2        BITMAP                  "res\\window_sill2.bmp"
+IDB_TRIM_TYPE1          BITMAP                  "res\\trim_type1.bmp"
+IDB_TRIM_TYPE2          BITMAP                  "res\\trim_type2.bmp"
+IDB_TRIM_TYPE3          BITMAP                  "res\\trim_type3.bmp"
+IDB_TRIM_TYPE4          BITMAP                  "res\\trim_type4.bmp"
+IDB_WINDOW_SIMPLE1      BITMAP                  "res\\win_sim1.bmp"
+IDB_WINDOW_SIMPLE10     BITMAP                  "res\\win_sim10.bmp"
+IDB_WINDOW_SIMPLE2      BITMAP                  "res\\win_sim2.bmp"
+IDB_WINDOW_SIMPLE3      BITMAP                  "res\\win_sim3.bmp"
+IDB_WINDOW_SIMPLE4      BITMAP                  "res\\win_sim4.bmp"
+IDB_WINDOW_SIMPLE5      BITMAP                  "res\\win_sim5.bmp"
+IDB_WINDOW_SIMPLE6      BITMAP                  "res\\win_sim6.bmp"
+IDB_WINDOW_SIMPLE7      BITMAP                  "res\\win_sim7.bmp"
+IDB_WINDOW_SIMPLE8      BITMAP                  "res\\win_sim8.bmp"
+IDB_WINDOW_SIMPLE9      BITMAP                  "res\\win_sim9.bmp"
+IDB_KIND_DETAIL         BITMAP                  "res\\kind_det.bmp"
+IDB_KIND_SIMPLE         BITMAP                  "res\\kind_sim.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_WINDOW_CONFIG_DLG DIALOGEX 0, 0, 235, 124
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_TOOLWINDOW
+CAPTION "창문 그리기 환경 설정"
+FONT 9, "굴림", 0, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "확 인",IDOK,101,103,63,14
+    PUSHBUTTON      "취 소",IDCANCEL,165,103,63,14
+    EDITTEXT        IDC_WINDOW_FINISH_WIDTH,65,19,25,14,ES_AUTOHSCROLL
+    CONTROL         "",IDC_WINDOW_TRIMTYPE1,"Button",BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE | WS_GROUP,11,39,38,34
+    CONTROL         "",IDC_WINDOW_TRIMTYPE2,"Button",BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE,53,39,38,34
+    CONTROL         "",IDC_WINDOW_TRIMTYPE3,"Button",BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE,11,77,38,34
+    CONTROL         "",IDC_WINDOW_TRIMTYPE4,"Button",BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE,53,77,38,34
+    CONTROL         "",IDC_WINDOW_SILL1,"Button",BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE | WS_GROUP,108,18,52,36
+    CONTROL         "",IDC_WINDOW_SILL2,"Button",BS_AUTORADIOBUTTON | BS_BITMAP | BS_PUSHLIKE,167,18,52,36
+    EDITTEXT        IDC_EDIT_GAP,205,70,18,14,ES_AUTOHSCROLL
+    GROUPBOX        "마구리 정리",IDC_STATIC,7,7,90,110,WS_GROUP
+    LTEXT           "마감선 두께: ",IDC_STATIC,13,22,39,8
+    GROUPBOX        "문턱 그리기",IDC_STATIC,101,7,127,53
+    CTEXT           "벽마구리와 창문틀 GAP SPACE:",IDC_STATIC,100,70,105,13,SS_CENTERIMAGE
+END
+
+IDD_WINDOW_LAYER_DLG DIALOGEX 0, 0, 197, 259
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_TOOLWINDOW
+CAPTION "레이어 및 색상 설정"
+FONT 9, "굴림", 0, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "확 인",IDOK,73,238,50,14
+    PUSHBUTTON      "",IDC_WINDOW_LAYER_IMAGE,7,7,183,140,BS_BITMAP
+    GROUPBOX        "레이어 및 색상",IDC_STATIC,7,151,182,74
+    COMBOBOX        IDC_WINDOW_LAYER,12,165,52,65,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "창문(A):",IDC_STATIC,69,165,35,14,SS_CENTERIMAGE,WS_EX_CLIENTEDGE
+    CONTROL         "",IDC_WINDOW_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,107,165,32,14
+    LTEXT           "BYLAYER",IDC_WINDOW_COLOR_TXT,143,165,39,14,SS_CENTERIMAGE
+    LTEXT           "문틀(B):",IDC_STATIC,69,183,35,14,SS_CENTERIMAGE,WS_EX_CLIENTEDGE
+    CONTROL         "",IDC_FRAME_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,107,183,32,14
+    LTEXT           "BYLAYER",IDC_FRAME_COLOR_TXT,143,183,39,14,SS_CENTERIMAGE
+    LTEXT           "문턱(C):",IDC_STATIC,69,202,35,14,SS_CENTERIMAGE,WS_EX_CLIENTEDGE
+    CONTROL         "",IDC_SILL_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,107,202,32,14
+    LTEXT           "BYLAYER",IDC_SILL_COLOR_TXT,143,202,39,14,SS_CENTERIMAGE
+END
+
+IDD_WINDOW_PLAN_DLG DIALOGEX 0, 0, 342, 98
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_TOOLWINDOW
+CAPTION "창문 그리기"
+FONT 9, "굴림", 0, 0, 0x1
+BEGIN
+    PUSHBUTTON      "확  인",IDOK,242,77,45,14
+    PUSHBUTTON      "취  소",IDCANCEL,290,77,45,14
+    PUSHBUTTON      "",IDC_WINDOW_TYPE_SELECT,7,7,60,62,BS_BITMAP
+    PUSHBUTTON      "S",IDC_WINDOW_SETTING,7,74,15,17
+    PUSHBUTTON      "L",IDC_WINDOW_LAYER,22,74,15,17
+    COMBOBOX        IDC_WINDOW_SIZE,92,7,44,65,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_WINDOW_SILL_SELECT,92,24,44,57,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_WINDOW_MARGIN_SELECT,92,41,44,41,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_WINDOW_METHOD,92,58,44,49,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "목재 창문틀의 폭:",IDC_WINDOW_WFRAME_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,142,9,66,10
+    COMBOBOX        IDC_WINDOW_WFRAME_WIDTH,210,7,37,65,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "철재 창문틀의 폭:",IDC_WINDOW_SFRAME_CHECK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,142,24,66,12
+    COMBOBOX        IDC_WINDOW_SFRAME_WIDTH,210,24,37,65,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_WINDOW_MARGIN,210,41,37,65,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "벽끝점에서 거리:",IDC_CHECK_POINT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,143,60,64,10
+    EDITTEXT        IDC_WINDOW_WALLDIST,210,58,37,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_WINDOW_SLIDE1,307,8,28,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_WINDOW_SLIDE2,307,24,28,14,ES_AUTOHSCROLL
+    COMBOBOX        IDC_WINDOW_SIDETYPE,298,41,37,41,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "크기:",IDC_STATIC,71,8,20,12,SS_CENTERIMAGE
+    LTEXT           "문턱:",IDC_STATIC,71,24,20,12,SS_CENTERIMAGE
+    LTEXT           "위치:",IDC_STATIC,71,41,20,12,SS_CENTERIMAGE
+    LTEXT           "방법:",IDC_STATIC,71,58,15,12,SS_CENTERIMAGE
+    LTEXT           "창문틀 offset:",IDC_STATIC,161,41,46,12,SS_CENTERIMAGE
+    LTEXT           "Side Type:",IDC_STATIC,253,41,39,12,SS_CENTERIMAGE
+    LTEXT           "슬라이드 크기1:",IDC_STATIC,253,7,51,14,SS_CENTERIMAGE
+    LTEXT           "슬라이드 크기2:",IDC_STATIC,253,24,49,14,SS_CENTERIMAGE
+    PUSHBUTTON      "",IDC_WINDOW_KIND,37,74,30,17,BS_BITMAP
+    LTEXT           "기준점 정의:",IDC_STATIC,253,62,41,8
+    COMBOBOX        IDC_WINDOW_DATUM_POINT,298,58,37,57,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_WINDOW_TYPE_DLG DIALOGEX 0, 0, 329, 134
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_TOOLWINDOW
+CAPTION "창문 유형 선택"
+FONT 9, "굴림", 0, 0, 0x1
+BEGIN
+    PUSHBUTTON      "",IDC_WINDOW_TYPE1,3,4,62,62,BS_BITMAP
+    PUSHBUTTON      "",IDC_WINDOW_TYPE2,68,4,62,62,BS_BITMAP
+    PUSHBUTTON      "",IDC_WINDOW_TYPE3,133,4,62,62,BS_BITMAP
+    PUSHBUTTON      "",IDC_WINDOW_TYPE4,198,4,62,62,BS_BITMAP
+    PUSHBUTTON      "",IDC_WINDOW_TYPE5,264,4,62,62,BS_BITMAP
+    PUSHBUTTON      "",IDC_WINDOW_TYPE6,3,70,62,62,BS_BITMAP
+    PUSHBUTTON      "",IDC_WINDOW_TYPE7,68,70,62,62,BS_BITMAP
+    PUSHBUTTON      "",IDC_WINDOW_TYPE8,133,70,62,62,BS_BITMAP
+    PUSHBUTTON      "",IDC_WINDOW_TYPE9,198,70,62,62,BS_BITMAP
+    PUSHBUTTON      "",IDC_WINDOW_TYPE10,264,70,62,62,BS_BITMAP
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog Info
+//
+
+IDD_WINDOW_PLAN_DLG DLGINIT
+BEGIN
+    IDC_WINDOW_SILL_SELECT, 0x403, 7, 0
+0xd7b1, 0xc1b7, 0xfcc1, "\000" 
+    IDC_WINDOW_SILL_SELECT, 0x403, 9, 0
+0xc8be, 0xd7b1, 0xc1b7, 0xfcc1, "\000" 
+    IDC_WINDOW_MARGIN_SELECT, 0x403, 9, 0
+0xaeba, 0xbcc3, 0xdfc1, 0xc9bd, "\000" 
+    IDC_WINDOW_MARGIN_SELECT, 0x403, 9, 0
+0xa7c0, 0xa1c4, 0xf6c1, 0xa4c1, "\000" 
+    IDC_WINDOW_METHOD, 0x403, 9, 0
+0xc131, 0x20a1, 0xf6c1, 0xa4c1, "\000" 
+    IDC_WINDOW_METHOD, 0x403, 9, 0
+0xc132, 0x20a1, 0xf6c1, 0xa4c1, "\000" 
+    IDC_WINDOW_METHOD, 0x403, 9, 0
+0xaeba, 0xbcc3, 0xb1bc, 0xc3c5, "\000" 
+    IDC_WINDOW_SIDETYPE, 0x403, 5, 0
+0xdebf, 0xcac2, "\000" 
+    IDC_WINDOW_SIDETYPE, 0x403, 7, 0
+0xc0bf, 0xa5b8, 0xcac2, "\000" 
+    IDC_WINDOW_DATUM_POINT, 0x403, 5, 0
+0xc2c1, 0xf8c3, "\000" 
+    IDC_WINDOW_DATUM_POINT, 0x403, 5, 0
+0xdfc1, 0xd3be, "\000" 
+    IDC_WINDOW_DATUM_POINT, 0x403, 5, 0
+0xecbf, 0xf8c3, "\000" 
+    0
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_WINDOW_CONFIG_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 228
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 117
+    END
+
+    IDD_WINDOW_LAYER_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 190
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 252
+    END
+
+    IDD_WINDOW_PLAN_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 335
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 91
+    END
+
+    IDD_WINDOW_TYPE_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 322
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 127
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 9,5,0,15
+ PRODUCTVERSION 10,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041204b0"
+        BEGIN
+            VALUE "Comments", "by Lado"
+            VALUE "CompanyName", "주식회사 엔씨피"
+            VALUE "FileDescription", "CpWindow ARX"
+            VALUE "FileVersion", "9, 5, 0, 15"
+            VALUE "InternalName", "CpWindow"
+            VALUE "LegalCopyright", "Copyright (C) 2002 NCP co."
+            VALUE "OriginalFilename", "CpWindow.irx"
+            VALUE "ProductName", "Cadpower 2026"
+            VALUE "ProductVersion", "10, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x412, 1200
+    END
+END
+
+#endif    // 한국어 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE 9, 1
+#pragma code_page(1252)
+#endif
+#include "res\CpWindow.rc2"  // non-Microsoft Visual C++ edited resources
+#include "afxres.rc"         // Standard components
+#endif
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

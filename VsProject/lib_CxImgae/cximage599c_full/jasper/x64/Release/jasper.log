@@ -1,0 +1,71 @@
+﻿  bmp_cod.c
+  bmp_dec.c
+  bmp_enc.c
+  jas_cm.c
+  jas_debug.c
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\jasper\base\jas_debug.c(177): warning C4477: 'fprintf' : 서식 문자열 '%04x'에 'unsigned int' 형식의 인수가 필요하지만 variadic 인수 1의 형식이 '::size_t'입니다.
+  c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\jasper\base\jas_debug.c(177): note: 서식 문자열에서 '%zx'을(를) 사용하는 것이 좋습니다.
+  jas_getopt.c
+  jas_icc.c
+  jas_iccdata.c
+  jas_image.c
+  jas_init.c
+  jas_malloc.c
+  jas_seq.c
+  jas_stream.c
+  jas_string.c
+  jas_tvp.c
+  jas_version.c
+  jp2_cod.c
+  jp2_dec.c
+  jp2_enc.c
+  jpc_bs.c
+  코드를 생성하고 있습니다...
+  컴파일하고 있습니다...
+  jpc_cs.c
+  jpc_dec.c
+  jpc_enc.c
+  jpc_math.c
+  jpc_mct.c
+  jpc_mqcod.c
+  jpc_mqdec.c
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\jasper\jpc\jpc_mqdec.c(352): warning C4477: 'fprintf' : 서식 문자열 '%d'에 'int' 형식의 인수가 필요하지만 variadic 인수 1의 형식이 '__int64'입니다.
+  c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\jasper\jpc\jpc_mqdec.c(352): note: 서식 문자열에서 '%lld'을(를) 사용하는 것이 좋습니다.
+  c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\jasper\jpc\jpc_mqdec.c(352): note: 서식 문자열에서 '%Id'을(를) 사용하는 것이 좋습니다.
+  c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\jasper\jpc\jpc_mqdec.c(352): note: 서식 문자열에서 '%I64d'을(를) 사용하는 것이 좋습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\jasper\jpc\jpc_mqdec.c(353): warning C4477: 'fprintf' : 서식 문자열 '%d'에 'int' 형식의 인수가 필요하지만 variadic 인수 1의 형식이 '__int64'입니다.
+  c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\jasper\jpc\jpc_mqdec.c(353): note: 서식 문자열에서 '%lld'을(를) 사용하는 것이 좋습니다.
+  c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\jasper\jpc\jpc_mqdec.c(353): note: 서식 문자열에서 '%Id'을(를) 사용하는 것이 좋습니다.
+  c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\jasper\jpc\jpc_mqdec.c(353): note: 서식 문자열에서 '%I64d'을(를) 사용하는 것이 좋습니다.
+  jpc_mqenc.c
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\jasper\jpc\jpc_mqenc.c(437): warning C4477: 'fprintf' : 서식 문자열 '%02d'에 'int' 형식의 인수가 필요하지만 variadic 인수 1의 형식이 '__int64'입니다.
+  c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\jasper\jpc\jpc_mqenc.c(437): note: 서식 문자열에서 '%lld'을(를) 사용하는 것이 좋습니다.
+  c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\jasper\jpc\jpc_mqenc.c(437): note: 서식 문자열에서 '%Id'을(를) 사용하는 것이 좋습니다.
+  c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\jasper\jpc\jpc_mqenc.c(437): note: 서식 문자열에서 '%I64d'을(를) 사용하는 것이 좋습니다.
+  jpc_qmfb.c
+  jpc_t1cod.c
+  jpc_t1dec.c
+  jpc_t1enc.c
+  jpc_t2cod.c
+  jpc_t2dec.c
+  jpc_t2enc.c
+  jpc_tagtree.c
+  jpc_tsfb.c
+  jpc_util.c
+  jpg_dummy.c
+  jpg_val.c
+  코드를 생성하고 있습니다...
+  컴파일하고 있습니다...
+  mif_cod.c
+  pgx_cod.c
+  pgx_dec.c
+  pgx_enc.c
+  pnm_cod.c
+  pnm_dec.c
+  pnm_enc.c
+  ras_cod.c
+  ras_dec.c
+  ras_enc.c
+  코드를 생성하고 있습니다...
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Professional\Common7\IDE\VC\VCTargets\Microsoft.CppBuild.targets(1375,5): warning MSB8012: TargetPath(C:\CADDEV\WORK_SOURCE\CP2019_SRC_LT_WORK\VsProject\lib_CxImgae\cximage599c_full\x64\Release\jasper.lib)이(가) Library의 OutputFile 속성 값(C:\CADDEV\WORK_SOURCE\CP2019_SRC_LT_WORK\VsProject\lib_CxImgae\cximage599c_full\jasper\x64_Release\jasper.lib)과 일치하지 않습니다. 이로 인해 프로젝트가 잘못 빌드될 수 있습니다. 이를 수정하려면 $(OutDir), $(TargetName) 및 $(TargetExt) 속성 값이 %(Lib.OutputFile)에 지정된 값과 일치해야 합니다.
+  jasper.vcxproj -> C:\CADDEV\WORK_SOURCE\CP2019_SRC_LT_WORK\VsProject\lib_CxImgae\cximage599c_full\x64\Release\jasper.lib

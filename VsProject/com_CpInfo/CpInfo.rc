@@ -1,0 +1,288 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어(대한민국) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)\r\n"
+    "LANGUAGE 18, 1\r\n"
+    "#pragma code_page(949)\r\n"
+    "#include ""res\\CpInfo.rc2""  // Microsoft Visual C++에서 편집하지 않은 리소스입니다.\r\n"
+    "#include ""afxres.rc""     // 표준 구성 요소입니다.\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041203b5"
+        BEGIN
+            VALUE "CompanyName", "TODO: <회사 이름>"
+            VALUE "FileDescription", "TODO: <파일 설명>"
+            VALUE "FileVersion", "1.0.0.1"
+            VALUE "InternalName", "CpInfo.dll"
+            VALUE "LegalCopyright", "TODO: (c) <회사 이름>.  All rights reserved."
+            VALUE "OriginalFilename", "CpInfo.dll"
+            VALUE "ProductName", "TODO: <제품 이름>"
+            VALUE "ProductVersion", "1.0.0.1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x412, 949
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_PROPPAGE2 DIALOGEX 0, 0, 283, 167
+STYLE DS_SETFONT | WS_CHILD | WS_CAPTION
+FONT 9, "굴림", 400, 0, 0x0
+BEGIN
+    EDITTEXT        IDC_EDIT_SERIAL,102,0,158,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_AC1,102,20,158,13,ES_AUTOHSCROLL | ES_READONLY | NOT WS_VISIBLE | NOT WS_BORDER,WS_EX_STATICEDGE
+    EDITTEXT        IDC_EDIT_AC2,102,41,158,13,ES_AUTOHSCROLL | ES_READONLY | NOT WS_VISIBLE | NOT WS_BORDER,WS_EX_STATICEDGE
+    EDITTEXT        IDC_EDIT_AUTHO,102,72,158,13,ES_AUTOHSCROLL | NOT WS_BORDER,WS_EX_STATICEDGE
+    LTEXT           "프로그램 일련 번호",IDC_STATIC,26,2,70,8,SS_CENTERIMAGE
+    LTEXT           "응용 프로그램 코드 1",IDC_STATIC,26,22,70,8,SS_CENTERIMAGE
+    LTEXT           "응용 프로그램 코드 2",IDC_STATIC,26,43,70,8,SS_CENTERIMAGE
+    LTEXT           "프로그램 권한 코드",IDC_STATIC,26,74,70,8,SS_CENTERIMAGE
+    EDITTEXT        IDC_EDIT1,0,93,282,74,ES_MULTILINE | ES_AUTOHSCROLL | ES_READONLY | NOT WS_BORDER,WS_EX_STATICEDGE
+END
+
+IDD_PROPPAGE1 DIALOGEX 0, 0, 297, 179
+STYLE DS_SETFONT | WS_CHILD | WS_CAPTION
+FONT 9, "굴림", 400, 0, 0x0
+BEGIN
+    CONTROL         "~ 권한코드 발급",IDC_RADIO1,"Button",BS_AUTORADIOBUTTON | WS_GROUP,85,147,163,16
+    CONTROL         "~ 실행하기",IDC_RADIO2,"Button",BS_AUTORADIOBUTTON,85,163,163,16
+    LTEXT           "1. ~ 를 사용해 주셔서 감사드립니다.",IDC_MSG_DISPLAY_1,69,77,217,8,SS_CENTERIMAGE
+    LTEXT           "2. 정품사용자는 권한~~ (설치후 몇일째)",IDC_MSG_DISPLAY_2,69,95,217,8,SS_CENTERIMAGE
+    LTEXT           "4. 원하는 작업을 선택하세요.~",IDC_MSG_DISPLAY_4,69,130,217,8,SS_CENTERIMAGE
+    LTEXT           "3. 권한코드를 발급받지 않으시면 ~일 동안만 사용할수 있습니다.",IDC_MSG_DISPLAY_3,69,113,217,8,SS_CENTERIMAGE
+END
+
+IDD_DIALOG_WEBAUTHO DIALOGEX 0, 0, 423, 259
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Cadpower 2026 권한코드 발급 마법사"
+FONT 9, "굴림", 400, 0, 0x0
+BEGIN
+    DEFPUSHBUTTON   "구입내역 검색",IDC_BUTTON_CHECK,286,32,119,18,NOT WS_VISIBLE
+    EDITTEXT        IDC_EDIT_COMPANY,166,87,239,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_COMPANYREGNO,166,104,239,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_USER,166,135,239,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_EMAIL,166,152,239,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_TEL,166,169,239,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_FAX,166,186,239,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_DEALER,166,203,239,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "발급 요청",IDC_BUTTON_REQUEST,207,226,68,18
+    PUSHBUTTON      "닫 기",IDCANCEL,281,226,75,18
+    EDITTEXT        IDC_EDIT_PRODUCT,166,19,106,14,ES_AUTOHSCROLL | ES_READONLY
+    EDITTEXT        IDC_EDIT_SERIAL,166,35,106,14,ES_AUTOHSCROLL | ES_READONLY
+    LTEXT           " *  제   품   명",IDC_STATIC,95,22,66,11,SS_CENTERIMAGE
+    LTEXT           " *  시 리 얼  번 호",IDC_STATIC,95,38,66,11,SS_CENTERIMAGE
+    GROUPBOX        "사용자 인증",IDC_STATIC,90,7,326,50
+    LTEXT           " * 사업자등록번호",IDC_STATIC,95,107,66,11,SS_CENTERIMAGE
+    LTEXT           " * 전화 번호",IDC_STATIC,95,172,66,11,SS_CENTERIMAGE
+    LTEXT           "   팩스 번호",IDC_STATIC,95,188,51,11,SS_CENTERIMAGE
+    LTEXT           "   제품 공급자",IDC_STATIC,95,205,52,11,SS_CENTERIMAGE
+    GROUPBOX        "발급 입력 사항",IDC_STATIC,90,65,326,187
+    CTEXT           "- 정품 구입기록을 확인합니다.",IDC_STATIC,286,21,124,11,SS_CENTERIMAGE | NOT WS_VISIBLE
+    LTEXT           "* 표시는 필수 입력 사항입니다.",IDC_STATIC,167,75,119,11,SS_CENTERIMAGE
+    CONTROL         202,IDC_STATIC,"Static",SS_BITMAP,8,11,77,233
+    LTEXT           " *  회사/학교명",IDC_STATIC,95,89,66,11,SS_CENTERIMAGE
+    LTEXT           " * 사용자 명",IDC_STATIC,95,139,66,11,SS_CENTERIMAGE
+    LTEXT           " * 이 메일",IDC_STATIC,95,155,66,11,SS_CENTERIMAGE
+    CTEXT           "(개인의 경우 주민번호 입력)",IDC_STATIC,175,120,220,11,SS_CENTERIMAGE
+END
+
+IDD_PROPPAGE1_0 DIALOGEX 0, 0, 283, 167
+STYLE DS_SETFONT | WS_CHILD | WS_CAPTION
+FONT 9, "굴림", 400, 0, 0x0
+BEGIN
+    CONTROL         "인터넷 권한코드 발급, 동일코드 재인증",IDC_RADIO1,"Button",BS_AUTORADIOBUTTON | WS_GROUP,66,26,142,12
+    CONTROL         "팩스를 전송하여 권한코드 발급",IDC_RADIO2,"Button",BS_AUTORADIOBUTTON,66,44,130,12
+    CONTROL         "설치 PC가 변경된 고객 재발급",IDC_RADIO3,"Button",BS_AUTORADIOBUTTON,66,82,130,12
+    EDITTEXT        IDC_EDIT1,20,108,240,59,ES_MULTILINE | ES_AUTOHSCROLL | ES_READONLY | NOT WS_BORDER,WS_EX_STATICEDGE
+    LTEXT           "※  원하는 항목을 선택하세요",IDC_STATIC,30,0,159,8
+    GROUPBOX        "신규 발급",IDC_STATIC,49,13,174,48
+    GROUPBOX        "재 발급",IDC_STATIC,49,67,174,35
+END
+
+IDD_DIALOG_NOTICE DIALOGEX 0, 0, 251, 193
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "권한코드 재발급 절차 안내"
+FONT 9, "굴림", 400, 0, 0x0
+BEGIN
+    LTEXT           "다운로드",IDC_DOWN_LINK1,96,131,39,8
+    LTEXT           "다운로드",IDC_DOWN_LINK2,96,147,39,8
+    LTEXT           "◈ 재발급 절차",IDC_STATIC,9,11,56,8
+    LTEXT           "1. 아래 ""다운로드""를 눌러 재발급 신청서 양식을 다운로드 받습니다. ",IDC_STATIC,24,32,221,8
+    LTEXT           "2. 다운로드 받은 파일을 열어 작성한후 인쇄합니다.",IDC_STATIC,24,50,221,8
+    LTEXT           "3. 인쇄한 문서를 팩스로 보냅니다. (T. 02-587-1803) ",IDC_STATIC,24,68,221,8
+    LTEXT           "4. 접수 및 전화 확인후 권한코드를 재발급 해드립니다.",IDC_STATIC,24,86,221,8
+    LTEXT           "아래한글 양식 :",IDC_STATIC,40,131,49,8
+    LTEXT           "MS워드 양식 :",IDC_STATIC,40,147,49,8
+    GROUPBOX        "재 발급 신청서 양식",IDC_STATIC,19,115,219,48
+    PUSHBUTTON      "확인",IDOK,102,168,46,18
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_SEPARATOR           BITMAP                  "res\\separato.bmp"
+IDB_BITMAP              BITMAP                  "res\\bmp-left.bmp"
+IDB_BANAR1              BITMAP                  "res\\test.bmp"
+IDB_WATER1              BITMAP                  "res\\water256-1.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO
+BEGIN
+    IDD_PROPPAGE2, DIALOG
+    BEGIN
+    END
+
+    IDD_PROPPAGE1, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 290
+        TOPMARGIN, 7
+    END
+
+    IDD_DIALOG_WEBAUTHO, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 416
+        VERTGUIDE, 95
+        VERTGUIDE, 161
+        VERTGUIDE, 166
+        VERTGUIDE, 272
+        VERTGUIDE, 279
+        VERTGUIDE, 286
+        VERTGUIDE, 405
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 252
+    END
+
+    IDD_PROPPAGE1_0, DIALOG
+    BEGIN
+    END
+
+    IDD_DIALOG_NOTICE, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 244
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 186
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE
+BEGIN
+    AFX_IDS_APP_TITLE       "권한코드 발급 마법사"
+END
+
+#endif    // 한국어(대한민국) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+LANGUAGE 18, 1
+#pragma code_page(949)
+#include "res\CpInfo.rc2"  // Microsoft Visual C++에서 편집하지 않은 리소스입니다.
+#include "afxres.rc"     // 표준 구성 요소입니다.
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

@@ -1,0 +1,21 @@
+SLEVEL:dialog{
+    label="슬라브 레벨 그리기";
+    :row{
+         :image{
+              width=20;
+              height=8;
+              fixed_height=true;
+              fixed_width=true;
+              color=0;
+              key="IMG";
+         }
+         :edit_box{
+              label="높이";
+              key="LEVEL";
+              edit_width=6;
+              edit_limit=6;
+         }
+    }
+    ok_cancel;
+}
+

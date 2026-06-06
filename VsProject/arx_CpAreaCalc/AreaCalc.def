@@ -1,0 +1,9 @@
+; AreaCalc.def : Declares the module parameters for the DLL.
+
+LIBRARY      "CpAreaCalc"
+;DESCRIPTION  'CpAreaCalc Windows Dynamic Link Library'
+
+EXPORTS
+
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE

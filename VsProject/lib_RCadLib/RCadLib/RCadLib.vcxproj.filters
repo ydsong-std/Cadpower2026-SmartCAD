@@ -1,0 +1,429 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="RGL">
+      <UniqueIdentifier>{12e4c12c-8335-4c28-924e-683b7e9f0609}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RGL\Rubberband">
+      <UniqueIdentifier>{371a7b8d-89d4-46b6-a4f1-6d2c6d3fd769}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UGL">
+      <UniqueIdentifier>{cbd2ae28-c46d-42ec-a7fe-fd12cf8ad789}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UGL\Button">
+      <UniqueIdentifier>{92e2c7a6-0bd8-47c6-95c8-a19c46d5fe43}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UGL\ListCtrl">
+      <UniqueIdentifier>{9afffd33-4cd0-4fa6-a392-6eaa5f595ff8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UGL\Progress">
+      <UniqueIdentifier>{e3c53bb6-656f-4a61-afec-142bb46f9022}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UGL\TreeCtrl">
+      <UniqueIdentifier>{95d331e2-815a-41a6-a189-868d9cb4d80e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UGL\GridCtrl">
+      <UniqueIdentifier>{196683b6-e17c-4f30-abbd-e1b652b1f8ce}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Main">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav</Extensions>
+    </Filter>
+    <Filter Include="Common">
+      <UniqueIdentifier>{784d15ca-e35d-4331-a52d-4d484bb70c1f}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="RGL\RG_debug.cpp">
+      <Filter>RGL</Filter>
+    </ClCompile>
+    <ClCompile Include="RGL\RG_entmake.cpp">
+      <Filter>RGL</Filter>
+    </ClCompile>
+    <ClCompile Include="RGL\RG_etc.cpp">
+      <Filter>RGL</Filter>
+    </ClCompile>
+    <ClCompile Include="RGL\RG_grdraw.cpp">
+      <Filter>RGL</Filter>
+    </ClCompile>
+    <ClCompile Include="RGL\RG_group.cpp">
+      <Filter>RGL</Filter>
+    </ClCompile>
+    <ClCompile Include="RGL\RG_math.cpp">
+      <Filter>RGL</Filter>
+    </ClCompile>
+    <ClCompile Include="RGL\RG_object.cpp">
+      <Filter>RGL</Filter>
+    </ClCompile>
+    <ClCompile Include="RGL\RG_rbList.cpp">
+      <Filter>RGL</Filter>
+    </ClCompile>
+    <ClCompile Include="RGL\RG_select.cpp">
+      <Filter>RGL</Filter>
+    </ClCompile>
+    <ClCompile Include="RGL\RG_symbol.cpp">
+      <Filter>RGL</Filter>
+    </ClCompile>
+    <ClCompile Include="RGL\RG_sysvar.cpp">
+      <Filter>RGL</Filter>
+    </ClCompile>
+    <ClCompile Include="RGL\RG_user.cpp">
+      <Filter>RGL</Filter>
+    </ClCompile>
+    <ClCompile Include="RGL\RG_xdata.cpp">
+      <Filter>RGL</Filter>
+    </ClCompile>
+    <ClCompile Include="RGL\RgBlockAttr.cpp">
+      <Filter>RGL</Filter>
+    </ClCompile>
+    <ClCompile Include="RGL\RgImmStatus.cpp">
+      <Filter>RGL</Filter>
+    </ClCompile>
+    <ClCompile Include="RGL\RgXdata.cpp">
+      <Filter>RGL</Filter>
+    </ClCompile>
+    <ClCompile Include="RGL\RgEh3Point.cpp">
+      <Filter>RGL\Rubberband</Filter>
+    </ClCompile>
+    <ClCompile Include="RGL\RgEhBlock.cpp">
+      <Filter>RGL\Rubberband</Filter>
+    </ClCompile>
+    <ClCompile Include="RGL\RgEhObject.cpp">
+      <Filter>RGL\Rubberband</Filter>
+    </ClCompile>
+    <ClCompile Include="RGL\RgEhPolygon.cpp">
+      <Filter>RGL\Rubberband</Filter>
+    </ClCompile>
+    <ClCompile Include="RGL\RgEhPolyline.cpp">
+      <Filter>RGL\Rubberband</Filter>
+    </ClCompile>
+    <ClCompile Include="RGL\RgEventHandler.cpp">
+      <Filter>RGL\Rubberband</Filter>
+    </ClCompile>
+    <ClCompile Include="RGL\RgRubBlock.cpp">
+      <Filter>RGL\Rubberband</Filter>
+    </ClCompile>
+    <ClCompile Include="RGL\RgRubObject.cpp">
+      <Filter>RGL\Rubberband</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\RG_Bitmap.cpp">
+      <Filter>UGL</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\RG_Dib.cpp">
+      <Filter>UGL</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\RG_DlgUtil.cpp">
+      <Filter>UGL</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\RG_FileCtrl.cpp">
+      <Filter>UGL</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\RG_FileUtil.cpp">
+      <Filter>UGL</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\RG_GDIUtil.cpp">
+      <Filter>UGL</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\RG_Printer.cpp">
+      <Filter>UGL</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\RG_profileFunc.cpp">
+      <Filter>UGL</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\RG_Registry.cpp">
+      <Filter>UGL</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\button\AcadColorButton.cpp">
+      <Filter>UGL\Button</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\button\RG_ButtonST.cpp">
+      <Filter>UGL\Button</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\listctrl\RgColorListCtrl.cpp">
+      <Filter>UGL\ListCtrl</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\listctrl\RgHeaderCtrlExt.cpp">
+      <Filter>UGL\ListCtrl</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\listctrl\RgImageList.cpp">
+      <Filter>UGL\ListCtrl</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\listctrl\RgImageListCtrl.cpp">
+      <Filter>UGL\ListCtrl</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\listctrl\RgListCtrlExt.cpp">
+      <Filter>UGL\ListCtrl</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\listctrl\RgShellListCtrl.cpp">
+      <Filter>UGL\ListCtrl</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\listctrl\SHFileInfo.cpp">
+      <Filter>UGL\ListCtrl</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\progress\RG_ProgressWnd.cpp">
+      <Filter>UGL\Progress</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\treectrl\RG_TreeCtrlExt.cpp">
+      <Filter>UGL\TreeCtrl</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\gridctrl\GridCell.cpp">
+      <Filter>UGL\GridCtrl</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\gridctrl\GridCellBase.cpp">
+      <Filter>UGL\GridCtrl</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\gridctrl\GridCellCheck.cpp">
+      <Filter>UGL\GridCtrl</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\gridctrl\GridCellCombo.cpp">
+      <Filter>UGL\GridCtrl</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\gridctrl\GridCellDateTime.cpp">
+      <Filter>UGL\GridCtrl</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\gridctrl\GridCellNumeric.cpp">
+      <Filter>UGL\GridCtrl</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\gridctrl\GridCtrl.cpp">
+      <Filter>UGL\GridCtrl</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\gridctrl\GridCtrlBSurvey.cpp">
+      <Filter>UGL\GridCtrl</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\gridctrl\GridCtrlSurvey.cpp">
+      <Filter>UGL\GridCtrl</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\gridctrl\GridDropTarget.cpp">
+      <Filter>UGL\GridCtrl</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\gridctrl\GridURLCell.cpp">
+      <Filter>UGL\GridCtrl</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\gridctrl\InPlaceEdit.cpp">
+      <Filter>UGL\GridCtrl</Filter>
+    </ClCompile>
+    <ClCompile Include="UGL\gridctrl\TitleTip.cpp">
+      <Filter>UGL\GridCtrl</Filter>
+    </ClCompile>
+    <ClCompile Include="RCadLib.cpp">
+      <Filter>Main</Filter>
+    </ClCompile>
+    <ClCompile Include="stdafx.cpp">
+      <Filter>Main</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\RG_utility.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="RGL\RG_debug.h">
+      <Filter>RGL</Filter>
+    </ClInclude>
+    <ClInclude Include="RGL\RG_entmake.h">
+      <Filter>RGL</Filter>
+    </ClInclude>
+    <ClInclude Include="RGL\RG_etc.h">
+      <Filter>RGL</Filter>
+    </ClInclude>
+    <ClInclude Include="RGL\RG_grdraw.h">
+      <Filter>RGL</Filter>
+    </ClInclude>
+    <ClInclude Include="RGL\RG_group.h">
+      <Filter>RGL</Filter>
+    </ClInclude>
+    <ClInclude Include="RGL\RG_math.h">
+      <Filter>RGL</Filter>
+    </ClInclude>
+    <ClInclude Include="RGL\RG_object.h">
+      <Filter>RGL</Filter>
+    </ClInclude>
+    <ClInclude Include="RGL\RG_rbList.h">
+      <Filter>RGL</Filter>
+    </ClInclude>
+    <ClInclude Include="RGL\RG_select.h">
+      <Filter>RGL</Filter>
+    </ClInclude>
+    <ClInclude Include="RGL\RG_symbol.h">
+      <Filter>RGL</Filter>
+    </ClInclude>
+    <ClInclude Include="RGL\RG_sysvar.h">
+      <Filter>RGL</Filter>
+    </ClInclude>
+    <ClInclude Include="RGL\RG_user.h">
+      <Filter>RGL</Filter>
+    </ClInclude>
+    <ClInclude Include="RGL\RG_xdata.h">
+      <Filter>RGL</Filter>
+    </ClInclude>
+    <ClInclude Include="RGL\RgBlockAttr.h">
+      <Filter>RGL</Filter>
+    </ClInclude>
+    <ClInclude Include="RGL\RgImmStatus.h">
+      <Filter>RGL</Filter>
+    </ClInclude>
+    <ClInclude Include="RGL\RgSysVarInit.h">
+      <Filter>RGL</Filter>
+    </ClInclude>
+    <ClInclude Include="RGL\RgXdata.h">
+      <Filter>RGL</Filter>
+    </ClInclude>
+    <ClInclude Include="RGL\RgEh3Point.h">
+      <Filter>RGL\Rubberband</Filter>
+    </ClInclude>
+    <ClInclude Include="RGL\RgEhBlock.h">
+      <Filter>RGL\Rubberband</Filter>
+    </ClInclude>
+    <ClInclude Include="RGL\RgEhObject.h">
+      <Filter>RGL\Rubberband</Filter>
+    </ClInclude>
+    <ClInclude Include="RGL\RgEhPolygon.h">
+      <Filter>RGL\Rubberband</Filter>
+    </ClInclude>
+    <ClInclude Include="RGL\RgEhPolyline.h">
+      <Filter>RGL\Rubberband</Filter>
+    </ClInclude>
+    <ClInclude Include="RGL\RgEventHandler.h">
+      <Filter>RGL\Rubberband</Filter>
+    </ClInclude>
+    <ClInclude Include="RGL\RgRubBlock.h">
+      <Filter>RGL\Rubberband</Filter>
+    </ClInclude>
+    <ClInclude Include="RGL\RgRubObject.h">
+      <Filter>RGL\Rubberband</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\RG_Bitmap.h">
+      <Filter>UGL</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\RG_Dib.h">
+      <Filter>UGL</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\RG_DlgUtil.h">
+      <Filter>UGL</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\RG_FileUtil.h">
+      <Filter>UGL</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\RG_GDIUtil.h">
+      <Filter>UGL</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\RG_Printer.h">
+      <Filter>UGL</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\RG_profileFunc.h">
+      <Filter>UGL</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\RG_Registry.h">
+      <Filter>UGL</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\button\AcadColorButton.h">
+      <Filter>UGL\Button</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\button\RG_ButtonST.h">
+      <Filter>UGL\Button</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\listctrl\RgColorListCtrl.h">
+      <Filter>UGL\ListCtrl</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\listctrl\RgHeaderCtrlExt.h">
+      <Filter>UGL\ListCtrl</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\listctrl\RgImageList.h">
+      <Filter>UGL\ListCtrl</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\listctrl\RgImageListCtrl.h">
+      <Filter>UGL\ListCtrl</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\listctrl\RgListCtrlExt.h">
+      <Filter>UGL\ListCtrl</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\listctrl\RgShellListCtrl.h">
+      <Filter>UGL\ListCtrl</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\listctrl\SHFileInfo.h">
+      <Filter>UGL\ListCtrl</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\progress\RG_ProgressWnd.h">
+      <Filter>UGL\Progress</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\treectrl\RG_TreeCtrlExt.h">
+      <Filter>UGL\TreeCtrl</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\gridctrl\CellRange.h">
+      <Filter>UGL\GridCtrl</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\gridctrl\GridCell.h">
+      <Filter>UGL\GridCtrl</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\gridctrl\GridCellBase.h">
+      <Filter>UGL\GridCtrl</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\gridctrl\GridCellCheck.h">
+      <Filter>UGL\GridCtrl</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\gridctrl\GridCellCombo.h">
+      <Filter>UGL\GridCtrl</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\gridctrl\GridCellDateTime.h">
+      <Filter>UGL\GridCtrl</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\gridctrl\GridCellNumeric.h">
+      <Filter>UGL\GridCtrl</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\gridctrl\GridCtrl.h">
+      <Filter>UGL\GridCtrl</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\gridctrl\GridCtrlBSurvey.h">
+      <Filter>UGL\GridCtrl</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\gridctrl\GridCtrlSurvey.h">
+      <Filter>UGL\GridCtrl</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\gridctrl\GridDropTarget.h">
+      <Filter>UGL\GridCtrl</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\gridctrl\GridURLCell.h">
+      <Filter>UGL\GridCtrl</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\gridctrl\InPlaceEdit.h">
+      <Filter>UGL\GridCtrl</Filter>
+    </ClInclude>
+    <ClInclude Include="UGL\gridctrl\TitleTip.h">
+      <Filter>UGL\GridCtrl</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>Main</Filter>
+    </ClInclude>
+    <ClInclude Include="RG_Header.h">
+      <Filter>Main</Filter>
+    </ClInclude>
+    <ClInclude Include="stdafx.h">
+      <Filter>Main</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\RG_ArrayTamplate.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\RG_define.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\RG_Units.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\RG_utility.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="RCadLib.def">
+      <Filter>Main</Filter>
+    </None>
+    <None Include="res\RCadLib.rc2">
+      <Filter>Main</Filter>
+    </None>
+    <None Include="ReadMe.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="RCadLib.rc">
+      <Filter>Main</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>

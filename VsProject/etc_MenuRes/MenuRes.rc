@@ -1,0 +1,315 @@
+//Microsoft Developer Studio generated resource script.
+//
+
+//-- by iknow... 2004.12.13 --//	refactoring...
+//#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Korean resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+DimDivide                  BITMAP  FIXED IMPURE    "res/DimDivide.bmp"
+DimTextChange              BITMAP  FIXED IMPURE    "res/DimTextChange.bmp"
+DimTextMove                BITMAP  FIXED IMPURE    "res/DimTextMove.bmp"
+AREACALC                   BITMAP  FIXED IMPURE    "res/AreaCalc.bmp"
+ALLERASE                   BITMAP  FIXED IMPURE    "res/AllErase.bmp"
+COLORERASE                 BITMAP  FIXED IMPURE    "res/ColorErase.bmp"
+LAYERERASE                 BITMAP  FIXED IMPURE    "res/LayerErase.bmp"
+LEADERDRAW                 BITMAP  FIXED IMPURE    "res/LeaderDraw.bmp"
+LEADERDRAW2                BITMAP  FIXED IMPURE    "res/LeaderDraw2.bmp"
+BUBBLEDRAW                 BITMAP  FIXED IMPURE    "res/BubbleDraw.bmp"
+DWGFORM                    BITMAP  FIXED IMPURE    "res/DwgForm.bmp"
+CLOUD_DRAW                 BITMAP  FIXED IMPURE    "res/Cloud_Draw.bmp"
+COLUMNDRAW                 BITMAP  FIXED IMPURE    "res/ColumnDraw.bmp"
+BMPMENU                    BITMAP  FIXED IMPURE    "res/BmpMenu.bmp"
+DOORPLANDRAW               BITMAP  FIXED IMPURE    "res/DoorPlanDraw.bmp"
+DRAWCENTERLINE             BITMAP  FIXED IMPURE    "res/DrawCenterLine.bmp"
+DOORWINDOWDELETE           BITMAP  FIXED IMPURE    "res/DoorWindowDelete.bmp"
+DOORWINDOWMOVE             BITMAP  FIXED IMPURE    "res/DoorWindowMove.bmp"
+ESCALATOR_ELEV_DRAW        BITMAP  FIXED IMPURE    "res/Escalator_Elev_Draw.bmp"
+ELEVATORDRAW               BITMAP  FIXED IMPURE    "res/ElevatorDraw.bmp"
+ESCALATOR_PLAN_DRAW        BITMAP  FIXED IMPURE    "res/Escalator_Plan_Draw.bmp"
+FOOTINGDRAW                BITMAP  FIXED IMPURE    "res/FootingDraw.bmp"
+FONTUTILITY                BITMAP  FIXED IMPURE    "res/FontUtility.bmp"
+GROUPMAN                   BITMAP  FIXED IMPURE    "res/GroupMan.bmp"
+HATCHDRAW                  BITMAP  FIXED IMPURE    "res/HatchDraw.bmp"
+HIDDENLINEDRAW             BITMAP  FIXED IMPURE    "res/HiddenLineDraw.bmp"
+INSIDEMEASUREDIM           BITMAP  FIXED IMPURE    "res/InsideMeasureDim.bmp"
+INSULATIONOPENMARKDRAW     BITMAP  FIXED IMPURE    "res/InsulationOpenMarkDraw.bmp"
+LAYERFREEZE                BITMAP  FIXED IMPURE    "res/LayerFreeze.bmp"
+LAYERLOCK                  BITMAP  FIXED IMPURE    "res/LayerLock.bmp"
+LAYEROFF                   BITMAP  FIXED IMPURE    "res/LayerOff.bmp"
+LAYERON                    BITMAP  FIXED IMPURE    "res/LayerOn.bmp"
+LAYERTHAW                  BITMAP  FIXED IMPURE    "res/LayerThaw.bmp"
+LAYERUNLOCK                BITMAP  FIXED IMPURE    "res/LayerUnlock.bmp"
+LIB00                      BITMAP  FIXED IMPURE    "res/LIB00.bmp"
+LIB10                      BITMAP  FIXED IMPURE    "res/LIB10.bmp"
+LIB11                      BITMAP  FIXED IMPURE    "res/LIB11.bmp"
+LIB12                      BITMAP  FIXED IMPURE    "res/LIB12.bmp"
+LIB13                      BITMAP  FIXED IMPURE    "res/LIB13.bmp"
+LIB20                      BITMAP  FIXED IMPURE    "res/LIB20.bmp"
+LIB21                      BITMAP  FIXED IMPURE    "res/LIB21.bmp"
+LIB22                      BITMAP  FIXED IMPURE    "res/LIB22.bmp"
+LIB23                      BITMAP  FIXED IMPURE    "res/LIB23.bmp"
+LIB30                      BITMAP  FIXED IMPURE    "res/LIB30.bmp"
+LIB31                      BITMAP  FIXED IMPURE    "res/LIB31.bmp"
+LIB32                      BITMAP  FIXED IMPURE    "res/LIB32.bmp"
+LIB33                      BITMAP  FIXED IMPURE    "res/LIB33.bmp"
+LIB34                      BITMAP  FIXED IMPURE    "res/LIB34.bmp"
+LIB35                      BITMAP  FIXED IMPURE    "res/LIB35.bmp"
+LIB40                      BITMAP  FIXED IMPURE    "res/LIB40.bmp"
+LIB41                      BITMAP  FIXED IMPURE    "res/LIB41.bmp"
+LIB50                      BITMAP  FIXED IMPURE    "res/LIB50.bmp"
+LIB51                      BITMAP  FIXED IMPURE    "res/LIB51.bmp"
+LIB52                      BITMAP  FIXED IMPURE    "res/LIB52.bmp"
+LIB60                      BITMAP  FIXED IMPURE    "res/LIB60.bmp"
+LIB70                      BITMAP  FIXED IMPURE    "res/LIB70.bmp"
+LIB80                      BITMAP  FIXED IMPURE    "res/LIB80.bmp"
+LIB90                      BITMAP  FIXED IMPURE    "res/LIB90.bmp"
+LIB91                      BITMAP  FIXED IMPURE    "res/LIB91.bmp"
+LIB100                     BITMAP  FIXED IMPURE    "res/LIB100.bmp"
+LIBMGR                     BITMAP  FIXED IMPURE    "res/LibMgr.bmp"
+LAYERMGR                   BITMAP  FIXED IMPURE    "res/LayerMgr.bmp"
+WATERRIBLINEDRAW           BITMAP  FIXED IMPURE    "res/WaterRibLineDraw.bmp"
+MODULEDRAW                 BITMAP  FIXED IMPURE    "res/ModuleDraw.bmp"
+PARKINGDRAW                BITMAP  FIXED IMPURE    "res/ParkingDraw.bmp"
+BSB_DRAW                   BITMAP  FIXED IMPURE    "res/BSB_Draw.bmp"
+SECTIONSYMBOLDRAW          BITMAP  FIXED IMPURE    "res/SectionSymbolDraw.bmp"
+STRUCTUREMARKDRAW          BITMAP  FIXED IMPURE    "res/StructureMarkDraw.bmp"
+STAIRPLANDRAW              BITMAP  FIXED IMPURE    "res/StairPlanDraw.bmp"
+TEXTCHANGE                 BITMAP  FIXED IMPURE    "res/TextChange.bmp"
+TEXTEDIT                   BITMAP  FIXED IMPURE    "res/TextEdit.bmp"
+TAGSYMBOLDRAW              BITMAP  FIXED IMPURE    "res/TagSymbolDraw.bmp"
+USERMACROEDIT              BITMAP  FIXED IMPURE    "res/UserMacroEdit.bmp"
+WALLCROSSTRIM              BITMAP  FIXED IMPURE    "res/WallCrossTrim.bmp"
+WALLDRAW                   BITMAP  FIXED IMPURE    "res/WallDraw.bmp"
+WALLHATCHDRAW              BITMAP  FIXED IMPURE    "res/WallHatchDraw.bmp"
+WINDOWPLANDRAW             BITMAP  FIXED IMPURE    "res/WindowPlanDraw.bmp"
+WALLCORNERTRIM             BITMAP  FIXED IMPURE    "res/WallCornerTrim.bmp"
+WALLOPENTRIM               BITMAP  FIXED IMPURE    "res/WallOpenTrim.bmp"
+WALLCAPMODIFY              BITMAP  FIXED IMPURE    "res/WallCapModify.bmp"
+WALLTEETRIM                BITMAP  FIXED IMPURE    "res/WallTeeTrim.bmp"
+BLOCKMGR                   BITMAP  FIXED IMPURE    "res/BlockMgr.bmp"
+CHANGESTYLE                BITMAP  FIXED IMPURE    "res/ChangeStyle.bmp"
+CHARCHANGE                 BITMAP  FIXED IMPURE    "res/CharChange.bmp"
+COLOREXCEPTOFF             BITMAP  FIXED IMPURE    "res/ColorExceptOff.bmp"
+COLORSELECTOFF             BITMAP  FIXED IMPURE    "res/ColorSelectOff.bmp"
+COLORSELECTON              BITMAP  FIXED IMPURE    "res/ColorSelectOn.bmp"
+COMPARE                    BITMAP  FIXED IMPURE    "res/Compare.bmp"
+LAYEREXCEPTFREEZE          BITMAP  FIXED IMPURE    "res/LayerExceptFreeze.bmp"
+LAYEREXCEPTOFF             BITMAP  FIXED IMPURE    "res/LayerExceptOff.bmp"
+MDITAB                     BITMAP  FIXED IMPURE    "res/MdiTab.bmp"
+MULTIBREAK2                BITMAP  FIXED IMPURE    "res/MultiBreak2.bmp"
+MULTICOPY                  BITMAP  FIXED IMPURE    "res/MultiCopy.bmp"
+MULTIEXTEND                BITMAP  FIXED IMPURE    "res/MultiExtend.bmp"
+MULTIFILLET                BITMAP  FIXED IMPURE    "res/MultiFillet.bmp"
+MULTIMOVE                  BITMAP  FIXED IMPURE    "res/MultiMove.bmp"
+MULTIOFFSET                BITMAP  FIXED IMPURE    "res/MultiOffset.bmp"
+MULTISTRETCH               BITMAP  FIXED IMPURE    "res/MultiStretch.bmp"
+MULTITRIM                  BITMAP  FIXED IMPURE    "res/MultiTrim.bmp"
+NUMALPHADRAW               BITMAP  FIXED IMPURE    "res/NumAlphaDraw.bmp"
+TEXTLIBRARY2               BITMAP  FIXED IMPURE    "res/TextLibrary2.bmp"
+TEXTWIDTHFACTOR            BITMAP  FIXED IMPURE    "res/TextWidthFactor.bmp"
+TEXTCALC                   BITMAP  FIXED IMPURE    "res/TextCalc.bmp"
+TEXTCONV                   BITMAP  FIXED IMPURE    "res/TextConv.bmp"
+TEXTSIZEMODIFY             BITMAP  FIXED IMPURE    "res/TextSizeModify.bmp"
+TOILETDRAW                 BITMAP  FIXED IMPURE    "res/ToiletDraw.bmp"
+WORKPANEL                  BITMAP  FIXED IMPURE    "res/WorkPanel.bmp"
+LAYERCONV                  BITMAP  FIXED IMPURE    "res/LayerConv.bmp"
+LAYERCHANGE                BITMAP  FIXED IMPURE    "res/LayerChange.bmp"
+FINTEXT                    BITMAP  FIXED IMPURE    "res/FinText.bmp"
+CPHELP                     BITMAP  FIXED IMPURE    "res/CpHelp.bmp"
+EXCEL2TABLE                BITMAP  FIXED IMPURE    "res/Excel2Table.bmp"
+DIMDLG                     BITMAP  FIXED IMPURE    "res/DimDlg.bmp"
+DIMPOINTDRAWA              BITMAP  FIXED IMPURE    "res/DimPointDrawA.bmp"
+DIMPOINTDRAWH              BITMAP  FIXED IMPURE    "res/DimPointDrawH.bmp"
+DIMPOINTDRAWV              BITMAP  FIXED IMPURE    "res/DimPointDrawV.bmp"
+DIMWINDOWDRAWH             BITMAP  FIXED IMPURE    "res/DimWindowDrawH.bmp"
+DIMWINDOWDRAWV             BITMAP  FIXED IMPURE    "res/DimWindowDrawV.bmp"
+DIMWINDOWDRAWA             BITMAP  FIXED IMPURE    "res/DimWindowDrawA.bmp"
+DIMSUBDRAWUP               BITMAP  FIXED IMPURE    "res/DimSubDrawUp.bmp"
+DIMSUBDRAWDN               BITMAP  FIXED IMPURE    "res/DimSubDrawDn.bmp"
+DIMLINEDRAWMANU            BITMAP  FIXED IMPURE    "res/DimLineDrawManu.bmp"
+DIMLINEDRAWAUTO            BITMAP  FIXED IMPURE    "res/DimLineDrawAuto.bmp"
+DIMENTITYDRAWA             BITMAP  FIXED IMPURE    "res/DimEntityDrawA.bmp"
+DIMENTITYDRAWH             BITMAP  FIXED IMPURE    "res/DimEntityDrawH.bmp"
+DIMENTITYDRAWV             BITMAP  FIXED IMPURE    "res/DimEntityDrawV.bmp"
+DIMRESET                   BITMAP  FIXED IMPURE    "res/DimReset.bmp"
+DIMRESET2                  BITMAP  FIXED IMPURE    "res/DimReset2.bmp"
+DIMANGULARDRAW             BITMAP  FIXED IMPURE    "res/DimAngularDraw.bmp"
+DATAMGR                    BITMAP  FIXED IMPURE    "res/DataMgr.bmp"
+AreaCut                    BITMAP  FIXED IMPURE    "res/AreaCut.bmp"
+BoxCuttingEraseMove        BITMAP  FIXED IMPURE    "res/BoxCuttingEraseMove.bmp"
+ChangeElev                 BITMAP  FIXED IMPURE    "res/ChangeElev.bmp"
+ChangePoint                BITMAP  FIXED IMPURE    "res/ChangePoint.bmp"
+ChangeThick                BITMAP  FIXED IMPURE    "res/ChangeThick.bmp"
+ChangeWidth                BITMAP  FIXED IMPURE    "res/ChangeWidth.bmp"
+CurLayerChangeOffset       BITMAP  FIXED IMPURE    "res/CurLayerChangeOffset.bmp"
+LayerOffset                BITMAP  FIXED IMPURE    "res/LayerOffset.bmp"
+LineToPline                BITMAP  FIXED IMPURE    "res/LineToPline.bmp"
+MultiBreak                 BITMAP  FIXED IMPURE    "res/MultiBreak.bmp"
+MultiStretch2              BITMAP  FIXED IMPURE    "res/MultiStretch2.bmp"
+OffsetMove                 BITMAP  FIXED IMPURE    "res/OffsetMove.bmp"
+OverturnCopy               BITMAP  FIXED IMPURE    "res/OverturnCopy.bmp"
+RecoverEntityTools         BITMAP  FIXED IMPURE    "res/RecoverEntityTools.bmp"
+ReferenceRotate            BITMAP  FIXED IMPURE    "res/ReferenceRotate.bmp"
+RefScaleChange             BITMAP  FIXED IMPURE    "res/RefScaleChange.bmp"
+RotateCopy                 BITMAP  FIXED IMPURE    "res/RotateCopy.bmp"
+ScaleChange                BITMAP  FIXED IMPURE    "res/ScaleChange.bmp"
+LineTextDraw               BITMAP  FIXED IMPURE    "res/LineTextDraw.bmp"
+SmallNumberText            BITMAP  FIXED IMPURE    "res/SmallNumberText.bmp"
+TextCutMerge               BITMAP  FIXED IMPURE    "res/TextCutMerge.bmp"
+TextDrawBatang             BITMAP  FIXED IMPURE    "res/TextDrawBatang.bmp"
+TextDrawDotum              BITMAP  FIXED IMPURE    "res/TextDrawDotum.bmp"
+TextDrawGulim              BITMAP  FIXED IMPURE    "res/TextDrawGulim.bmp"
+TextDrawRomans             BITMAP  FIXED IMPURE    "res/TextDrawRomans.bmp"
+TextDrawWhoutline          BITMAP  FIXED IMPURE    "res/TextDrawWhoutline.bmp"
+TextSelectDraw             BITMAP  FIXED IMPURE    "res/TextSelectDraw.bmp"
+TextStrMod                 BITMAP  FIXED IMPURE    "res/TextStrMod.bmp"
+BalconyDraw                BITMAP  FIXED IMPURE    "res/BalconyDraw.bmp"
+Box_Draw                   BITMAP  FIXED IMPURE    "res/Box_Draw.bmp"
+CenterLineExtend           BITMAP  FIXED IMPURE    "res/CenterLineExtend.bmp"
+CenterLineFillet           BITMAP  FIXED IMPURE    "res/CenterLineFillet.bmp"
+CeilFrameDraw              BITMAP  FIXED IMPURE    "res/CeilFrameDraw.bmp"
+DoorSectionDraw            BITMAP  FIXED IMPURE    "res/DoorSectionDraw.bmp"
+ElevationSymbolDraw        BITMAP  FIXED IMPURE    "res/ElevationSymbolDraw.bmp"
+GridDraw                   BITMAP  FIXED IMPURE    "res/GridDraw.bmp"
+GridElevDraw               BITMAP  FIXED IMPURE    "res/GridElevDraw.bmp"
+GlassWallDraw              BITMAP  FIXED IMPURE    "res/GlassWallDraw.bmp"
+RampDraw                   BITMAP  FIXED IMPURE    "res/RampDraw.bmp"
+SlabBeamDraw               BITMAP  FIXED IMPURE    "res/SlabBeamDraw.bmp"
+StairSymbolDraw            BITMAP  FIXED IMPURE    "res/StairSymbolDraw.bmp"
+TableDraw                  BITMAP  FIXED IMPURE    "res/TableDraw.bmp"
+TitleSymbolDraw            BITMAP  FIXED IMPURE    "res/TitleSymbolDraw.bmp"
+WindowCurtainWallElevDraw  BITMAP  FIXED IMPURE    "res/WindowCurtainWallElevDraw.bmp"
+WindowFixSlidingElevDraw   BITMAP  FIXED IMPURE    "res/WindowFixSlidingElevDraw.bmp"
+WindowProjectElevDraw      BITMAP  FIXED IMPURE    "res/WindowProjectElevDraw.bmp"
+WindowSlidingElevDraw      BITMAP  FIXED IMPURE    "res/WindowSlidingElevDraw.bmp"
+WindowSlidingFixElevDraw   BITMAP  FIXED IMPURE    "res/WindowSlidingFixElevDraw.bmp"
+WindowSectionDraw          BITMAP  FIXED IMPURE    "res/WindowSectionDraw.bmp"
+WindowSymbolText           BITMAP  FIXED IMPURE    "res/WindowSymbolText.bmp"
+Library_P_do_hi            BITMAP  FIXED IMPURE    "res/Library_P_do_hi.bmp"
+Library_P_eq_el            BITMAP  FIXED IMPURE    "res/Library_P_eq_el.bmp"
+Library_P_fu_be            BITMAP  FIXED IMPURE    "res/Library_P_fu_be.bmp"
+Library_P_fu_ch            BITMAP  FIXED IMPURE    "res/Library_P_fu_ch.bmp"
+Library_P_fu_de            BITMAP  FIXED IMPURE    "res/Library_P_fu_de.bmp"
+Library_P_fu_dr            BITMAP  FIXED IMPURE    "res/Library_P_fu_dr.bmp"
+Library_P_ki_ga            BITMAP  FIXED IMPURE    "res/Library_P_ki_ga.bmp"
+Library_P_ki_si            BITMAP  FIXED IMPURE    "res/Library_P_ki_si.bmp"
+Library_P_la_tr            BITMAP  FIXED IMPURE    "res/Library_P_la_tr.bmp"
+Library_P_to_ba            BITMAP  FIXED IMPURE    "res/Library_P_to_ba.bmp"
+Library_P_to_cl            BITMAP  FIXED IMPURE    "res/Library_P_to_cl.bmp"
+Library_P_to_la            BITMAP  FIXED IMPURE    "res/Library_P_to_la.bmp"
+Library_P_wi_hi            BITMAP  FIXED IMPURE    "res/Library_P_wi_hi.bmp"
+Library_P_fu_el            BITMAP  FIXED IMPURE    "res/Library_P_fu_el.bmp"
+Library_P_la_ca            BITMAP  FIXED IMPURE    "res/Library_P_la_ca.bmp"
+Library_P_la_ma            BITMAP  FIXED IMPURE    "res/Library_P_la_ma.bmp"
+Library_E_do_hi            BITMAP  FIXED IMPURE    "res/Library_E_do_hi.bmp"
+Library_E_do_sl            BITMAP  FIXED IMPURE    "res/Library_E_do_sl.bmp"
+Library_E_wi_fi            BITMAP  FIXED IMPURE    "res/Library_E_wi_fi.bmp"
+Library_E_wi_hi            BITMAP  FIXED IMPURE    "res/Library_E_wi_hi.bmp"
+Library_E_wi_sl            BITMAP  FIXED IMPURE    "res/Library_E_wi_sl.bmp"
+Library_E_fu_be            BITMAP  FIXED IMPURE    "res/Library_E_fu_be.bmp"
+Library_E_fu_ch            BITMAP  FIXED IMPURE    "res/Library_E_fu_ch.bmp"
+Library_E_fu_de            BITMAP  FIXED IMPURE    "res/Library_E_fu_de.bmp"
+Library_E_fu_dr            BITMAP  FIXED IMPURE    "res/Library_E_fu_dr.bmp"
+Library_E_fu_el            BITMAP  FIXED IMPURE    "res/Library_E_fu_el.bmp"
+Library_E_to_ba            BITMAP  FIXED IMPURE    "res/Library_E_to_ba.bmp"
+Library_E_to_cl            BITMAP  FIXED IMPURE    "res/Library_E_to_cl.bmp"
+Library_E_to_la            BITMAP  FIXED IMPURE    "res/Library_E_to_la.bmp"
+Library_E_to_ur            BITMAP  FIXED IMPURE    "res/Library_E_to_ur.bmp"
+Library_E_la_ca            BITMAP  FIXED IMPURE    "res/Library_E_la_ca.bmp"
+Library_E_la_ma            BITMAP  FIXED IMPURE    "res/Library_E_la_ma.bmp"
+Library_E_la_tr            BITMAP  FIXED IMPURE    "res/Library_E_la_tr.bmp"
+Library_E_eq_et            BITMAP  FIXED IMPURE    "res/Library_E_eq_et.bmp"
+Library_M_dr_fm            BITMAP  FIXED IMPURE    "res/Library_M_dr_fm.bmp"
+Library_M_dr_sy            BITMAP  FIXED IMPURE    "res/Library_M_dr_sy.bmp"
+TileDraw                   BITMAP  FIXED IMPURE    "res/TileDraw.bmp"
+Text2Script                BITMAP  FIXED IMPURE    "res/Text2Script.bmp"
+WallHatchDraw2             BITMAP  FIXED IMPURE    "res/WallHatchDraw2.bmp"
+TextExplode                BITMAP  FIXED IMPURE    "res/TextExplode.bmp"
+RubbleSymbolDraw           BITMAP  FIXED IMPURE    "res/RubbleSymbolDraw.bmp"
+SiteDraw                   BITMAP  FIXED IMPURE    "res/SiteDraw.bmp"
+SpiralStairDraw            BITMAP  FIXED IMPURE    "res/SpiralStairDraw.bmp"
+LineSymbolDraw             BITMAP  FIXED IMPURE    "res/LineSymbolDraw.bmp"
+Offset2Side                BITMAP  FIXED IMPURE    "res/Offset2Side.bmp"
+ExtendLine                 BITMAP  FIXED IMPURE    "res/ExtendLine.bmp"
+GroundSymbolDraw           BITMAP  FIXED IMPURE    "res/GroundSymbolDraw.bmp"
+DimUnion                   BITMAP  FIXED IMPURE    "res/DimUnion.bmp"
+DoorElevDraw               BITMAP  FIXED IMPURE    "res/DoorElevDraw.bmp"
+ElevRemove                 BITMAP  FIXED IMPURE    "res/ElevRemove.bmp"
+DimArcDraw                 BITMAP  FIXED IMPURE    "res/DimArcDraw.bmp"
+DimensionAlign             BITMAP  FIXED IMPURE    "res/DimensionAlign.bmp"
+DimHome                    BITMAP  FIXED IMPURE    "res/DimHome.bmp"
+ColumnElevDraw             BITMAP  FIXED IMPURE    "res/ColumnElevDraw.bmp"
+Coord2Text                 BITMAP  FIXED IMPURE    "res/Coord2Text.bmp"
+BizLib                     BITMAP  FIXED IMPURE    "res/BizLib.bmp"
+CenterDraw                 BITMAP  FIXED IMPURE    "res/CenterDraw.bmp"
+CloseAllDocs               BITMAP  FIXED IMPURE    "res/CloseAllDocs.bmp"
+AreaStretch                BITMAP  FIXED IMPURE    "res/AreaStretch.bmp"
+BoxTextDraw                BITMAP  FIXED IMPURE    "res/BoxTextDraw.bmp"
+AreaPy                     BITMAP  FIXED IMPURE    "res/AreaPy.bmp"
+MultiLengthen              BITMAP  FIXED IMPURE    "res/MultiLengthen.bmp"
+LayerTest                  BITMAP  FIXED IMPURE    "res/LayerTest.bmp"
+LayerMerge                 BITMAP  FIXED IMPURE    "res/LayerMerge.bmp"
+
+#endif    // Korean resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

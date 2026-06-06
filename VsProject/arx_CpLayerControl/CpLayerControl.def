@@ -1,0 +1,10 @@
+; CpLayerControl.def : Declares the module parameters for the DLL.
+
+LIBRARY      "CpLayerConv"
+;DESCRIPTION  'CpLayerConv Windows Dynamic Link Library'
+
+EXPORTS
+    acrxEntryPoint
+    ;_SetacrxPtp
+    acrxGetApiVersion
+	LayerConv

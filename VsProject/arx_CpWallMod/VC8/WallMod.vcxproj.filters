@@ -1,0 +1,151 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{c26c6ba2-02d8-49d0-93cb-fbec74b76bce}</UniqueIdentifier>
+      <Extensions>cpp;c;cxx;rc;def;r;odl;hpj;bat;for;f90</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{118439d2-4d71-4df8-85af-9a4f9f9b407f}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;fi;fd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{efe88419-19b5-48a4-9420-f0f68bafb0e2}</UniqueIdentifier>
+      <Extensions>ico;cur;bmp;dlg;rc2;rct;bin;cnt;rtf;gif;jpg;jpeg;jpe</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\Arx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CadFunc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CallDlgFunc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\explodePolylineForWall.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\FuncDef.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\isEnt.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\isEntLayer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\STDAFX.CPP">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\WallModDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\wmod.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\wmodClass.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\WotDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\arx.def">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\RES\bitmap1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\cap.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\info2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\l.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\method1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\method2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\method3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\method4.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\method5.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\method6.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\method7.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\method8.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\MFCTemplate.RC2">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\plus.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\tee.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\wot1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\RES\wot2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="..\Arx.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\CadFunc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CallDlgFunc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\explodePolylineForWall.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\isEnt.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\isEntLayer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Stdafx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\WallModDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\wmod.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\wmodClass.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\WotDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

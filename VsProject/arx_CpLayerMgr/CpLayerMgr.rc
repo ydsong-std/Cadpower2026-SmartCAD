@@ -1,0 +1,280 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#pragma code_page(1252)\r\n"
+    "#endif\r\n"
+    "#include ""res\\CpLayerMgr.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""l.kor\\afxres.rc""          // Standard components\r\n"
+    "#endif\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_DIALOG1 DIALOG  0, 0, 102, 249
+STYLE DS_SETFONT | WS_POPUP | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "Layer Manager"
+FONT 9, "굴림"
+BEGIN
+    CONTROL         "List1",IDC_LIST1,"SysListView32",LVS_REPORT | LVS_SHOWSELALWAYS | LVS_OWNERDRAWFIXED | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,1,16,100,216
+    PUSHBUTTON      "",IDC_BUTTON_NEW,1,1,12,14,BS_BITMAP
+    PUSHBUTTON      "",IDC_BUTTON_DELETE,13,1,12,14,BS_BITMAP
+    PUSHBUTTON      "",IDC_BUTTON_CURRENT,25,1,12,14,BS_BITMAP
+    PUSHBUTTON      "",IDC_BUTTON_OFF,37,1,12,14,BS_BITMAP
+    PUSHBUTTON      "",IDC_BUTTON_FROZEN,49,1,12,14,BS_BITMAP
+    PUSHBUTTON      "",IDC_BUTTON_LOCK,61,1,12,14,BS_BITMAP
+    DEFPUSHBUTTON   "Exit",IDOK,70,235,30,14,NOT WS_VISIBLE | NOT WS_TABSTOP
+    PUSHBUTTON      "",IDC_BUTTON_CHANGE,73,1,12,14,BS_BITMAP
+    PUSHBUTTON      "",IDC_BUTTON_OFFSET,85,1,12,14,BS_BITMAP
+END
+
+IDD_DIALOG2 DIALOGEX 0, 0, 73, 203
+STYLE DS_SETFONT | WS_POPUP | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "Layer Select"
+FONT 9, "굴림", 0, 0, 0x0
+BEGIN
+    LISTBOX         IDC_LIST2,3,3,67,180,LBS_SORT | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    DEFPUSHBUTTON   "OK",IDOK,3,186,34,14
+    PUSHBUTTON      "Cancel",IDCANCEL,37,186,32,14
+END
+
+IDD_LAYER_LIST DIALOG  0, 0, 91, 146
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "레이어 선택"
+FONT 9, "굴림"
+BEGIN
+    CONTROL         "List1",IDC_LAYERLIST,"SysListView32",LVS_REPORT | LVS_SINGLESEL | LVS_SHOWSELALWAYS | LVS_SORTASCENDING | LVS_NOCOLUMNHEADER | WS_BORDER | WS_TABSTOP,3,3,85,123
+    PUSHBUTTON      "개체 선택",IDC_ENTITY_SEL,3,129,11,14,BS_BITMAP
+    PUSHBUTTON      "",IDC_ENTITY_UNSEL,15,129,11,14,BS_BITMAP
+    PUSHBUTTON      "",IDC_ENTITY_SEL_ALL,27,129,11,14,BS_BITMAP
+    PUSHBUTTON      "",IDC_ENTITY_UNSEL_ALL,39,129,11,14,BS_BITMAP
+    DEFPUSHBUTTON   "&OK",IDOK,54,129,34,14
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_DIALOG1, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 95
+        TOPMARGIN, 7
+    END
+
+    IDD_DIALOG2, DIALOG
+    BEGIN
+        LEFTMARGIN, 3
+        RIGHTMARGIN, 70
+        TOPMARGIN, 3
+        BOTTOMMARGIN, 200
+    END
+
+    IDD_LAYER_LIST, DIALOG
+    BEGIN
+        LEFTMARGIN, 3
+        RIGHTMARGIN, 88
+        TOPMARGIN, 3
+        BOTTOMMARGIN, 143
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Toolbar
+//
+
+IDR_LISTMENUBMP TOOLBAR  16, 16
+BEGIN
+    BUTTON      ID_EDIT_CUT
+    BUTTON      ID_EDIT_COPY
+    BUTTON      ID_EDIT_PASTE
+    BUTTON      ID_EDIT_UNDO
+    BUTTON      ID_GFX_SORTASC
+    BUTTON      ID_GFX_SORTDESC
+    BUTTON      ID_LAYERON
+    BUTTON      ID_LAYEROFF
+    BUTTON      ID_LAYERONALL
+    BUTTON      ID_LAYEROFFALL
+    BUTTON      ID_LAYER_FROZEN
+    BUTTON      ID_LAYER_THOW
+    BUTTON      ID_LAYER_FROZEN_ALL
+    BUTTON      ID_LAYER_THOW_ALL
+    BUTTON      ID_LAYER_LOCK
+    BUTTON      ID_LAYER_UNLOCK
+    BUTTON      ID_LAYER_LOCK_ALL
+    BUTTON      ID_LAYER_UNLOCK_ALL
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDR_LISTMENUBMP         BITMAP                  "res\\listmenu.bmp"
+IDB_DELETE              BITMAP                  "res\\delete.bmp"
+IDB_INSERT              BITMAP                  "res\\insert.bmp"
+IDB_LAYERIMAGE          BITMAP                  "res\\LayerImage.bmp"
+IDB_LAYER_OFF           BITMAP                  "res\\layeroff.bmp"
+IDB_LAYER_LOCK          BITMAP                  "res\\layerlock.bmp"
+IDB_LAYER_FROZEN        BITMAP                  "res\\layerfrozen.bmp"
+IDB_LAYER_CURRENT       BITMAP                  "res\\layercurrent.bmp"
+IDB_LAYER_CUR           BITMAP                  "res\\LayerCurr.bmp"
+IDB_LAYER_OFFSET        BITMAP                  "res\\layeroffset.bmp"
+IDB_LAYER_CHANGE        BITMAP                  "res\\layerchange.bmp"
+IDB_ENTITY_UNSELECT_ALL BITMAP                  "res\\entunSelAll.bmp"
+IDB_ENTITY_UNSELECT     BITMAP                  "res\\EntUnSel.bmp"
+IDB_ENTITY_SELECT_ALL   BITMAP                  "res\\entselAll.bmp"
+IDB_ENTITY_SELECT       BITMAP                  "res\\EntSel.bmp"
+IDB_STATEICONS          BITMAP                  "res\\stateicon0.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_MENU1 MENU 
+BEGIN
+    POPUP "LayerOff"
+    BEGIN
+        MENUITEM "Layer OFF",                   ID_LAYER_OFF
+        MENUITEM "Layer ALL OFF except THIS ",  ID_LAYER_ALLOFF
+    END
+    POPUP "LayerFrozen"
+    BEGIN
+        MENUITEM "Layer FROZEN",                ID_LAYER_FROZEN
+        MENUITEM "Layer ALL FROZEN except THIS", ID_MENUITEM32791
+    END
+    POPUP "LayerLock"
+    BEGIN
+        MENUITEM "Layer LOCK",                  ID_LAYER_LOCK
+        MENUITEM "Layer ALL LOCK except THIS",  ID_LAYER_ALLLOCK
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 9,5,0,15
+ PRODUCTVERSION 10,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041204b0"
+        BEGIN
+            VALUE "Comments", "by Lado"
+            VALUE "CompanyName", "NCP co., Ltd"
+            VALUE "FileDescription", "CpLayerMgr ARX"
+            VALUE "FileVersion", "9, 5, 0, 15"
+            VALUE "InternalName", "CpLayerMgr"
+            VALUE "LegalCopyright", "Copyright (R) 2002"
+            VALUE "OriginalFilename", "CpLayerMgr.irx"
+            VALUE "ProductName", "Cadpower 2026"
+            VALUE "ProductVersion", "10, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x412, 1200
+    END
+END
+
+#endif    // 한국어 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE 9, 1
+#pragma code_page(1252)
+#endif
+#include "res\CpLayerMgr.rc2"  // non-Microsoft Visual C++ edited resources
+#include "l.kor\afxres.rc"          // Standard components
+#endif
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

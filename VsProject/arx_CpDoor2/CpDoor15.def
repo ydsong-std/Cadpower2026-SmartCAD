@@ -1,0 +1,10 @@
+;DESCRIPTION 'ARX Modal Dialog Application'
+LIBRARY     CpDoor2
+; (C) Copyright 1998 by Autodesk, Inc.
+
+EXPORTS
+		acrxEntryPoint		PRIVATE
+		acrxGetApiVersion	PRIVATE
+
+	DoorElevDraw
+	DoorSectionDraw

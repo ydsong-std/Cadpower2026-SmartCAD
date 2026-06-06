@@ -1,0 +1,8 @@
+
+LIBRARY      "CpBizLib"
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+
+	BizLib

@@ -1,0 +1,337 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{ae55959d-eec6-45c4-a3ee-9b94594a89ad}</UniqueIdentifier>
+      <Extensions>cpp;c;cxx;rc;def;r;odl;idl;hpj;bat</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{9c856d9c-5646-41c0-b864-f35166b1cfd8}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl</Extensions>
+    </Filter>
+    <Filter Include="msxml">
+      <UniqueIdentifier>{5cb220fd-293f-4643-aa41-a11b9fbdfea1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{f8d66f7f-44e8-4e57-a2de-cd22ec3c0680}</UniqueIdentifier>
+      <Extensions>ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\ApplyFuncDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CmdSetDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ConfigDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\DbApplyFunc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\DocData.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\DwgImage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\DwgViewDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\FECFileDialog.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ImageButton.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\InputNameDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\PlotBase.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\PlotData.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\PlotSettingDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\PowerPlot.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\PowerPlotCommands.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ProcessDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\PwrPlotDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ReportCtrl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\rxdebug.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SimpleLog.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SplitterControl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\StdAfx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\msxml\DOMXML.cpp">
+      <Filter>msxml</Filter>
+    </ClCompile>
+    <ClCompile Include="..\msxml\InterfaceWrapper.cpp">
+      <Filter>msxml</Filter>
+    </ClCompile>
+    <ClCompile Include="..\msxml\SAXXML.cpp">
+      <Filter>msxml</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\PowerPlot.def">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\res\addfile.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\addfiles.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\background.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\bitmap1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\Blue_02.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\Blue_02.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\..\..\..\..\아이콘\Arrow_Ico\Arrow_Ico\Blue_03.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\Blue_03.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\Blue_03.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\bmp00001.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\button_d.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\clean.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\cmd.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\cmd.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\config.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\del.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\del_tree.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\delitem.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\delitemall.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\deltree.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\doplot.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\folder_c.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\folder_o.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\ico131.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\ico239.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\icon1.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\invert.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\invert.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\ncmd1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\nfolder.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\noImg.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\none.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\nprint.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\OpenedDwg.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\opensel.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\pause.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\pitem.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\play.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\PowerPlot.rc2">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\pset.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\PwrPlot.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\root.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\Select.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\set_plot.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\setplot.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\SetPlotView.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stop.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\UnSelect.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="..\PowerPlot.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\AdskDMgr.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ApplyFuncDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CmdSetDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ConfigDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\DbApplyFunc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\DocData.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\DwgImage.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\DwgViewDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\FECFileDialog.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ImageButton.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\InputNameDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\PlotBase.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\PlotData.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\PlotSettingDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ProcessDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\PwrPlotDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ReportCtrl.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\rxdebug.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SimpleLog.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SplitterControl.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\StdAfx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\StdArx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\msxml\DOMXML.h">
+      <Filter>msxml</Filter>
+    </ClInclude>
+    <ClInclude Include="..\msxml\InterfaceWrapper.h">
+      <Filter>msxml</Filter>
+    </ClInclude>
+    <ClInclude Include="..\msxml\InterfaceWrapperTools.h">
+      <Filter>msxml</Filter>
+    </ClInclude>
+    <ClInclude Include="..\msxml\msxml2.h">
+      <Filter>msxml</Filter>
+    </ClInclude>
+    <ClInclude Include="..\msxml\SAXXML.h">
+      <Filter>msxml</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

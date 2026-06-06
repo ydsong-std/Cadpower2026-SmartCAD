@@ -1,0 +1,149 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+EXPLORER                BITMAP                  "res\\explorer.bmp"
+CPLOGO                  BITMAP                  "res\\CpLogo.bmp"
+#if defined(APSTUDIO_INVOKED) || !defined(REG_APP_2)
+DDSTARTL                BITMAP                  "res\\DDSL1.bmp"
+#endif
+#if defined(APSTUDIO_INVOKED) || defined(REG_APP_2)
+#if defined(APSTUDIO_INVOKED)
+DDSTARTL$(REG_APP_2)    BITMAP                  "res\\DDSL2.bmp"
+#else
+DDSTARTL                BITMAP                  "res\\DDSL2.bmp"
+#endif
+#endif
+#if defined(APSTUDIO_INVOKED) || !defined(REG_APP_2)
+ABOUTCP                 BITMAP                  "res\\AboutCp1.bmp"
+#endif
+#if defined(APSTUDIO_INVOKED) || defined(REG_APP_2)
+#if defined(APSTUDIO_INVOKED)
+ABOUTCP$(REG_APP_2)     BITMAP                  "res\\AboutCp2.bmp"
+#else
+ABOUTCP                 BITMAP                  "res\\AboutCp2.bmp"
+#endif
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 11,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x40004L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041204b0"
+        BEGIN
+            VALUE "Comments", "by Lado"
+            VALUE "CompanyName", "(주)코스펙"
+            VALUE "FileDescription", "CpResource"
+            VALUE "FileVersion", "1, 0, 0, 1"
+            VALUE "InternalName", "CpResource"
+            VALUE "LegalCopyright", "Copyright ⓒ 2002"
+            VALUE "OriginalFilename", "CpResource.dll"
+            VALUE "ProductName", "Cadpower 2026"
+            VALUE "ProductVersion", "11, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x412, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+#if defined(APSTUDIO_INVOKED) || !defined(REG_APP_2)
+APPICON                 ICON                    "res\\AppIcon1.ico"
+#endif
+#if defined(APSTUDIO_INVOKED) || defined(REG_APP_2)
+#if defined(APSTUDIO_INVOKED)
+APPICON$(REG_APP_2)     ICON                    "res\\AppIcon2.ico"
+#else
+APPICON                 ICON                    "res\\AppIcon2.ico"
+#endif
+#endif
+#endif    // 한국어 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

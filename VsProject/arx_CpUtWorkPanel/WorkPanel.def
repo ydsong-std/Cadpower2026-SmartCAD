@@ -1,0 +1,8 @@
+
+LIBRARY      "CpUtWorkPanel"
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+
+	WorkPanel

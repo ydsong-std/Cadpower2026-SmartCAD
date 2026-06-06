@@ -1,0 +1,8 @@
+; Default.def : Declares the module parameters for the DLL.
+
+LIBRARY      "CmdCounter"
+;DESCRIPTION  'Default Windows Dynamic Link Library'
+
+EXPORTS
+			acrxEntryPoint
+            acrxGetApiVersion

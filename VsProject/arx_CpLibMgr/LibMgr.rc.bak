@@ -1,0 +1,229 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#include ""res\\LibMgr.rc2"" // non-Microsoft Visual C++ edited resources\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,16
+ PRODUCTVERSION 10,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "Comments", "by Lado"
+            VALUE "CompanyName", "주식회사 엔씨피"
+            VALUE "FileDescription", "LibMgr ObjectARX application"
+            VALUE "FileVersion", "1, 0, 0, 16"
+            VALUE "InternalName", "LibMgr"
+            VALUE "LegalCopyright", "Copyright 2002"
+            VALUE "OriginalFilename", "CpLibMgr.arx"
+            VALUE "ProductName", "Cadpower 2022"
+            VALUE "ProductVersion", "10, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_DIALOG_LIBMGR DIALOGEX 0, 0, 595, 308
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Library Manager"
+FONT 9, "굴림", 0, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,453,287,58,13
+    PUSHBUTTON      "Cancel",IDCANCEL,524,287,58,13
+    CONTROL         "Button1",IDC_BUTTON_PATH,"Button",BS_OWNERDRAW | WS_TABSTOP,8,6,142,12,WS_EX_CLIENTEDGE
+    CONTROL         "Tree1",IDC_TREE_DIR,"SysTreeView32",TVS_HASBUTTONS | TVS_HASLINES | TVS_DISABLEDRAGDROP | TVS_SHOWSELALWAYS | WS_BORDER | WS_HSCROLL | WS_TABSTOP,8,24,142,225
+    CONTROL         "",IDC_FRAME,"Static",SS_BLACKFRAME | NOT WS_VISIBLE,158,6,280,228
+    COMBOBOX        IDC_COMBO_VIEW,54,254,94,54,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_DETAIL,54,271,94,54,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_TITLEMODE,54,288,94,69,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_LAYER,487,137,94,96,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "ByLayer",IDC_BUTTON_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,487,156,93,12
+    EDITTEXT        IDC_EDIT_SCALEX,502,174,32,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_SCALEY,548,174,32,12,ES_AUTOHSCROLL
+    CONTROL         "회전각 ",IDC_CHECK_DIRECT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,456,211,38,11
+    EDITTEXT        IDC_EDIT_ANGLE,497,211,29,12,ES_AUTOHSCROLL
+    CONTROL         "벽속 삽입",IDC_CHECK_INTOWALL,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,533,211,48,11
+    EDITTEXT        IDC_EDIT_TONAME,509,229,71,12,ES_AUTOHSCROLL
+    CONTROL         "좌표점 입력",IDC_CHECK_RELPOINT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,456,248,47,11
+    EDITTEXT        IDC_EDIT_RELPOINT,456,262,124,12,ES_AUTOHSCROLL
+    LTEXT           "",IDC_STATIC,158,234,280,16,0,WS_EX_STATICEDGE
+    CONTROL         "2 X 2",IDC_RADIO_LISTMODE1,"Button",BS_AUTORADIOBUTTON | BS_PUSHLIKE | WS_GROUP,160,236,93,13,WS_EX_STATICEDGE
+    CONTROL         "3 X 3",IDC_RADIO_LISTMODE2,"Button",BS_AUTORADIOBUTTON | BS_PUSHLIKE,252,236,93,13,WS_EX_STATICEDGE
+    CONTROL         "4 X 4",IDC_RADIO_LISTMODE3,"Button",BS_AUTORADIOBUTTON | BS_PUSHLIKE,344,236,93,13,WS_EX_STATICEDGE
+    CONTROL         "List1",IDC_LIST_BLOCK,"SysListView32",LVS_SINGLESEL | LVS_SHOWSELALWAYS | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,158,254,280,47
+    GROUPBOX        "삽입 옵션",IDC_STATIC,445,123,143,158
+    LTEXT           "축   척",IDC_STATIC,457,173,23,13,SS_CENTERIMAGE
+    LTEXT           "도면층",IDC_STATIC,457,137,26,13,SS_CENTERIMAGE
+    LTEXT           "색   상",IDC_STATIC,457,156,26,13,SS_CENTERIMAGE
+    CONTROL         "List1",IDC_LIST_XRECORD,"SysListView32",LVS_REPORT | WS_DISABLED | WS_BORDER | WS_TABSTOP,445,6,142,110
+    CTEXT           "X",IDC_STATIC,537,174,8,13,SS_CENTERIMAGE
+    LTEXT           "시 점",IDC_STATIC,19,254,24,13,SS_CENTERIMAGE
+    LTEXT           "상세 설정",IDC_STATIC,12,271,35,13,SS_CENTERIMAGE
+    CTEXT           "등록되지 않은 도면입니다.",IDC_STATIC_NOREG,464,69,108,15,SS_CENTERIMAGE
+    LTEXT           "삽입후 블록명",IDC_STATIC,456,230,45,11,SS_CENTERIMAGE
+    LTEXT           "제목 보기",IDC_STATIC,13,288,35,13,SS_CENTERIMAGE
+    EDITTEXT        IDC_EDIT_SPECX,502,97,32,12,ES_AUTOHSCROLL | NOT WS_VISIBLE | WS_DISABLED
+    EDITTEXT        IDC_EDIT_SPECY,548,97,32,12,ES_AUTOHSCROLL | NOT WS_VISIBLE | WS_DISABLED
+    CTEXT           "X",IDC_STATIC,537,97,8,13,SS_CENTERIMAGE | NOT WS_VISIBLE | WS_DISABLED
+    CONTROL         "크기지정",IDC_CHECK_SPEC,"Button",BS_AUTOCHECKBOX | NOT WS_VISIBLE | WS_DISABLED | WS_TABSTOP,456,97,38,12
+    CONTROL         "화면상에 축적지정",IDC_CHECK_RATIO_BATCH,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,456,193,69,10
+    CONTROL         "단일 축적",IDC_CHECK_SCALE_BATCH,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,536,194,46,10
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_DIALOG_LIBMGR, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 588
+        TOPMARGIN, 7
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog Info
+//
+
+IDD_DIALOG_LIBMGR DLGINIT
+BEGIN
+    IDC_COMBO_TITLEMODE, 0x403, 16, 0
+0xc4c6, 0xcfc0, 0xedb8, 0xb8c0, 0xceb7, 0xba20, 0xb1b8, 0x00e2, 
+    IDC_COMBO_TITLEMODE, 0x403, 16, 0
+0xf3bb, 0xbcbc, 0xa4c1, 0xb8ba, 0xceb7, 0xba20, 0xb1b8, 0x00e2, 
+    0
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_TREEIMAGE           BITMAP                  "res\\TreeImage.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDI_EMPTY               ICON                    "res\\ico00001.ico"
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// AFX_DIALOG_LAYOUT
+//
+
+IDD_DIALOG_LIBMGR AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDS_PROJNAME            "LibMgr"
+    IDS_INIFILE             "CpBlockData.info"
+END
+
+#endif    // 한국어 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#include "res\LibMgr.rc2" // non-Microsoft Visual C++ edited resources
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

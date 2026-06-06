@@ -1,0 +1,281 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 18, 1\r\n"
+    "#pragma code_page(949)\r\n"
+    "#endif //_WIN32\r\n"
+    "#include ""res\\CpRename.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""l.kor\\afxres.rc""          // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\CpRename.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ABOUTBOX DIALOG  0, 0, 235, 55
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "CpRename 정보"
+FONT 9, "굴림"
+BEGIN
+    ICON            IDR_MAINFRAME,IDC_STATIC,11,17,20,20
+    LTEXT           "CpRename 버전 1.0",IDC_STATIC,40,10,119,8,SS_NOPREFIX
+    LTEXT           "Copyright (C) 2005",IDC_STATIC,40,25,119,8
+    DEFPUSHBUTTON   "확인",IDOK,178,7,50,14,WS_GROUP
+END
+
+IDD_CPRENAME_DIALOG DIALOGEX 0, 0, 393, 318
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "파일 및 폴더명 일괄 변경"
+FONT 9, "굴림", 0, 0, 0x0
+BEGIN
+    COMBOBOX        IDC_CP_SETLIST,47,22,69,69,CBS_DROPDOWN | WS_VSCROLL | 
+                    WS_TABSTOP
+    PUSHBUTTON      "저장하기 △",IDC_CP_SAVE,118,21,45,14
+    COMBOBOX        IDC_CP_FILENAME,47,67,88,69,CBS_DROPDOWN | WS_VSCROLL | 
+                    WS_TABSTOP
+    PUSHBUTTON      "▷",IDC_CP_SELFNAME,136,67,11,12
+    COMBOBOX        IDC_CP_FINDSTR,220,27,67,69,CBS_DROPDOWN | WS_VSCROLL | 
+                    WS_TABSTOP
+    COMBOBOX        IDC_CP_REPLACESTR,220,43,66,69,CBS_DROPDOWN | WS_VSCROLL | 
+                    WS_TABSTOP
+    CONTROL         "대/소문자 구분",IDC_CP_LUCASE,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,178,63,106,12
+    COMBOBOX        IDC_CP_SNUM,344,25,31,69,CBS_DROPDOWN | WS_VSCROLL | 
+                    WS_TABSTOP
+    COMBOBOX        IDC_CP_INCNUM,344,39,31,69,CBS_DROPDOWN | WS_VSCROLL | 
+                    WS_TABSTOP
+    CONTROL         "자동 자릿수",IDC_CP_AUTONUM,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,306,59,66,9
+    COMBOBOX        IDC_CP_DIGIT,344,71,31,69,CBS_DROPDOWN | WS_VSCROLL | 
+                    WS_TABSTOP
+    CONTROL         "폴더명 변경(&F)",IDC_CP_FOLDER,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,7,104,70,12
+    PUSHBUTTON      "파일추가",IDC_CP_ADDFILE,80,103,52,14
+    PUSHBUTTON      "폴더추가",IDC_CP_ADDFOLDER,136,103,52,14
+    PUSHBUTTON      "위로↑",IDC_CP_UP,219,103,52,14
+    PUSHBUTTON      "아래로↓",IDC_CP_DOWN,273,103,52,14
+    PUSHBUTTON      "직접 편집(&E)",IDC_CP_EDIT,332,103,52,14
+    CONTROL         "",IDC_CP_FLIST,"SysListView32",LVS_REPORT | 
+                    LVS_SHOWSELALWAYS | LVS_SORTASCENDING | LVS_ALIGNLEFT | 
+                    WS_BORDER | WS_TABSTOP,7,122,377,163
+    DEFPUSHBUTTON   "변경",IDC_CP_RENAME,19,292,56,14
+    PUSHBUTTON      "실행취소",IDC_CP_UNDO,77,292,56,14
+    PUSHBUTTON      "결과보고서",IDC_CP_REPORT,135,292,56,14
+    PUSHBUTTON      "닫기",IDCANCEL,319,292,56,14
+    PUSHBUTTON      "도움말",IDC_CP_HELP,222,292,56,14,NOT WS_VISIBLE
+    LTEXT           "파일명 :",IDC_STATIC,13,69,28,9
+    GROUPBOX        "파일명 설정",IDC_STATIC,7,54,163,38
+    GROUPBOX        "바꾸기",IDC_STATIC,172,7,121,85
+    LTEXT           "찾을내용 :",IDC_STATIC,178,29,40,9
+    LTEXT           "바꿀내용 :",IDC_STATIC,178,45,40,9
+    LTEXT           "자릿수 :",IDC_STATIC,306,73,31,9
+    LTEXT           "증가값 :",IDC_STATIC,306,41,31,9
+    LTEXT           "시작값 :",IDC_STATIC,306,25,31,9
+    GROUPBOX        "자동 번호",IDC_STATIC,295,7,90,85
+    GROUPBOX        "설정값 목록",IDC_STATIC,7,7,163,42
+    LTEXT           "이름 (&T):",IDC_STATIC,14,23,29,9
+END
+
+IDD_DIALOG1 DIALOG  0, 0, 191, 193
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "직접편집"
+FONT 9, "굴림"
+BEGIN
+    EDITTEXT        IDC_EDIT1,7,7,177,158,ES_MULTILINE | ES_AUTOVSCROLL | 
+                    ES_AUTOHSCROLL | ES_WANTRETURN
+    DEFPUSHBUTTON   "적용",IDOK,42,172,50,14
+    PUSHBUTTON      "취소",IDCANCEL,98,172,50,14
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041204B0"
+        BEGIN
+            VALUE "FileDescription", "CpRename MFC 응용 프로그램"
+            VALUE "FileVersion", "1, 0, 0, 1"
+            VALUE "InternalName", "CpRename"
+            VALUE "LegalCopyright", "Copyright (C) 2005"
+            VALUE "OriginalFilename", "CpRename.EXE"
+            VALUE "ProductName", "CpRename 응용 프로그램"
+            VALUE "ProductVersion", "1, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x412, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_ABOUTBOX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 228
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 48
+    END
+
+    IDD_CPRENAME_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 385
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 306
+    END
+
+    IDD_DIALOG1, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 184
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 186
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_MENU1 MENU 
+BEGIN
+    POPUP "옵션"
+    BEGIN
+        MENUITEM "<N>      파일명",             ID_FILENAME
+        MENUITEM "<N#-#> 파일명 범위",          ID_FILENAME_RANGE
+        MENUITEM SEPARATOR
+        MENUITEM "<YMD> 날짜",                  ID_FILENAME_DATE
+        MENUITEM "<HMS> 시간",                  ID_FILENAME_TIME
+        MENUITEM SEPARATOR
+        MENUITEM "<C>     자동번호",            ID_FILENAME_AUTONUM
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDS_ABOUTBOX            "CpRename 정보(&A)..."
+END
+
+#endif    // 한국어 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE 18, 1
+#pragma code_page(949)
+#endif //_WIN32
+#include "res\CpRename.rc2"  // non-Microsoft Visual C++ edited resources
+#include "l.kor\afxres.rc"          // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

@@ -1,0 +1,13 @@
+; Arx.def : Declares the module parameters for the DLL.
+
+LIBRARY      "CpWallMod"
+;DESCRIPTION  'Arx Windows Dynamic Link Library'
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+    ; Explicit exports can go here
+
+	WallModify1
+	WallModify2
+	WallOpenTrim2

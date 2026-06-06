@@ -1,0 +1,12 @@
+; CpTextConv.def : Declares the module parameters for the DLL.
+
+LIBRARY      "CpTextConv"
+;DESCRIPTION  'CpTextConv Windows Dynamic Link Library'
+
+EXPORTS
+    acrxEntryPoint
+    ;_SetacrxPtp
+    acrxGetApiVersion
+
+	TextConv
+	CpTextConvPurge

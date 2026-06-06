@@ -1,0 +1,32 @@
+﻿  bio.c
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\j2k\bio.c(40): warning C4244: 'return': '__int64'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  cio.c
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\j2k\cio.c(40): warning C4244: 'return': '__int64'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\j2k\cio.c(47): warning C4244: 'return': '__int64'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\j2k\cio.c(61): warning C4244: 'return': '__int64'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  dwt.c
+  fix.c
+  int.c
+  j2k.c
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\j2k\j2k.c(233): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.16299.0\ucrt\stdio.h(1772): note: 'sprintf' 선언을 참조하십시오.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\j2k\j2k.c(574): warning C4244: '함수': '__int64'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  mct.c
+  mqc.c
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\j2k\mqc.c(154): warning C4244: 'return': '__int64'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  pi.c
+  t1.c
+  t2.c
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\j2k\t2.c(150): warning C4244: 'return': '__int64'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\j2k\t2.c(180): warning C4244: '함수': '__int64'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\j2k\t2.c(185): warning C4244: 'return': '__int64'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\j2k\t2.c(277): warning C4244: 'return': '__int64'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\j2k\t2.c(287): warning C4244: '함수': '__int64'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\j2k\t2.c(291): warning C4244: 'return': '__int64'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\j2k\t2.c(300): warning C4244: '함수': '__int64'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+c:\caddev\work_source\cp2019_src_lt_work\vsproject\lib_cximgae\cximage599c_full\j2k\t2.c(303): warning C4244: 'return': '__int64'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  tcd.c
+  tgt.c
+  코드를 생성하고 있습니다...
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Professional\Common7\IDE\VC\VCTargets\Microsoft.CppBuild.targets(1375,5): warning MSB8012: TargetPath(C:\CADDEV\WORK_SOURCE\CP2019_SRC_LT_WORK\VsProject\lib_CxImgae\cximage599c_full\x64\Release\j2k.lib)이(가) Library의 OutputFile 속성 값(C:\CADDEV\WORK_SOURCE\CP2019_SRC_LT_WORK\VsProject\lib_CxImgae\cximage599c_full\j2k\x64_Release\j2k.lib)과 일치하지 않습니다. 이로 인해 프로젝트가 잘못 빌드될 수 있습니다. 이를 수정하려면 $(OutDir), $(TargetName) 및 $(TargetExt) 속성 값이 %(Lib.OutputFile)에 지정된 값과 일치해야 합니다.
+  j2k.vcxproj -> C:\CADDEV\WORK_SOURCE\CP2019_SRC_LT_WORK\VsProject\lib_CxImgae\cximage599c_full\x64\Release\j2k.lib

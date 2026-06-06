@@ -1,0 +1,52 @@
+BLEVEL:dialog{
+    label="레벨 심볼 그리기";
+    :column{
+         :row{
+              :image_button{
+                   key="I1";
+                   width=14;
+                   height=5;
+                   fixed_width=true;
+                   fixed_height=true;
+                   color=0;
+              }
+              :image_button{
+                   key="I2";
+                   width=14;
+                   height=5;
+                   fixed_width=true;
+                   fixed_height=true;
+                   color=0;
+              }
+              :image_button{
+                   key="I3";
+                   width=14;
+                   height=5;
+                   fixed_width=true;
+                   fixed_height=true;
+                   color=0;
+              }
+              :image_button{
+                   key="I4";
+                   width=14;
+                   height=5;
+                   fixed_width=true;
+                   fixed_height=true;
+                   color=0;
+              }
+         }
+         :row{
+              :edit_box{
+                   label="문자 크기 : ";
+                   key="HEIGHT";
+                   edit_width=6;
+                   edit_limit=6;
+              }
+              :text{
+                   label="                               ";
+              }
+         }
+    }
+    ok_cancel;
+}
+

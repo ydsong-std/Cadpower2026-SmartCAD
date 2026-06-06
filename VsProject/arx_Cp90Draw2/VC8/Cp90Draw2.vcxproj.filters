@@ -1,0 +1,415 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{b059ebf5-247e-4fa0-9520-f4e0ede8aa80}</UniqueIdentifier>
+      <Extensions>cpp;c;cxx;rc;def;r;odl;idl;hpj;bat</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{49e9fcd8-5aed-4df2-98a5-3910cc64064f}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{ff9636c0-ca59-493d-890e-1de1cb35f1f2}</UniqueIdentifier>
+      <Extensions>ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\Area.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Cod.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ColumnCFG.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ColumnDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ColumnDrawProc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ColumnLayerDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ColumnSetDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ColumnTypeDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CommonClass.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Cp90Draw2.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\DrawFunc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\JComboBox.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ListCtrlEx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ParkingDrawDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ParkingDrawProc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ParkingDrawType.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ParkingLayerDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ParkingSettingDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ParkingTypeDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\rxdebug.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SiteDraw.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SiteDrawCFG.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SiteDrawDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SiteLayerDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\StairCFG.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\StairConfigDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\StairLayerDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\StairPlanDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\StairTypeDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Std.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\StdAfx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\SXButton.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Utility.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\Cp90Draw2.def">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\res\BEAM.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\BEAMS.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\CIRCBEAM.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\CIRCBEAMS.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\CIRCLE.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\CIRCLES.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\column_layer.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\column_steel.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\Cp90Draw2.rc2">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\parking_a1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\parking_a2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\parking_a3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\parking_a4.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\parking_a5.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\parking_b1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\parking_b2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\parking_layer.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\parking_setting1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\parking_setting2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\RECT.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\RECTBEAM.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\RECTBEAMS.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\RECTS.BMP">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\site_layer.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\site_method1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\site_method2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\site_table1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\site_table2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_detail1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_detail2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_detail3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_detail4.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_detail5.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_detail6.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_elev1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_elev2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_elev3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_elev4.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_handrail1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_handrail2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_landing1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_landing2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_landing3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_landing4.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_layer.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_nonslip1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_nonslip2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_sect1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_sect2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_sect3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_sect4.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_simple1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_simple2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_simple3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_simple4.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_simple5.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_simple6.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_tread1.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_tread2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_tread3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\stair_tread4.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="..\Cp90Draw2.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\Area.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Cod.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ColumnCFG.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ColumnDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ColumnDrawProc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ColumnLayerDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ColumnSetDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ColumnTypeDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CommonClass.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\DrawFunc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\JComboBox.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ListCtrlEx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ParkingDrawDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ParkingDrawProc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ParkingDrawType.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ParkingLayerDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ParkingSettingDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ParkingTypeDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\rxdebug.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SiteDraw.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SiteDrawCFG.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SiteDrawDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SiteLayerDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\StairCFG.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\StairConfigDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\StairLayerDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\StairPlanDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\StairTypeDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Std.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\StdAfx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\StdArx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\SXButton.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Utility.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

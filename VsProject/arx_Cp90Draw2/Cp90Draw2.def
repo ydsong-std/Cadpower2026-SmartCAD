@@ -1,0 +1,10 @@
+
+LIBRARY      "Cp90Draw2"
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+	ColumnDraw
+	ParkingDraw
+	StairPlanDraw
+	SiteDraw

@@ -1,0 +1,11 @@
+; Default.def : Declares the module parameters for the DLL.
+
+LIBRARY      "AttrDlg"
+;DESCRIPTION  'Default Windows Dynamic Link Library'
+
+EXPORTS
+    ; Explicit exports can go here
+    acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+	CallAttrDlg
+	SetAttDef

@@ -1,0 +1,553 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Korean resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#include ""res\\PowerPlot.rc2"" // non-Microsoft Visual C++ edited resources\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "FileDescription", "PowerPlot ObjectARX application"
+            VALUE "FileVersion", "1, 0, 0, 1"
+            VALUE "InternalName", "PowerPlot"
+            VALUE "LegalCopyright", "Copyright 2005"
+            VALUE "OriginalFilename", "PowerPlot.irx"
+            VALUE "ProductName", "PowerPlot Application"
+            VALUE "ProductVersion", "1, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_SET_PLOT            BITMAP                  "res\\pset.bmp"
+IDB_ROOT                BITMAP                  "res\\root.bmp"
+IDB_PLOT_ITEM           BITMAP                  "res\\pitem.bmp"
+IDB_NONE                BITMAP                  "res\\none.bmp"
+IDB_NEW_PSET            BITMAP                  "res\\nprint.bmp"
+IDB_NEW_FOLDER          BITMAP                  "res\\nfolder.bmp"
+IDB_DEL_TREE            BITMAP                  "res\\deltree.bmp"
+IDB_CMD_ITEM            BITMAP                  "res\\cmd.bmp"
+IDB_ADD_FOLDER          BITMAP                  "res\\addfiles.bmp"
+IDB_ADD_FILE            BITMAP                  "res\\addfile.bmp"
+IDB_ADD_CMD             BITMAP                  "res\\ncmd1.bmp"
+IDB_DEL_ITEM            BITMAP                  "res\\delitem.bmp"
+IDB_DEL_ITEM_ALL        BITMAP                  "res\\delitemall.bmp"
+IDB_CLEAN               BITMAP                  "res\\clean.bmp"
+IDB_PLOT                BITMAP                  "res\\doplot.bmp"
+IDB_BUTTON_PAUSE        BITMAP                  "res\\pause.bmp"
+IDB_BUTTON_PLAY         BITMAP                  "res\\play.bmp"
+IDB_BUTTON_STOP         BITMAP                  "res\\stop.bmp"
+IDB_UNSELECT            BITMAP                  "res\\UnSelect.bmp"
+IDB_SELECT              BITMAP                  "res\\Select.bmp"
+IDB_INVERT              BITMAP                  "res\\invert.bmp"
+IDB_BUTTON_DOWN         BITMAP                  "res\\bitmap1.bmp"
+IDB_BUTTON_UP           BITMAP                  "res\\button_d.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_PWRPLOT_DLG DIALOGEX 0, 0, 542, 447
+STYLE DS_SETFONT | DS_3DLOOK | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "자동화 플롯"
+MENU IDR_MENU_MAIN
+FONT 9, "굴림", 0, 0, 0x1
+BEGIN
+    CONTROL         "List1",IDC_PP_FLIST,"SysListView32",LVS_SHOWSELALWAYS | WS_BORDER | WS_TABSTOP,134,26,401,401
+    CONTROL         "",IDC_PP_TREE,"SysTreeView32",TVS_HASBUTTONS | TVS_HASLINES | TVS_EDITLABELS | TVS_SHOWSELALWAYS | TVS_NOSCROLL | WS_BORDER | WS_HSCROLL | WS_TABSTOP,7,27,123,302
+    PUSHBUTTON      "",IDC_PP_ADD_PROJECT,7,8,15,16
+    PUSHBUTTON      "",IDC_PP_ADD_PITEM,23,8,15,16
+    PUSHBUTTON      "",IDC_BUTTON_ADD_FILE,134,8,15,16
+    PUSHBUTTON      "",IDC_BUTTON_ADD_FOLDER,150,8,15,16
+    PUSHBUTTON      "",IDC_BUTTON_SET_PLOT,245,8,15,16
+    CONTROL         "",IDC_PP_THUMBNAIL,"Static",SS_BITMAP | SS_CENTERIMAGE | SS_REALSIZEIMAGE,7,333,120,94,WS_EX_STATICEDGE
+    CONTROL         "",IDC_PP_SPLITBAR,"Static",SS_BLACKFRAME | NOT WS_VISIBLE,129,27,2,302
+    PUSHBUTTON      "",IDC_PP_DEL_TREE,40,8,15,16
+    PUSHBUTTON      "",IDC_BUTTON_REM_SEL,217,8,15,16
+    PUSHBUTTON      "",IDC_BUTTON_OPEN_SELECT,318,8,15,16
+    PUSHBUTTON      "",IDC_BUTTON_CLEAR,336,8,15,16
+    PUSHBUTTON      "",IDC_BUTTON_CMD,352,8,15,16
+    PUSHBUTTON      "",IDC_BUTTON_PLOT,261,8,15,16
+    PUSHBUTTON      "",IDC_BUTTON_CHECK_ITEM,407,8,15,16,NOT WS_VISIBLE
+    PUSHBUTTON      "",IDC_BUTTON_UNCHECK_ITEM,423,8,15,16,NOT WS_VISIBLE
+    PUSHBUTTON      "",IDC_BUTTON_CONFIG,378,8,15,16
+    PUSHBUTTON      "",IDC_BUTTON_INVERT,200,8,15,16
+    PUSHBUTTON      "",IDC_BUTTON_SET_PLOTVIEW,290,8,15,16
+    PUSHBUTTON      "",IDC_BUTTON_ADD_OPENFILE,167,8,15,16
+    PUSHBUTTON      "",IDC_BUTTON_UP_ITEM,446,8,15,16
+    PUSHBUTTON      "",IDC_BUTTON_DOWN_ITEM,462,8,15,16
+END
+
+IDD_PLOTSET_DLG DIALOGEX 0, 0, 357, 217
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "플롯 설정"
+FONT 9, "굴림", 0, 0, 0x1
+BEGIN
+    COMBOBOX        IDC_COMBO_DEVICE,14,21,137,192,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_SCALE,65,158,129,175,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "축척(&S):",IDC_STATIC,29,160,30,8
+    GROUPBOX        "플롯 축척",IDC_STATIC,7,132,194,76
+    GROUPBOX        "플롯 간격띄우기",IDC_STATIC,211,66,140,49
+    CONTROL         "용지에 맞춤(&I)",IDC_CHECK_SC2FIT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,17,144,67,10
+    LTEXT           "&X:",IDC_STATIC,227,98,8,12
+    CONTROL         "플롯의 중심(&C)",IDC_CHECK_PLOT2CEN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,218,82,67,10
+    EDITTEXT        IDC_EDIT_OFF_X,238,96,39,12,ES_AUTOHSCROLL
+    LTEXT           "&Y:",IDC_STATIC,286,98,8,12
+    EDITTEXT        IDC_EDIT_OFF_Y,297,96,39,12,ES_AUTOHSCROLL
+    CONTROL         "선가중치 축척(&L)",IDC_CHECK_LWEIGHT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,17,192,67,10
+    EDITTEXT        IDC_EDIT_SC_UNITS,65,174,55,12,ES_AUTOHSCROLL
+    LTEXT           "/",IDC_STATIC,126,176,8,8
+    EDITTEXT        IDC_EDIT_SC_MUNITS,139,174,55,12,ES_AUTOHSCROLL
+    COMBOBOX        IDC_COMBO_CTB,218,22,88,146,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    GROUPBOX        "플롯 유형 (펜지정 &G)",IDC_STATIC,210,7,140,52
+    PUSHBUTTON      "편집",IDC_BUTTON_CTB,311,22,33,14
+    GROUPBOX        "프린터/플로터",IDC_STATIC,7,7,194,37
+    GROUPBOX        "플롯매수(&B)",IDC_STATIC,298,122,52,33
+    PUSHBUTTON      "확인(&O)",IDOK,214,193,65,15
+    PUSHBUTTON      "취소",IDCANCEL,285,193,65,15
+    COMBOBOX        IDC_COMBO_MEDIA,15,63,180,153,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    GROUPBOX        "용지크기(&Z)",IDC_STATIC,7,49,194,36
+    COMBOBOX        IDC_COMBO_TYPE,15,104,91,91,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    GROUPBOX        "플롯영역",IDC_STATIC,7,90,194,36
+    COMBOBOX        IDC_COMBO_STB,218,39,88,123,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_ROTATION,220,135,66,91,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    GROUPBOX        "도면 방향",IDC_STATIC,212,122,81,33
+    EDITTEXT        IDC_EDIT_COPIES,306,135,35,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "*.pc3 편집",IDC_BUTTON_PC3,153,21,40,14
+    EDITTEXT        IDC_EDIT_TYPE,113,105,82,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "편집",IDC_BUTTON_STB,311,37,33,14
+    PUSHBUTTON      "이미지 변환용 기본 *.pc3 추가",IDC_BUTTON_ADDPC3,213,162,138,20,0,WS_EX_STATICEDGE
+END
+
+IDD_INPUT_DLG DIALOG  0, 0, 173, 68
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "폴더명 입력"
+FONT 9, "굴림"
+BEGIN
+    EDITTEXT        IDC_PN_NAME,28,25,138,15,ES_AUTOHSCROLL
+    DEFPUSHBUTTON   "확인",IDOK,41,47,40,14
+    PUSHBUTTON      "취소",IDCANCEL,84,47,40,14
+    LTEXT           "폴더명을 입력하세요.",IDC_PN_TITLE,7,7,159,11
+    LTEXT           "이름:",IDC_STATIC,7,25,20,13,SS_CENTERIMAGE
+END
+
+IDD_CMDSET_DLG DIALOGEX 0, 0, 223, 195
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+CAPTION "사용자 명령 유틸리티"
+FONT 9, "굴림", 0, 0, 0x0
+BEGIN
+    GROUPBOX        "커맨드 설정",IDC_PP_GROUP,7,7,209,181
+    LTEXT           "이름(A):",IDC_STATIC,13,23,26,12,SS_CENTERIMAGE
+    COMBOBOX        IDC_PP_CMDLIST,42,23,103,115,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "저장",IDC_PP_SAVE,149,23,29,14
+    EDITTEXT        IDC_PP_CMDEDIT,15,44,194,115,ES_MULTILINE | ES_AUTOVSCROLL | ES_AUTOHSCROLL | ES_WANTRETURN | WS_VSCROLL
+    PUSHBUTTON      "확인",IDOK,58,168,50,14
+    PUSHBUTTON      "취소",IDCANCEL,114,168,50,14
+    PUSHBUTTON      "삭제",IDC_PP_DEL,180,23,29,14
+END
+
+IDD_ABOUTBOX DIALOGEX 0, 0, 235, 55
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "자동화 플롯 정보"
+FONT 9, "굴림", 0, 0, 0x0
+BEGIN
+    ICON            IDR_MAINFRAME,IDC_STATIC,11,17,20,20
+    LTEXT           "자동화 플롯 버전 1.0",IDC_STATIC,40,10,119,8,SS_NOPREFIX
+    LTEXT           "Copyright (C) 2005",IDC_STATIC,40,25,119,8
+    DEFPUSHBUTTON   "확인",IDOK,178,7,50,14,WS_GROUP
+END
+
+IDD_APPLYFUNC_DLG DIALOGEX 0, 0, 191, 304
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+CAPTION "배경 실행 유틸리티"
+FONT 9, "굴림", 0, 0, 0x0
+BEGIN
+    CONTROL         "도면층 필터 삭제",IDC_CHECK_DELFILTER,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,24,25,139,16
+    CONTROL         "Ghost 객체 제거",IDC_CHECK_DELGHOST,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,24,39,139,16
+    CONTROL         "빈 객체 그룹 제거",IDC_CHECK_DELGROUP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,24,53,139,16
+    CONTROL         "소거(Purge)",IDC_CHECK_PURGE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,24,67,139,16
+    CONTROL         "객체별 UCS 초기화",IDC_CHECK_INIT_UCS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,24,183,139,16
+    CONTROL         "도면 한계를 도면 범위값으로 갱신",IDC_CHECK_UPDATE_LIMITS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,24,110,139,16
+    CONTROL         "줌을 도면 범위로 갱신",IDC_CHECK_ZOOM_EXTENTS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,24,124,139,16
+    CONTROL         "도면 미리보기 이미지 생성",IDC_CHECK_MAKE_PREVIEW,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,24,138,139,16
+    GROUPBOX        "도면 최적화",IDC_STATIC,12,13,164,78
+    GROUPBOX        "도면 보정",IDC_STATIC,12,168,164,36
+    GROUPBOX        "부가 기능",IDC_STATIC,12,96,164,64
+    GROUPBOX        "도면 변환",IDC_STATIC,12,214,164,52
+    COMBOBOX        IDC_COMBO_FORMAT,25,241,141,133,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "도면 변환 수행",IDC_CHECK_CONVERT_FORMAT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,25,228,139,10
+    PUSHBUTTON      "확인",IDOK,38,275,56,16
+    PUSHBUTTON      "취소",IDCANCEL,98,275,56,16
+END
+
+IDD_PROCESS DIALOGEX 0, 0, 175, 111
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "작업 진행 상황"
+FONT 9, "굴림", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_PROGRESS,"msctls_progress32",PBS_SMOOTH,11,51,151,9
+    LTEXT           "총 10개의 파일중 7번째 파일 출력 중..",IDC_STATIC_COUNT,11,35,157,11
+    LTEXT           "C:\\111.dwg",IDC_STATIC_FILENAME,11,15,157,11
+    PUSHBUTTON      "",IDC_BUTTON_STOP,61,75,14,16
+    PUSHBUTTON      "",IDC_BUTTON_PAUSE,80,75,14,16
+    PUSHBUTTON      "",IDC_BUTTON_PLAY,99,75,14,16
+    GROUPBOX        "작업 제어",IDC_STATIC,11,65,151,32
+END
+
+IDD_CONFIG_DLG DIALOGEX 0, 0, 237, 326
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "환경 설정"
+FONT 9, "굴림", 400, 0, 0x0
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,59,307,50,14
+    PUSHBUTTON      "취소",IDCANCEL,124,307,50,14
+    GROUPBOX        "파일 플롯 출력 경로",IDC_STATIC,7,8,222,92
+    CONTROL         "기본값 사용 (권장)",IDC_CHECK_CFG_PLOT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,21,93,8
+    CONTROL         "파일 경로로 출력",IDC_RADIO_CFG_PLOT1,"Button",BS_AUTORADIOBUTTON | WS_GROUP,22,35,90,13
+    CONTROL         "파일 경로별 지정폴더로 출력 :",IDC_RADIO_CFG_PLOT2,"Button",BS_AUTORADIOBUTTON,22,50,107,13
+    CONTROL         "지정 경로 일괄 출력  (동일 파일명이 존재시 덮어쓰기)",IDC_RADIO_CFG_PLOT3,
+                    "Button",BS_AUTORADIOBUTTON,22,65,204,13
+    EDITTEXT        IDC_EDIT_CFG_PLOT1,134,50,87,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CFG_PLOT2,33,80,173,13,ES_AUTOHSCROLL | ES_READONLY
+    PUSHBUTTON      "...",IDC_BUTTON_PLOT,209,79,13,14
+    GROUPBOX        "배경 작업 출력 경로",IDC_STATIC,7,108,222,92
+    CONTROL         "기본값 사용 (권장)",IDC_CHECK_CFG_BKG,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,15,122,93,8
+    CONTROL         "파일 경로로 출력 (원본 덮어쓰기 : 주의 !!!)",IDC_RADIO_CFG_BKG1,"Button",BS_AUTORADIOBUTTON | WS_GROUP,23,136,182,13
+    CONTROL         "파일 경로별 지정폴더로 출력 :",IDC_RADIO_CFG_BKG2,"Button",BS_AUTORADIOBUTTON,23,151,107,13
+    CONTROL         "지정 경로 일괄 출력  (동일 파일명이 존재시 덮어쓰기)",IDC_RADIO_CFG_BKG3,
+                    "Button",BS_AUTORADIOBUTTON,23,166,204,13
+    EDITTEXT        IDC_EDIT_CFG_BKG1,135,151,87,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CFG_BKG2,34,180,173,13,ES_AUTOHSCROLL | ES_READONLY
+    PUSHBUTTON      "...",IDC_BUTTON_BKG,210,180,13,14
+    GROUPBOX        "사용자 명령 작업 출력 경로",IDC_STATIC,7,210,222,92
+    CONTROL         "기본값 사용 (권장)",IDC_CHECK_CFG_CMD,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,15,224,93,8
+    CONTROL         "파일 경로로 출력 (원본 덮어쓰기 : 주의 !!!)",IDC_RADIO_CFG_CMD1,"Button",BS_AUTORADIOBUTTON | WS_GROUP,23,238,182,13
+    CONTROL         "파일 경로별 지정폴더로 출력 :",IDC_RADIO_CFG_CMD2,"Button",BS_AUTORADIOBUTTON,23,253,107,13
+    CONTROL         "지정 경로 일괄 출력  (동일 파일명이 존재시 덮어쓰기)",IDC_RADIO_CFG_CMD3,
+                    "Button",BS_AUTORADIOBUTTON,23,268,204,13
+    EDITTEXT        IDC_EDIT_CFG_CMD1,135,253,87,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CFG_CMD2,34,282,173,13,ES_AUTOHSCROLL | ES_READONLY
+    PUSHBUTTON      "...",IDC_BUTTON_CMD,210,282,13,14
+END
+
+IDD_VIEW_DLG DIALOGEX 0, 0, 162, 158
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "출력 전용 뷰 관리자"
+FONT 9, "굴림", 400, 0, 0x0
+BEGIN
+    DEFPUSHBUTTON   "저장 및 닫기",IDOK,106,97,50,14
+    PUSHBUTTON      "취 소",IDCANCEL,106,112,50,14
+    LISTBOX         IDC_LIST_VIEW,8,21,90,100,LBS_SORT | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "추 가",IDC_BUTTON_VIEW_ADD,106,11,50,14
+    PUSHBUTTON      "삭 제",IDC_BUTTON_VIEW_DEL,106,28,50,14
+    PUSHBUTTON      "위   로 ▲",IDC_BUTTON_VIEW_UP,106,45,50,14
+    PUSHBUTTON      "아래로 ▼",IDC_BUTTON_VIEW_DOWN,106,62,50,14
+    GROUPBOX        "뷰 목록                           ",IDC_STATIC,4,7,98,118
+    CONTROL         "※ 뷰 수정후 도면을 저장해야만 출력시                 적용됩니다.",IDC_STATIC,
+                    "Static",SS_SIMPLE | WS_GROUP,4,130,151,23,WS_EX_STATICEDGE
+    PUSHBUTTON      "뷰 보기(ZOOM)",IDC_BUTTON_VIEW_SHOW,34,4,58,14
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDI_DOWN                ICON                    "res\\Blue_02.ico"
+IDI_BACkGROUND          ICON                    "res\\background.ico"
+IDI_CLOSE_FOLDER        ICON                    "res\\folder_c.ico"
+IDR_MAINFRAME           ICON                    "res\\PwrPlot.ico"
+IDI_OPEN_FOLDER         ICON                    "res\\folder_o.ico"
+IDI_DWGS                ICON                    "res\\ico131.ico"
+IDI_DWG                 ICON                    "res\\ico239.ico"
+IDI_OPENEDDWG           ICON                    "res\\OpenedDwg.ico"
+IDI_SETPLOT             ICON                    "res\\setplot.ico"
+IDI_OPEN_SEL            ICON                    "res\\opensel.ico"
+IDI_ICON_CONFIG         ICON                    "res\\config.ico"
+IDI_INVERT              ICON                    "res\\invert.ico"
+IDI_SET_VIEW            ICON                    "res\\SetPlotView.ico"
+IDI_UP                  ICON                    "res\\Blue_03.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_PP_MENU MENU 
+BEGIN
+    POPUP "플롯목록"
+    BEGIN
+        MENUITEM "그룹 추가(&G)",                   ID_ADD_FOLDER
+        MENUITEM "플롯목록 추가(&L)",                 ID_ADD_PSET
+        MENUITEM SEPARATOR
+        MENUITEM "이름 바꾸기(&M)\tF2",              ID_RENAME
+        MENUITEM SEPARATOR
+        MENUITEM "잘라내기(&T)",                    ID_CUT_GROUP
+        MENUITEM "복사(&C)",                      ID_COPY_GROUP
+        MENUITEM "붙여 넣기(&P)",                   ID_PASTE_GROUP
+        MENUITEM SEPARATOR
+        MENUITEM "선택항목 삭제(&D)\tDEL",            ID_DELETE
+    END
+    POPUP "파일목록"
+    BEGIN
+        MENUITEM "도면 열기(&O)",                   ID_OPENFILE
+        MENUITEM "제거(&D)\tDEL",                 ID_DELITEM
+        MENUITEM SEPARATOR
+        MENUITEM "선택(&S)",                      ID_CHECKITEM
+        MENUITEM "선택 해제(&U)",                   ID_UNCHECKITEM
+        MENUITEM SEPARATOR
+        MENUITEM "모두 선택(&A)\tCtrl+A",           ID_SELALLITEM
+        MENUITEM "모두 선택 해제",                    ID_UNSELALLITEM
+        MENUITEM SEPARATOR
+        MENUITEM "잘라내기(&T)\tCtrl+X",            ID_CUT_ITEMS
+        MENUITEM "복사(&C)\tCtrl+C",              ID_COPY_ITEMS
+        MENUITEM "붙여 넣기(&P)\tCtrl+V",           ID_PASTE_ITEMS
+        MENUITEM SEPARATOR
+        MENUITEM "항목 반전(&I)",                   ID_INVERTSEL
+    END
+END
+
+IDR_MENU_MAIN MENU 
+BEGIN
+    POPUP "파일(&F)"
+    BEGIN
+        MENUITEM "파일 선택하여 추가(&F)",              ID_MN_ADD_FILE
+        MENUITEM "폴더 선택하여 추가(&D)",              ID_MN_ADD_FOLDER
+        MENUITEM SEPARATOR
+        MENUITEM "열린 파일 추가(&O)",                ID_MN_ADD_OPENFILE
+        MENUITEM SEPARATOR
+        MENUITEM "나가기(&X)",                     ID_MN_CLOSE
+    END
+    POPUP "편집(&E)"
+    BEGIN
+        MENUITEM "반전 선택",                       32825
+        MENUITEM "선택항목 제거",                     ID_MN_REM_SEL
+        MENUITEM SEPARATOR
+        MENUITEM "선택(&S)",                      ID_MN_CHECKITEM
+        MENUITEM "선택 해제(&U)",                   ID_MN_UNCHECKITEM
+        MENUITEM SEPARATOR
+        MENUITEM "모두 선택(&A)\tCtrl+A",           ID_MN_SELALLITEM
+        MENUITEM "모두 선택 해제",                    ID_MN_UNSELALLITEM
+        MENUITEM SEPARATOR
+        MENUITEM "잘라내기(&T)\tCtrl+X",            ID_MN_CUT_ITEMS
+        MENUITEM "복사(&C)\tCtrl+C",              ID_MN_COPY_ITEMS
+        MENUITEM "붙여넣기(&P)\tCtrl+V",            ID_MN_PASTE_ITEMS
+        MENUITEM SEPARATOR
+        MENUITEM "항목 반전(&I)",                   ID_MN_INVERTSEL
+        MENUITEM "항목 제거(&D)\tDEL",              ID_MN_DELITEM
+    END
+    POPUP "플롯(&P)"
+    BEGIN
+        MENUITEM "플롯 옵션 설정(&C)",                ID_MN_SET_PLOT
+        MENUITEM "플롯(&P)",                      ID_MN_PLOT
+        MENUITEM SEPARATOR
+        MENUITEM "플롯 전용 뷰 설정(&V)",              ID_MN_SET_PLOTVIEW
+    END
+    POPUP "도구(&T)"
+    BEGIN
+        MENUITEM "도면 열기(&O)",                   ID_MN_OPENFILE
+        MENUITEM SEPARATOR
+        MENUITEM "배경실행 유틸리티(&B)",               ID_MN_CLEAR
+        MENUITEM "사용자 명령실행 유틸리티(&U)",           ID_MN_CMD
+    END
+    POPUP "명령(&C)"
+    BEGIN
+        MENUITEM "도면층 필터 삭제(&F)",               ID_MN_DELFILTER
+        MENUITEM "Ghost 객체 제거",                 ID_MN_DELGHOST
+        MENUITEM "빈 객체 그룹 제거",                  ID_MN_DELGROUP
+        MENUITEM "소거(Purge)",                   ID_MN_PURGE
+        MENUITEM "객체별 UCS 초기화(&U)",             ID_MN_INITUCS
+    END
+    POPUP "옵션(&O)"
+    BEGIN
+        MENUITEM "환경설정(&C)",                    ID_MN_CONFIG
+    END
+    POPUP "프로젝트(&W)"
+    BEGIN
+        MENUITEM "그룹 추가(&G)",                   ID_MN_ADD_PROJECT
+        MENUITEM "플롯목록 추가(&L)",                 ID_MN_ADD_PITEM
+        MENUITEM SEPARATOR
+        MENUITEM "이름 바꾸기(&M)",                  ID_MN_RENAME
+        MENUITEM "삭제(&D)",                      ID_MN_DELETE
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_PWRPLOT_DLG, DIALOG
+    BEGIN
+        RIGHTMARGIN, 540
+        BOTTOMMARGIN, 446
+    END
+
+    IDD_INPUT_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 166
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 61
+    END
+
+    IDD_CMDSET_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 216
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 188
+    END
+
+    IDD_ABOUTBOX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 228
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 48
+    END
+
+    IDD_APPLYFUNC_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 183
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 297
+    END
+
+    IDD_PROCESS, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 168
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 104
+    END
+
+    IDD_VIEW_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 9
+        RIGHTMARGIN, 148
+        TOPMARGIN, 8
+        BOTTOMMARGIN, 146
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Accelerator
+//
+
+IDR_ACCELERATOR ACCELERATORS 
+BEGIN
+    "^X",           ID_ACCELE_CUT,          ASCII,  NOINVERT
+    "^C",           ID_ACCELE_COPY,         ASCII,  NOINVERT
+    "^V",           ID_ACCELE_PASTE,        ASCII,  NOINVERT
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDS_PROJNAME            "자동화 플롯"
+END
+
+#endif    // Korean resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#include "res\PowerPlot.rc2" // non-Microsoft Visual C++ edited resources
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+
